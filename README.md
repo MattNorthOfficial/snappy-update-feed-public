@@ -147,7 +147,13 @@ fetched key alone can never move a machine's trust root.
   maintenance branches AMD keeps for older GPU generations (`rdna1-2`,
   `polaris-vega`). Each carries `adrenalin`, the marketing version AMD's site
   shows, and `driverStore`, the version WMI and Device Manager report - which
-  is what lets a client match an installed driver to the right branch.
+  is what lets a client match an installed driver to the right branch. A
+  branch may also carry `download` (since 2026-11-23): AMD's full package of
+  that release for the branch's own cards, the file AMD's page for such a
+  card links. It is optional, so a consumer should take its absence as no
+  link. Where present it is `https://drivers.amd.com/drivers/` and AMD's
+  name for the package, which names the branch's own `adrenalin` and ends in
+  `.exe`, all in lower case.
 - `intel` holds the chipset INF utility and the two graphics-driver branches
   Intel has maintained since its 2025 split: `arc` (Arc cards and Core Ultra
   iGPUs) and `xe` (the legacy package for 11th-14th gen Iris Xe / UHD). Beside
@@ -197,10 +203,14 @@ fetched key alone can never move a machine's trust root.
 - `url` and `download` are not the same kind of link in every section. On
   `nvidia`, the five `intel` branches (`chipset`, `arc`, `xe`, `rst20`,
   `rst21`) and every board entry that has one, `url` is the vendor's page.
-  `download`, found on `nvidia` and those five `intel` entries only, is the
-  installer file itself, so a client can offer it straight from the vendor's
-  CDN. A `dell` entry has no `download`: its `url` is the BIOS installer
-  itself, on downloads.dell.com. The `amd` sections carry neither.
+  `download`, found on `nvidia`, those five `intel` entries and, where AMD's
+  page gave one, the three `amd.windows` branches, is the installer file
+  itself, so a client can offer it straight from the vendor's CDN. AMD's is
+  the exception to that last part: its CDN serves a package only to a
+  request that names AMD's own site as its referrer, and answers any other
+  with a redirect to a web page. A `dell` entry has no `download`: its `url` is
+  the BIOS installer itself, on downloads.dell.com. `amd.chipset` carries
+  neither, and no `amd` entry carries a `url`.
 - `communitySources` records the immutable commits behind the Intel INF and
   NVIDIA product-ID maps. Nothing here follows a moving upstream branch.
 
