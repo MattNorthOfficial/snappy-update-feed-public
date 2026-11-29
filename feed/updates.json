@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-11-27T19:37:40Z",
+  "updated": "2026-11-29T01:59:26Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -14,32 +14,34 @@
   },
   "freshness": {
     "amd.windows": "2026-11-25T09:05:02Z",
-    "amd.chipset": "2026-11-27T19:37:51Z",
-    "windowsBuilds": "2026-11-27T19:37:59Z",
-    "motherboards.msi": "2026-11-27T19:51:57Z",
-    "motherboards.gigabyte": "2026-11-27T19:51:57Z",
-    "motherboards.asrock": "2026-11-27T19:51:57Z",
-    "motherboards.asus": "2026-11-27T19:51:57Z",
-    "dell": "2026-11-27T19:55:17Z",
-    "intel.chipset": "2026-11-27T19:56:30Z",
-    "intel.arc": "2026-11-27T19:56:30Z",
-    "intel.xe": "2026-11-27T19:56:30Z",
-    "intel.rst20": "2026-11-27T19:56:30Z",
-    "intel.rst21": "2026-11-27T19:56:30Z",
-    "intel.chipsetInf": "2026-11-27T19:56:30Z",
-    "nvidia": "2026-11-27T19:56:31Z"
+    "amd.chipset": "2026-11-29T01:59:27Z",
+    "windowsBuilds": "2026-11-29T01:59:28Z",
+    "motherboards.msi": "2026-11-28T18:37:59Z",
+    "motherboards.gigabyte": "2026-11-28T18:37:59Z",
+    "motherboards.asrock": "2026-11-28T18:37:59Z",
+    "motherboards.asus": "2026-11-28T18:37:59Z",
+    "dell": "2026-11-28T18:38:06Z",
+    "intel.chipset": "2026-11-29T01:59:54Z",
+    "intel.arc": "2026-11-29T01:59:54Z",
+    "intel.xe": "2026-11-29T01:59:54Z",
+    "intel.rst20": "2026-11-29T01:59:54Z",
+    "intel.rst21": "2026-11-29T01:59:54Z",
+    "intel.chipsetInf": "2026-11-29T01:59:54Z",
+    "nvidia": "2026-11-29T01:59:54Z"
   },
   "amd": {
     "windows": {
       "current": {
         "adrenalin": "26.11.2",
         "whql": true,
-        "driverStore": "32.0.32029.2010"
+        "driverStore": "32.0.32029.2010",
+        "download": "https://drivers.amd.com/drivers/whql-amd-software-adrenalin-edition-26.11.2-win11-b.exe"
       },
       "rdna1-2": {
         "adrenalin": "26.11.2",
         "whql": true,
-        "driverStore": "32.0.21045.29003"
+        "driverStore": "32.0.21045.29003",
+        "download": "https://drivers.amd.com/drivers/whql-amd-software-adrenalin-edition-26.11.2-win11-a.exe"
       },
       "polaris-vega": {
         "adrenalin": "26.5.2",
