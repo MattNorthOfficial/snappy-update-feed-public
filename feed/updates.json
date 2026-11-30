@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-11-29T01:59:26Z",
+  "updated": "2026-11-30T23:37:58Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -14,20 +14,20 @@
   },
   "freshness": {
     "amd.windows": "2026-11-25T09:05:02Z",
-    "amd.chipset": "2026-11-29T01:59:27Z",
-    "windowsBuilds": "2026-11-29T01:59:28Z",
-    "motherboards.msi": "2026-11-28T18:37:59Z",
-    "motherboards.gigabyte": "2026-11-28T18:37:59Z",
-    "motherboards.asrock": "2026-11-28T18:37:59Z",
-    "motherboards.asus": "2026-11-28T18:37:59Z",
-    "dell": "2026-11-28T18:38:06Z",
-    "intel.chipset": "2026-11-29T01:59:54Z",
-    "intel.arc": "2026-11-29T01:59:54Z",
-    "intel.xe": "2026-11-29T01:59:54Z",
-    "intel.rst20": "2026-11-29T01:59:54Z",
-    "intel.rst21": "2026-11-29T01:59:54Z",
-    "intel.chipsetInf": "2026-11-29T01:59:54Z",
-    "nvidia": "2026-11-29T01:59:54Z"
+    "amd.chipset": "2026-11-30T23:38:01Z",
+    "windowsBuilds": "2026-11-30T23:38:02Z",
+    "motherboards.msi": "2026-11-30T23:51:48Z",
+    "motherboards.gigabyte": "2026-11-30T23:51:48Z",
+    "motherboards.asrock": "2026-11-30T23:51:48Z",
+    "motherboards.asus": "2026-11-30T23:51:48Z",
+    "dell": "2026-11-30T23:51:53Z",
+    "intel.chipset": "2026-11-30T23:52:03Z",
+    "intel.arc": "2026-11-30T23:52:03Z",
+    "intel.xe": "2026-11-30T23:52:03Z",
+    "intel.rst20": "2026-11-30T23:52:03Z",
+    "intel.rst21": "2026-11-30T23:52:03Z",
+    "intel.chipsetInf": "2026-11-30T23:52:03Z",
+    "nvidia": "2026-11-30T23:52:04Z"
   },
   "amd": {
     "windows": {
@@ -7428,8 +7428,8 @@
       "vendor": "msi"
     },
     "MEG Z890 GODLIKE": {
-      "bios": "7E21v1A80",
-      "date": "2026-07-27",
+      "bios": "7E21v1A90",
+      "date": "2026-11-27",
       "vendor": "msi"
     },
     "MEG Z890 UNIFY-X": {
@@ -9227,8 +9227,8 @@
       "vendor": "asus"
     },
     "PRIME H610M-F": {
-      "bios": "4003",
-      "date": "2026-06-01",
+      "bios": "4007",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-F/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9263,8 +9263,8 @@
       "vendor": "asus"
     },
     "PRIME H610M-F WIFI": {
-      "bios": "4003",
-      "date": "2026-06-01",
+      "bios": "4007",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-F%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9281,20 +9281,20 @@
       "vendor": "asus"
     },
     "PRIME H610M-F WIFI-CSM": {
-      "bios": "4003",
-      "date": "2026-06-01",
+      "bios": "4007",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-F%20WIFI-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME H610M-F-CSM": {
-      "bios": "4003",
-      "date": "2026-06-01",
+      "bios": "4007",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-F-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME H610M-K": {
-      "bios": "4004",
-      "date": "2026-07-07",
+      "bios": "4007",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-K/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9335,8 +9335,8 @@
       "vendor": "asus"
     },
     "PRIME H610M-K-CSM": {
-      "bios": "4004",
-      "date": "2026-07-07",
+      "bios": "4007",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-K-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -11106,8 +11106,8 @@
       "vendor": "msi"
     },
     "PRO Z890-S WIFI PZ": {
-      "bios": "7E58v1A90",
-      "date": "2026-07-20",
+      "bios": "7E58v1AA0",
+      "date": "2026-11-30",
       "vendor": "msi"
     },
     "PRO Z890-S WIFI WHITE": {
@@ -11137,8 +11137,8 @@
       "vendor": "asus"
     },
     "ProArt B650-CREATOR": {
-      "bios": "4003",
-      "date": "2026-09-22",
+      "bios": "4104",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ProArt%20B650-CREATOR/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -11179,8 +11179,8 @@
       "vendor": "asus"
     },
     "ProArt X670E-CREATOR WIFI": {
-      "bios": "4003",
-      "date": "2026-09-22",
+      "bios": "4104",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ProArt%20X670E-CREATOR%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -11329,20 +11329,20 @@
       "vendor": "asus"
     },
     "ROG CROSSHAIR X670E EXTREME": {
-      "bios": "4003",
-      "date": "2026-09-22",
+      "bios": "4104",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ROG%20CROSSHAIR%20X670E%20EXTREME/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG CROSSHAIR X670E GENE": {
-      "bios": "4003",
-      "date": "2026-09-22",
+      "bios": "4104",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ROG%20CROSSHAIR%20X670E%20GENE/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG CROSSHAIR X670E HERO": {
-      "bios": "4003",
-      "date": "2026-09-22",
+      "bios": "4104",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ROG%20CROSSHAIR%20X670E%20HERO/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -11515,8 +11515,8 @@
       "vendor": "asus"
     },
     "ROG MAXIMUS XII EXTREME": {
-      "bios": "3302",
-      "date": "2026-03-24",
+      "bios": "3502",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ROG%20MAXIMUS%20XII%20EXTREME/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12151,20 +12151,20 @@
       "vendor": "asus"
     },
     "ROG STRIX X670E-A GAMING WIFI": {
-      "bios": "4003",
-      "date": "2026-09-22",
+      "bios": "4104",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20X670E-A%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG STRIX X670E-E GAMING WIFI": {
-      "bios": "4003",
-      "date": "2026-09-22",
+      "bios": "4104",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20X670E-E%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG STRIX X670E-F GAMING WIFI": {
-      "bios": "4003",
-      "date": "2026-09-22",
+      "bios": "4104",
+      "date": "2026-11-30",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20X670E-F%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
