@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-11-30T23:37:58Z",
+  "updated": "2026-12-02T03:28:35Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -14,20 +14,20 @@
   },
   "freshness": {
     "amd.windows": "2026-11-25T09:05:02Z",
-    "amd.chipset": "2026-11-30T23:38:01Z",
-    "windowsBuilds": "2026-11-30T23:38:02Z",
+    "amd.chipset": "2026-12-02T03:28:38Z",
+    "windowsBuilds": "2026-12-02T03:28:38Z",
     "motherboards.msi": "2026-11-30T23:51:48Z",
     "motherboards.gigabyte": "2026-11-30T23:51:48Z",
     "motherboards.asrock": "2026-11-30T23:51:48Z",
     "motherboards.asus": "2026-11-30T23:51:48Z",
     "dell": "2026-11-30T23:51:53Z",
-    "intel.chipset": "2026-11-30T23:52:03Z",
-    "intel.arc": "2026-11-30T23:52:03Z",
-    "intel.xe": "2026-11-30T23:52:03Z",
-    "intel.rst20": "2026-11-30T23:52:03Z",
-    "intel.rst21": "2026-11-30T23:52:03Z",
-    "intel.chipsetInf": "2026-11-30T23:52:03Z",
-    "nvidia": "2026-11-30T23:52:04Z"
+    "intel.chipset": "2026-12-02T03:29:08Z",
+    "intel.arc": "2026-12-02T03:29:08Z",
+    "intel.xe": "2026-12-02T03:29:08Z",
+    "intel.rst20": "2026-12-02T03:29:08Z",
+    "intel.rst21": "2026-12-02T03:29:08Z",
+    "intel.chipsetInf": "2026-12-02T03:29:08Z",
+    "nvidia": "2026-12-02T03:29:09Z"
   },
   "amd": {
     "windows": {
@@ -26968,8 +26968,8 @@
     }
   },
   "nvidia": {
-    "gameReady": "621.40",
-    "url": "https://www.nvidia.com/en-us/drivers/details/288689/",
-    "download": "https://us.download.nvidia.com/Windows/621.40/621.40-desktop-win10-win11-64bit-international-dch-whql.exe"
+    "gameReady": "621.47",
+    "url": "https://www.nvidia.com/en-us/drivers/details/288950/",
+    "download": "https://us.download.nvidia.com/Windows/621.47/621.47-desktop-win10-win11-64bit-international-dch-whql.exe"
   }
 }
