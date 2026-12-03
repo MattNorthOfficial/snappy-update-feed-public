@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-03T08:10:24Z",
+  "updated": "2026-12-03T12:50:18Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-03T08:10:26Z",
-    "amd.chipset": "2026-12-03T08:10:27Z",
-    "windowsBuilds": "2026-12-03T08:10:28Z",
-    "motherboards.msi": "2026-12-02T08:38:59Z",
-    "motherboards.gigabyte": "2026-12-02T08:38:59Z",
-    "motherboards.asrock": "2026-12-02T08:38:59Z",
-    "motherboards.asus": "2026-12-02T08:38:59Z",
-    "dell": "2026-12-02T08:41:37Z",
-    "intel.chipset": "2026-12-03T08:11:04Z",
-    "intel.arc": "2026-12-03T08:11:04Z",
-    "intel.xe": "2026-12-03T08:11:04Z",
-    "intel.rst20": "2026-12-03T08:11:04Z",
-    "intel.rst21": "2026-12-03T08:11:04Z",
-    "intel.chipsetInf": "2026-12-03T08:11:04Z",
-    "nvidia": "2026-12-03T08:11:05Z"
+    "amd.windows": "2026-12-03T12:50:20Z",
+    "amd.chipset": "2026-12-03T12:50:20Z",
+    "windowsBuilds": "2026-12-03T12:50:21Z",
+    "motherboards.msi": "2026-12-03T13:04:11Z",
+    "motherboards.gigabyte": "2026-12-03T13:04:11Z",
+    "motherboards.asrock": "2026-12-03T13:04:11Z",
+    "motherboards.asus": "2026-12-03T13:04:11Z",
+    "dell": "2026-12-03T13:04:52Z",
+    "intel.chipset": "2026-12-03T13:05:06Z",
+    "intel.arc": "2026-12-03T13:05:06Z",
+    "intel.xe": "2026-12-03T13:05:06Z",
+    "intel.rst20": "2026-12-03T13:05:06Z",
+    "intel.rst21": "2026-12-03T13:05:06Z",
+    "intel.chipsetInf": "2026-12-03T13:05:06Z",
+    "nvidia": "2026-12-03T13:05:07Z"
   },
   "amd": {
     "windows": {
@@ -10165,6 +10165,11 @@
     "PRO B650M-P": {
       "bios": "7E27v1J3",
       "date": "2026-09-11",
+      "vendor": "msi"
+    },
+    "PRO B650M-X": {
+      "bios": "7E74v10K",
+      "date": "2026-12-03",
       "vendor": "msi"
     },
     "PRO B660-A": {
@@ -22984,14 +22989,14 @@
       "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
     },
     "0D6E": {
-      "bios": "1.14.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER15019999M/1/Dell_DB04255_DB14255_DB16255_1.14.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-09-08",
+      "url": "https://downloads.dell.com/FOLDER14865828M/1/Dell_DB04255_DB14255_DB16255_1.13.0.exe"
     },
     "0D6F": {
-      "bios": "1.14.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER15019999M/1/Dell_DB04255_DB14255_DB16255_1.14.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-09-08",
+      "url": "https://downloads.dell.com/FOLDER14865828M/1/Dell_DB04255_DB14255_DB16255_1.13.0.exe"
     },
     "0D70": {
       "bios": "1.13.0",
