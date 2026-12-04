@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-04T08:07:21Z",
+  "updated": "2026-12-04T10:37:21Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-04T08:07:22Z",
-    "amd.chipset": "2026-12-04T08:07:23Z",
-    "windowsBuilds": "2026-12-04T08:07:23Z",
-    "motherboards.msi": "2026-12-03T13:04:11Z",
-    "motherboards.gigabyte": "2026-12-03T13:04:11Z",
-    "motherboards.asrock": "2026-12-03T13:04:11Z",
-    "motherboards.asus": "2026-12-03T13:04:11Z",
-    "dell": "2026-12-03T13:04:52Z",
-    "intel.chipset": "2026-12-04T08:07:37Z",
-    "intel.arc": "2026-12-04T08:07:37Z",
-    "intel.xe": "2026-12-04T08:07:37Z",
-    "intel.rst20": "2026-12-04T08:07:37Z",
-    "intel.rst21": "2026-12-04T08:07:37Z",
-    "intel.chipsetInf": "2026-12-04T08:07:37Z",
-    "nvidia": "2026-12-04T08:07:37Z"
+    "amd.windows": "2026-12-04T10:37:24Z",
+    "amd.chipset": "2026-12-04T10:37:24Z",
+    "windowsBuilds": "2026-12-04T10:37:25Z",
+    "motherboards.msi": "2026-12-04T10:51:06Z",
+    "motherboards.gigabyte": "2026-12-04T10:51:06Z",
+    "motherboards.asrock": "2026-12-04T10:51:06Z",
+    "motherboards.asus": "2026-12-04T10:51:06Z",
+    "dell": "2026-12-04T10:58:31Z",
+    "intel.chipset": "2026-12-04T10:58:41Z",
+    "intel.arc": "2026-12-04T10:58:41Z",
+    "intel.xe": "2026-12-04T10:58:41Z",
+    "intel.rst20": "2026-12-04T10:58:41Z",
+    "intel.rst21": "2026-12-04T10:58:41Z",
+    "intel.chipsetInf": "2026-12-04T10:58:41Z",
+    "nvidia": "2026-12-04T10:58:43Z"
   },
   "amd": {
     "windows": {
@@ -8946,8 +8946,8 @@
       "vendor": "asus"
     },
     "PRIME H410M-K": {
-      "bios": "1809",
-      "date": "2026-07-29",
+      "bios": "1810",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/PRIME%20H410M-K/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9120,14 +9120,14 @@
       "vendor": "asus"
     },
     "PRIME H610I-PLUS D4": {
-      "bios": "4003",
-      "date": "2026-06-01",
+      "bios": "4007",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/PRIME%20H610I-PLUS%20D4/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME H610I-PLUS D4-CSM": {
-      "bios": "4003",
-      "date": "2026-06-01",
+      "bios": "4007",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/PRIME%20H610I-PLUS%20D4-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9162,14 +9162,14 @@
       "vendor": "asus"
     },
     "PRIME H610M-A WIFI D4": {
-      "bios": "4004",
-      "date": "2026-06-25",
+      "bios": "4007",
+      "date": "2026-12-03",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-A%20WIFI%20D4/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME H610M-A WIFI D4-CSM": {
-      "bios": "4004",
-      "date": "2026-06-25",
+      "bios": "4007",
+      "date": "2026-12-03",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-A%20WIFI%20D4-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9210,8 +9210,8 @@
       "vendor": "asus"
     },
     "PRIME H610M-E": {
-      "bios": "4004",
-      "date": "2026-07-09",
+      "bios": "4007",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-E/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9228,8 +9228,8 @@
       "vendor": "asus"
     },
     "PRIME H610M-E-CSM": {
-      "bios": "4004",
-      "date": "2026-07-09",
+      "bios": "4007",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-E-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -10820,14 +10820,14 @@
       "vendor": "asus"
     },
     "Pro Q670M-C-CSM": {
-      "bios": "4003",
-      "date": "2026-06-17",
+      "bios": "4007",
+      "date": "2026-12-03",
       "url": "https://www.asus.com/supportonly/Pro%20Q670M-C-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
     "Pro Q670M-CE D4-CSM": {
-      "bios": "4003",
-      "date": "2026-06-17",
+      "bios": "4007",
+      "date": "2026-12-03",
       "url": "https://www.asus.com/supportonly/Pro%20Q670M-CE%20D4-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -10934,8 +10934,8 @@
       "vendor": "asus"
     },
     "Pro WS W880-ACE SE": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/Pro%20WS%20W880-ACE%20SE/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -10982,8 +10982,8 @@
       "vendor": "asus"
     },
     "Pro WS Z890-ACE SE": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/Pro%20WS%20Z890-ACE%20SE/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -11215,8 +11215,8 @@
       "vendor": "asus"
     },
     "ProArt Z890-CREATOR WIFI": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ProArt%20Z890-CREATOR%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -11641,26 +11641,26 @@
       "vendor": "asus"
     },
     "ROG MAXIMUS Z890 APEX": {
-      "bios": "3402",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20MAXIMUS%20Z890%20APEX/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG MAXIMUS Z890 EXTREME": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20MAXIMUS%20Z890%20EXTREME/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG MAXIMUS Z890 HERO": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20MAXIMUS%20Z890%20HERO/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG MAXIMUS Z890 HERO BTF": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20MAXIMUS%20Z890%20HERO%20BTF/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12499,32 +12499,32 @@
       "vendor": "asus"
     },
     "ROG STRIX Z890-A GAMING WIFI": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20Z890-A%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG STRIX Z890-E GAMING WIFI": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20Z890-E%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG STRIX Z890-F GAMING WIFI": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20Z890-F%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG STRIX Z890-H GAMING WIFI": {
-      "bios": "3401",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20Z890-H%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG STRIX Z890-I GAMING WIFI": {
-      "bios": "3402",
-      "date": "2026-09-23",
+      "bios": "3503",
+      "date": "2026-12-04",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20Z890-I%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12819,8 +12819,8 @@
       "vendor": "asus"
     },
     "TUF GAMING B450-PLUS II": {
-      "bios": "4655",
-      "date": "2026-08-27",
+      "bios": "4660",
+      "date": "2026-12-03",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B450-PLUS%20II/helpdesk_bios/",
       "vendor": "asus"
     },
