@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-04T10:37:21Z",
+  "updated": "2026-12-04T19:24:26Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-04T10:37:24Z",
-    "amd.chipset": "2026-12-04T10:37:24Z",
-    "windowsBuilds": "2026-12-04T10:37:25Z",
-    "motherboards.msi": "2026-12-04T10:51:06Z",
-    "motherboards.gigabyte": "2026-12-04T10:51:06Z",
-    "motherboards.asrock": "2026-12-04T10:51:06Z",
-    "motherboards.asus": "2026-12-04T10:51:06Z",
-    "dell": "2026-12-04T10:58:31Z",
-    "intel.chipset": "2026-12-04T10:58:41Z",
-    "intel.arc": "2026-12-04T10:58:41Z",
-    "intel.xe": "2026-12-04T10:58:41Z",
-    "intel.rst20": "2026-12-04T10:58:41Z",
-    "intel.rst21": "2026-12-04T10:58:41Z",
-    "intel.chipsetInf": "2026-12-04T10:58:41Z",
-    "nvidia": "2026-12-04T10:58:43Z"
+    "amd.windows": "2026-12-04T19:24:28Z",
+    "amd.chipset": "2026-12-04T19:24:28Z",
+    "windowsBuilds": "2026-12-04T19:24:29Z",
+    "motherboards.msi": "2026-12-04T19:38:03Z",
+    "motherboards.gigabyte": "2026-12-04T19:38:03Z",
+    "motherboards.asrock": "2026-12-04T19:38:03Z",
+    "motherboards.asus": "2026-12-04T19:38:03Z",
+    "dell": "2026-12-04T19:40:42Z",
+    "intel.chipset": "2026-12-04T19:40:52Z",
+    "intel.arc": "2026-12-04T19:40:52Z",
+    "intel.xe": "2026-12-04T19:40:52Z",
+    "intel.rst20": "2026-12-04T19:40:52Z",
+    "intel.rst21": "2026-12-04T19:40:52Z",
+    "intel.chipsetInf": "2026-12-04T19:40:52Z",
+    "nvidia": "2026-12-04T19:40:53Z"
   },
   "amd": {
     "windows": {
@@ -22494,14 +22494,14 @@
       "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
     },
     "0CE1": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0CE2": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0CE3": {
       "bios": "2.19.0",
@@ -22534,19 +22534,19 @@
       "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
     },
     "0CE9": {
-      "bios": "1.20.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER15058314M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.0.exe"
+      "bios": "1.20.2",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
     },
     "0CEB": {
-      "bios": "1.20.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER15058314M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.0.exe"
+      "bios": "1.20.2",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
     },
     "0CED": {
-      "bios": "1.20.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER15058314M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.0.exe"
+      "bios": "1.20.2",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
     },
     "0CF0": {
       "bios": "1.21.0",
@@ -22604,69 +22604,69 @@
       "url": "https://downloads.dell.com/FOLDER14975059M/1/Dell_Pro_PC14250_PC16250_1.19.0.exe"
     },
     "0CFD": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0CFE": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0CFF": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D00": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D01": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D02": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D03": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D05": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D06": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D07": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D08": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D09": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D0A": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D0B": {
       "bios": "1.36.0",
@@ -22704,44 +22704,44 @@
       "url": "https://downloads.dell.com/FOLDER15129891M/1/Dell_Pro_Max_MB16250_MB18250_3.5.2.exe"
     },
     "0D14": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0D15": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0D18": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D19": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D1A": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D1B": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D1C": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D1D": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0D1E": {
       "bios": "1.20.0",
@@ -23259,9 +23259,9 @@
       "url": "https://downloads.dell.com/FOLDER15076790M/1/Dell_Pro_Education_11_PE11260_14_PE14260_1.7.0.exe"
     },
     "0DF0": {
-      "bios": "1.9.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120578M/1/Dell_Pro_5_P5M1260_1.9.0.exe"
+      "bios": "1.10.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222675M/1/Dell_Pro_5_P5M1260_1.10.0.exe"
     },
     "0DF4": {
       "bios": "2.5.3",
@@ -23274,9 +23274,9 @@
       "url": "https://downloads.dell.com/FOLDER15123124M/1/Dell_Pro_P31x260_P51x260_P7xx260_Dell_Pro_Precision_PW51x260_2.5.3.exe"
     },
     "0DF6": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0DF9": {
       "bios": "1.20.0",
@@ -23669,49 +23669,49 @@
       "url": "https://downloads.dell.com/FOLDER15007886M/1/Dell_Pro_QCT1255_QCS1255_QCM1255_SEMB_2.3.0.exe"
     },
     "0E6E": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0E6F": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0E70": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0E71": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0E72": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0E73": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15120324M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0E75": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0E76": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0E77": {
-      "bios": "1.20.0",
-      "date": "2026-11-12",
-      "url": "https://downloads.dell.com/FOLDER15151629M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0E78": {
       "bios": "1.20.0",
@@ -23719,14 +23719,14 @@
       "url": "https://downloads.dell.com/FOLDER15123781M/1/Dell_Pro_Precision_Tower_PW7T1260_1.20.0.exe"
     },
     "0E79": {
-      "bios": "1.20.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER15058314M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.0.exe"
+      "bios": "1.20.2",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
     },
     "0E7A": {
-      "bios": "1.20.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER15058314M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.0.exe"
+      "bios": "1.20.2",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
     },
     "0E7B": {
       "bios": "2.4.1",
