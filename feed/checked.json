@@ -1,21 +1,21 @@
 {
-  "checked": "2026-12-06T20:54:38Z",
+  "checked": "2026-12-07T02:28:39Z",
   "feedUpdated": "2026-12-05T18:54:21Z",
   "freshness": {
-    "amd.windows": "2026-12-06T20:54:09Z",
-    "amd.chipset": "2026-12-06T20:54:09Z",
-    "windowsBuilds": "2026-12-06T20:54:09Z",
+    "amd.windows": "2026-12-07T02:28:07Z",
+    "amd.chipset": "2026-12-07T02:28:08Z",
+    "windowsBuilds": "2026-12-07T02:28:08Z",
     "motherboards.msi": "2026-12-06T19:05:07Z",
     "motherboards.gigabyte": "2026-12-06T19:05:07Z",
     "motherboards.asrock": "2026-12-06T19:05:07Z",
     "motherboards.asus": "2026-12-06T19:05:07Z",
     "dell": "2026-12-06T19:05:13Z",
-    "intel.chipset": "2026-12-06T20:54:34Z",
-    "intel.arc": "2026-12-06T20:54:34Z",
-    "intel.xe": "2026-12-06T20:54:34Z",
-    "intel.rst20": "2026-12-06T20:54:34Z",
-    "intel.rst21": "2026-12-06T20:54:34Z",
-    "intel.chipsetInf": "2026-12-06T20:54:34Z",
-    "nvidia": "2026-12-06T20:54:35Z"
+    "intel.chipset": "2026-12-07T02:28:35Z",
+    "intel.arc": "2026-12-07T02:28:35Z",
+    "intel.xe": "2026-12-07T02:28:35Z",
+    "intel.rst20": "2026-12-07T02:28:35Z",
+    "intel.rst21": "2026-12-07T02:28:35Z",
+    "intel.chipsetInf": "2026-12-07T02:28:35Z",
+    "nvidia": "2026-12-07T02:28:37Z"
   }
 }
