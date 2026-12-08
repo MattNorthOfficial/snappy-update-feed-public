@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-05T18:54:21Z",
+  "updated": "2026-12-07T23:59:56Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-05T18:54:23Z",
-    "amd.chipset": "2026-12-05T18:54:24Z",
-    "windowsBuilds": "2026-12-05T18:54:24Z",
-    "motherboards.msi": "2026-12-05T19:08:52Z",
-    "motherboards.gigabyte": "2026-12-05T19:08:52Z",
-    "motherboards.asrock": "2026-12-05T19:08:52Z",
-    "motherboards.asus": "2026-12-05T19:08:52Z",
-    "dell": "2026-12-05T19:08:57Z",
-    "intel.chipset": "2026-12-05T19:09:15Z",
-    "intel.arc": "2026-12-05T19:09:15Z",
-    "intel.xe": "2026-12-05T19:09:15Z",
-    "intel.rst20": "2026-12-05T19:09:15Z",
-    "intel.rst21": "2026-12-05T19:09:15Z",
-    "intel.chipsetInf": "2026-12-05T19:09:15Z",
-    "nvidia": "2026-12-05T19:09:16Z"
+    "amd.windows": "2026-12-07T23:59:57Z",
+    "amd.chipset": "2026-12-07T23:59:58Z",
+    "windowsBuilds": "2026-12-07T23:59:58Z",
+    "motherboards.msi": "2026-12-08T00:14:10Z",
+    "motherboards.gigabyte": "2026-12-08T00:14:10Z",
+    "motherboards.asrock": "2026-12-08T00:14:10Z",
+    "motherboards.asus": "2026-12-08T00:14:10Z",
+    "dell": "2026-12-08T00:14:15Z",
+    "intel.chipset": "2026-12-08T00:14:26Z",
+    "intel.arc": "2026-12-08T00:14:26Z",
+    "intel.xe": "2026-12-08T00:14:26Z",
+    "intel.rst20": "2026-12-08T00:14:26Z",
+    "intel.rst21": "2026-12-08T00:14:26Z",
+    "intel.chipsetInf": "2026-12-08T00:14:26Z",
+    "nvidia": "2026-12-08T00:14:26Z"
   },
   "amd": {
     "windows": {
@@ -471,8 +471,8 @@
       "vendor": "gigabyte"
     },
     "A620M GAMING": {
-      "bios": "7E30vAD3",
-      "date": "2026-09-21",
+      "bios": "7E30vAD4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "A620M GAMING X": {
@@ -1956,8 +1956,8 @@
       "vendor": "gigabyte"
     },
     "B650M BOMBER WIFI": {
-      "bios": "7E30v273",
-      "date": "2026-09-21",
+      "bios": "7E30v274",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "B650M C": {
@@ -2015,13 +2015,13 @@
       "vendor": "gigabyte"
     },
     "B650M GAMING PLUS WIFI": {
-      "bios": "7E24v1E3",
-      "date": "2026-09-09",
+      "bios": "7E24v1E4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "B650M GAMING WIFI": {
-      "bios": "7E30v1F3",
-      "date": "2026-09-21",
+      "bios": "7E30v1F4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "B650M GAMING WIFI6E": {
@@ -2119,8 +2119,8 @@
       "vendor": "asrock"
     },
     "B650M PROJECT ZERO": {
-      "bios": "7E09v1I4",
-      "date": "2026-09-11",
+      "bios": "7E09v1I5",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "B650M S2H": {
@@ -3414,14 +3414,14 @@
       "vendor": "gigabyte"
     },
     "B850 Challenger WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-08",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://www.asrock.com/mb/AMD/B850%20Challenger%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B850 Challenger WiFi White": {
-      "bios": "4.60",
-      "date": "2026-10-08",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://www.asrock.com/mb/AMD/B850%20Challenger%20WiFi%20White/BIOS.html",
       "vendor": "asrock"
     },
@@ -3488,8 +3488,8 @@
       "vendor": "gigabyte"
     },
     "B850 LiveMixer WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-08",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://www.asrock.com/mb/AMD/B850%20LiveMixer%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -3541,20 +3541,20 @@
       "vendor": "asrock"
     },
     "B850 Riptide WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-07",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://pg.asrock.com/mb/AMD/B850%20Riptide%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B850 Rock WiFi 7": {
-      "bios": "4.60",
-      "date": "2026-10-08",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://www.asrock.com/mb/AMD/B850%20Rock%20WiFi%207/BIOS.html",
       "vendor": "asrock"
     },
     "B850 Steel Legend WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-07",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://www.asrock.com/mb/AMD/B850%20Steel%20Legend%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -6898,8 +6898,8 @@
       "vendor": "msi"
     },
     "MAG B650 TOMAHAWK WIFI": {
-      "bios": "7D75v1R3",
-      "date": "2026-09-09",
+      "bios": "7D75v1R4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "MAG B650M MORTAR": {
@@ -7109,8 +7109,8 @@
       "vendor": "msi"
     },
     "MAG X670E TOMAHAWK WIFI": {
-      "bios": "7E12v1L3",
-      "date": "2026-09-09",
+      "bios": "7E12v1L4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "MAG X870 TOMAHAWK WIFI": {
@@ -7301,8 +7301,8 @@
       "vendor": "msi"
     },
     "MEG X670E ACE": {
-      "bios": "7D69v1P3",
-      "date": "2026-09-11",
+      "bios": "7D69v1P4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "MEG X670E GODLIKE": {
@@ -7491,8 +7491,8 @@
       "vendor": "msi"
     },
     "MPG B650 EDGE WIFI": {
-      "bios": "7E10v1N4",
-      "date": "2026-09-09",
+      "bios": "7E10v1N5",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "MPG B650I EDGE WIFI": {
@@ -7557,8 +7557,8 @@
       "vendor": "msi"
     },
     "MPG X670E CARBON WIFI": {
-      "bios": "7D70v1S3",
-      "date": "2026-09-11",
+      "bios": "7D70v1S4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "MPG X870E CARBON MAX WIFI": {
@@ -7572,8 +7572,8 @@
       "vendor": "msi"
     },
     "MPG X870E EDGE TI WIFI": {
-      "bios": "7E59v1A93",
-      "date": "2026-09-07",
+      "bios": "7E59v1A95",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "MPG X870I EDGE TI EVO WIFI": {
@@ -8988,20 +8988,20 @@
       "vendor": "asus"
     },
     "PRIME H510M-A": {
-      "bios": "3002",
-      "date": "2026-06-26",
+      "bios": "3004",
+      "date": "2026-12-07",
       "url": "https://www.asus.com/supportonly/PRIME%20H510M-A/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME H510M-A R2.0": {
-      "bios": "3006",
-      "date": "2026-06-26",
+      "bios": "3008",
+      "date": "2026-12-07",
       "url": "https://www.asus.com/supportonly/PRIME%20H510M-A%20R2.0/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME H510M-A R2.0-CSM": {
-      "bios": "3006",
-      "date": "2026-06-26",
+      "bios": "3008",
+      "date": "2026-12-07",
       "url": "https://www.asus.com/supportonly/PRIME%20H510M-A%20R2.0-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9018,8 +9018,8 @@
       "vendor": "asus"
     },
     "PRIME H510M-A/CSM": {
-      "bios": "3002",
-      "date": "2026-06-26",
+      "bios": "3004",
+      "date": "2026-12-07",
       "url": "https://www.asus.com/supportonly/PRIME%20H510M-A%2FCSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9120,8 +9120,8 @@
       "vendor": "asus"
     },
     "PRIME H610I-PLUS": {
-      "bios": "4003",
-      "date": "2026-06-01",
+      "bios": "4007",
+      "date": "2026-12-07",
       "url": "https://www.asus.com/supportonly/PRIME%20H610I-PLUS/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9138,8 +9138,8 @@
       "vendor": "asus"
     },
     "PRIME H610I-PLUS-CSM": {
-      "bios": "4003",
-      "date": "2026-06-01",
+      "bios": "4007",
+      "date": "2026-12-07",
       "url": "https://www.asus.com/supportonly/PRIME%20H610I-PLUS-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -10063,11 +10063,8 @@
       "vendor": "msi"
     },
     "PRO B550M-B": {
-      "bios": "7D14vH2",
-      "date": "2026-10-19",
-      "supersedes": [
-        "7D14vH21"
-      ],
+      "bios": "7D14vH3",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "Pro B550M-C/CSM": {
@@ -10113,13 +10110,13 @@
       "vendor": "asus"
     },
     "PRO B650-A WIFI": {
-      "bios": "7D75vA93",
-      "date": "2026-09-09",
+      "bios": "7D75vA94",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "PRO B650-P WIFI": {
-      "bios": "7D78v1M3",
-      "date": "2026-09-11",
+      "bios": "7D78v1M4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "PRO B650-S": {
@@ -10133,23 +10130,23 @@
       "vendor": "msi"
     },
     "PRO B650-VC WIFI": {
-      "bios": "7D78v1M3",
-      "date": "2026-09-11",
+      "bios": "7D78v1M4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "PRO B650-VC WIFI II": {
-      "bios": "7E18v1E3",
-      "date": "2026-09-09",
+      "bios": "7E18v1E4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "PRO B650M-A": {
-      "bios": "7D77v1T3",
-      "date": "2026-09-11",
+      "bios": "7D77v1T4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "PRO B650M-A WIFI": {
-      "bios": "7D77v1T3",
-      "date": "2026-09-11",
+      "bios": "7D77v1T4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "PRO B650M-B": {
@@ -10169,8 +10166,8 @@
       "vendor": "msi"
     },
     "PRO B650M-P": {
-      "bios": "7E27v1J3",
-      "date": "2026-09-11",
+      "bios": "7E27v1J4",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "PRO B650M-X": {
@@ -14038,8 +14035,8 @@
       "vendor": "gigabyte"
     },
     "X670E GAMING PLUS WIFI": {
-      "bios": "7E16v1D4",
-      "date": "2026-09-09",
+      "bios": "7E16v1D5",
+      "date": "2026-12-07",
       "vendor": "msi"
     },
     "X670E PG Lightning": {
@@ -14225,8 +14222,8 @@
       "vendor": "asrock"
     },
     "X870 Taichi Creator": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://www.asrock.com/mb/AMD/X870%20Taichi%20Creator/BIOS.html",
       "vendor": "asrock"
     },
@@ -14361,14 +14358,14 @@
       "vendor": "asrock"
     },
     "X870E Taichi": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://www.asrock.com/mb/AMD/X870E%20Taichi/BIOS.html",
       "vendor": "asrock"
     },
     "X870E Taichi Lite": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-07",
       "url": "https://www.asrock.com/mb/AMD/X870E%20Taichi%20Lite/BIOS.html",
       "vendor": "asrock"
     },
@@ -15821,8 +15818,8 @@
   "motherboardConflicts": {
     "B650M GAMING PLUS WIFI": {
       "msi": {
-        "bios": "7E24v1E3",
-        "date": "2026-09-09"
+        "bios": "7E24v1E4",
+        "date": "2026-12-07"
       },
       "gigabyte": {
         "bios": "F40",
@@ -15833,8 +15830,8 @@
     },
     "B650M GAMING WIFI": {
       "msi": {
-        "bios": "7E30v1F3",
-        "date": "2026-09-21"
+        "bios": "7E30v1F4",
+        "date": "2026-12-07"
       },
       "gigabyte": {
         "bios": "F40",
