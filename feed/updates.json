@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-08T19:00:46Z",
+  "updated": "2026-12-08T22:02:51Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-08T19:00:49Z",
-    "amd.chipset": "2026-12-08T19:00:49Z",
-    "windowsBuilds": "2026-12-08T19:00:50Z",
-    "motherboards.msi": "2026-12-08T00:14:10Z",
-    "motherboards.gigabyte": "2026-12-08T00:14:10Z",
-    "motherboards.asrock": "2026-12-08T00:14:10Z",
-    "motherboards.asus": "2026-12-08T00:14:10Z",
-    "dell": "2026-12-08T00:14:15Z",
-    "intel.chipset": "2026-12-08T19:01:18Z",
-    "intel.arc": "2026-12-08T19:01:18Z",
-    "intel.xe": "2026-12-08T19:01:18Z",
-    "intel.rst20": "2026-12-08T19:01:18Z",
-    "intel.rst21": "2026-12-08T19:01:18Z",
-    "intel.chipsetInf": "2026-12-08T19:01:18Z",
-    "nvidia": "2026-12-08T19:01:19Z"
+    "amd.windows": "2026-12-08T22:02:52Z",
+    "amd.chipset": "2026-12-08T22:02:53Z",
+    "windowsBuilds": "2026-12-08T22:02:54Z",
+    "motherboards.msi": "2026-12-08T22:16:40Z",
+    "motherboards.gigabyte": "2026-12-08T22:16:40Z",
+    "motherboards.asrock": "2026-12-08T22:16:40Z",
+    "motherboards.asus": "2026-12-08T22:16:40Z",
+    "dell": "2026-12-08T22:16:47Z",
+    "intel.chipset": "2026-12-08T22:17:03Z",
+    "intel.arc": "2026-12-08T22:17:03Z",
+    "intel.xe": "2026-12-08T22:17:03Z",
+    "intel.rst20": "2026-12-08T22:17:03Z",
+    "intel.rst21": "2026-12-08T22:17:03Z",
+    "intel.chipsetInf": "2026-12-08T22:17:03Z",
+    "nvidia": "2026-12-08T22:17:04Z"
   },
   "amd": {
     "windows": {
@@ -96,9 +96,9 @@
       "eosEnterprise": "2027-10-12"
     },
     "23H2": {
-      "build": "22631.7711",
-      "date": "2026-11-10",
-      "kb": "KB5131087",
+      "build": "22631.7783",
+      "date": "2026-12-08",
+      "kb": "KB5134650",
       "eosHome": "2025-11-11",
       "eosEnterprise": "2026-11-10"
     },
@@ -4167,8 +4167,8 @@
       "vendor": "asrock"
     },
     "B860M MAX GAMING AX": {
-      "bios": "3410",
-      "date": "2026-11-16",
+      "bios": "3411",
+      "date": "2026-12-08",
       "url": "https://www.asus.com/supportonly/B860M%20MAX%20GAMING%20AX/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9042,14 +9042,14 @@
       "vendor": "asus"
     },
     "PRIME H510M-E R2.0": {
-      "bios": "3006",
-      "date": "2026-06-26",
+      "bios": "3008",
+      "date": "2026-12-08",
       "url": "https://www.asus.com/supportonly/PRIME%20H510M-E%20R2.0/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME H510M-E R2.0-CSM": {
-      "bios": "3006",
-      "date": "2026-06-26",
+      "bios": "3008",
+      "date": "2026-12-08",
       "url": "https://www.asus.com/supportonly/PRIME%20H510M-E%20R2.0-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9162,8 +9162,8 @@
       "vendor": "asus"
     },
     "PRIME H610M-A WIFI": {
-      "bios": "4004",
-      "date": "2026-07-07",
+      "bios": "4007",
+      "date": "2026-12-08",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-A%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9180,8 +9180,8 @@
       "vendor": "asus"
     },
     "PRIME H610M-A WIFI-CSM": {
-      "bios": "4004",
-      "date": "2026-07-07",
+      "bios": "4007",
+      "date": "2026-12-08",
       "url": "https://www.asus.com/supportonly/PRIME%20H610M-A%20WIFI-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -14186,26 +14186,26 @@
       "vendor": "asus"
     },
     "X870 Nova WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-08",
       "url": "https://pg.asrock.com/mb/AMD/X870%20Nova%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "X870 Pro RS": {
-      "bios": "4.60",
-      "date": "2026-10-07",
+      "bios": "4.70",
+      "date": "2026-12-08",
       "url": "https://www.asrock.com/mb/AMD/X870%20Pro%20RS/BIOS.html",
       "vendor": "asrock"
     },
     "X870 Pro RS WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-07",
+      "bios": "4.70",
+      "date": "2026-12-08",
       "url": "https://www.asrock.com/mb/AMD/X870%20Pro%20RS%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "X870 Pro-A WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-07",
+      "bios": "4.70",
+      "date": "2026-12-08",
       "url": "https://www.asrock.com/mb/AMD/X870%20Pro-A%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -14322,14 +14322,14 @@
       "vendor": "gigabyte"
     },
     "X870E Challenger WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-08",
       "url": "https://www.asrock.com/mb/AMD/X870E%20Challenger%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "X870E Challenger WiFi White": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-08",
       "url": "https://www.asrock.com/mb/AMD/X870E%20Challenger%20WiFi%20White/BIOS.html",
       "vendor": "asrock"
     },
@@ -14352,8 +14352,8 @@
       "vendor": "msi"
     },
     "X870E Nova WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-08",
       "url": "https://pg.asrock.com/mb/AMD/X870E%20Nova%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -15336,14 +15336,14 @@
       "vendor": "asrock"
     },
     "Z790 Pro RS": {
-      "bios": "19.03",
-      "date": "2026-06-22",
+      "bios": "20.03",
+      "date": "2026-12-08",
       "url": "https://www.asrock.com/mb/Intel/Z790%20Pro%20RS/BIOS.html",
       "vendor": "asrock"
     },
     "Z790 Pro RS WiFi": {
-      "bios": "17.03",
-      "date": "2026-06-22",
+      "bios": "18.03",
+      "date": "2026-12-08",
       "url": "https://www.asrock.com/mb/Intel/Z790%20Pro%20RS%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
