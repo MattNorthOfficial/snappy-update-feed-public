@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-08T22:02:51Z",
+  "updated": "2026-12-09T11:56:41Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-08T22:02:52Z",
-    "amd.chipset": "2026-12-08T22:02:53Z",
-    "windowsBuilds": "2026-12-08T22:02:54Z",
+    "amd.windows": "2026-12-09T11:56:42Z",
+    "amd.chipset": "2026-12-09T11:56:42Z",
+    "windowsBuilds": "2026-12-09T11:56:43Z",
     "motherboards.msi": "2026-12-08T22:16:40Z",
     "motherboards.gigabyte": "2026-12-08T22:16:40Z",
     "motherboards.asrock": "2026-12-08T22:16:40Z",
     "motherboards.asus": "2026-12-08T22:16:40Z",
     "dell": "2026-12-08T22:16:47Z",
-    "intel.chipset": "2026-12-08T22:17:03Z",
-    "intel.arc": "2026-12-08T22:17:03Z",
-    "intel.xe": "2026-12-08T22:17:03Z",
-    "intel.rst20": "2026-12-08T22:17:03Z",
-    "intel.rst21": "2026-12-08T22:17:03Z",
-    "intel.chipsetInf": "2026-12-08T22:17:03Z",
-    "nvidia": "2026-12-08T22:17:04Z"
+    "intel.chipset": "2026-12-09T11:57:01Z",
+    "intel.arc": "2026-12-09T11:57:01Z",
+    "intel.xe": "2026-12-09T11:57:01Z",
+    "intel.rst20": "2026-12-09T11:57:01Z",
+    "intel.rst21": "2026-12-09T11:57:01Z",
+    "intel.chipsetInf": "2026-12-09T11:57:01Z",
+    "nvidia": "2026-12-09T11:57:02Z"
   },
   "amd": {
     "windows": {
@@ -96,9 +96,9 @@
       "eosEnterprise": "2027-10-12"
     },
     "23H2": {
-      "build": "22631.7783",
-      "date": "2026-12-08",
-      "kb": "KB5134650",
+      "build": "22631.7711",
+      "date": "2026-11-10",
+      "kb": "KB5131087",
       "eosHome": "2025-11-11",
       "eosEnterprise": "2026-11-10"
     },
