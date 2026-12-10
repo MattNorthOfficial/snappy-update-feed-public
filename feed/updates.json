@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-09T11:56:41Z",
+  "updated": "2026-12-10T01:04:47Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-09T11:56:42Z",
-    "amd.chipset": "2026-12-09T11:56:42Z",
-    "windowsBuilds": "2026-12-09T11:56:43Z",
-    "motherboards.msi": "2026-12-08T22:16:40Z",
-    "motherboards.gigabyte": "2026-12-08T22:16:40Z",
-    "motherboards.asrock": "2026-12-08T22:16:40Z",
-    "motherboards.asus": "2026-12-08T22:16:40Z",
-    "dell": "2026-12-08T22:16:47Z",
-    "intel.chipset": "2026-12-09T11:57:01Z",
-    "intel.arc": "2026-12-09T11:57:01Z",
-    "intel.xe": "2026-12-09T11:57:01Z",
-    "intel.rst20": "2026-12-09T11:57:01Z",
-    "intel.rst21": "2026-12-09T11:57:01Z",
-    "intel.chipsetInf": "2026-12-09T11:57:01Z",
-    "nvidia": "2026-12-09T11:57:02Z"
+    "amd.windows": "2026-12-10T01:04:49Z",
+    "amd.chipset": "2026-12-10T01:04:49Z",
+    "windowsBuilds": "2026-12-10T01:04:54Z",
+    "motherboards.msi": "2026-12-10T01:18:36Z",
+    "motherboards.gigabyte": "2026-12-10T01:18:36Z",
+    "motherboards.asrock": "2026-12-10T01:18:36Z",
+    "motherboards.asus": "2026-12-10T01:18:36Z",
+    "dell": "2026-12-10T01:21:43Z",
+    "intel.chipset": "2026-12-10T01:21:54Z",
+    "intel.arc": "2026-12-10T01:21:54Z",
+    "intel.xe": "2026-12-10T01:21:54Z",
+    "intel.rst20": "2026-12-10T01:21:54Z",
+    "intel.rst21": "2026-12-10T01:21:54Z",
+    "intel.chipsetInf": "2026-12-10T01:21:54Z",
+    "nvidia": "2026-12-10T01:21:56Z"
   },
   "amd": {
     "windows": {
@@ -1709,13 +1709,13 @@
       "vendor": "gigabyte"
     },
     "B650 GAMING PLUS": {
-      "bios": "7E26v1O4",
-      "date": "2026-09-09",
+      "bios": "7E26v1O5",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "B650 GAMING PLUS WIFI": {
-      "bios": "7E26v1O4",
-      "date": "2026-09-09",
+      "bios": "7E26v1O5",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "B650 GAMING X": {
@@ -1776,8 +1776,8 @@
       "vendor": "asrock"
     },
     "B650 Steel Legend WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-13",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B650%20Steel%20Legend%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -2095,14 +2095,14 @@
       "vendor": "asrock"
     },
     "B650M Pro X3D": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B650M%20Pro%20X3D/BIOS.html",
       "vendor": "asrock"
     },
     "B650M Pro X3D WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-13",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B650M%20Pro%20X3D%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -3762,32 +3762,32 @@
       "vendor": "asrock"
     },
     "B850M Pro RS": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Pro%20RS/BIOS.html",
       "vendor": "asrock"
     },
     "B850M Pro RS WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Pro%20RS%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B850M Pro RS WiFi White": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Pro%20RS%20WiFi%20White/BIOS.html",
       "vendor": "asrock"
     },
     "B850M Pro-A": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Pro-A/BIOS.html",
       "vendor": "asrock"
     },
     "B850M Pro-A WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -3834,8 +3834,8 @@
       "vendor": "asrock"
     },
     "B850M-X R2.0": {
-      "bios": "4.60",
-      "date": "2026-10-15",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B850M-X%20R2.0/BIOS.html",
       "vendor": "asrock"
     },
@@ -3846,8 +3846,8 @@
       "vendor": "asrock"
     },
     "B850M-X WiFi R2.0": {
-      "bios": "4.60",
-      "date": "2026-10-15",
+      "bios": "4.70",
+      "date": "2026-12-09",
       "url": "https://www.asrock.com/mb/AMD/B850M-X%20WiFi%20R2.0/BIOS.html",
       "vendor": "asrock"
     },
@@ -7496,8 +7496,8 @@
       "vendor": "msi"
     },
     "MPG B650I EDGE WIFI": {
-      "bios": "7D73v1L3",
-      "date": "2026-09-09",
+      "bios": "7D73v1L4",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "MPG B760I EDGE WIFI": {
@@ -10001,8 +10001,8 @@
       "vendor": "asus"
     },
     "PRO A620M-B": {
-      "bios": "7E28vB63",
-      "date": "2026-09-09",
+      "bios": "7E28vB64",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "PRO A620M-C EX": {
@@ -10023,8 +10023,8 @@
       "vendor": "asus"
     },
     "PRO A620M-E": {
-      "bios": "7E28v1L4",
-      "date": "2026-09-09",
+      "bios": "7E28v1L5",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "Pro B460M-C/CSM": {
@@ -10120,13 +10120,13 @@
       "vendor": "msi"
     },
     "PRO B650-S": {
-      "bios": "7E26v1O4",
-      "date": "2026-09-09",
+      "bios": "7E26v1O5",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "PRO B650-S WIFI": {
-      "bios": "7E26v1O4",
-      "date": "2026-09-09",
+      "bios": "7E26v1O5",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "PRO B650-VC WIFI": {
@@ -10150,8 +10150,8 @@
       "vendor": "msi"
     },
     "PRO B650M-B": {
-      "bios": "7E28vAJ3",
-      "date": "2026-09-09",
+      "bios": "7E28vAJ4",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "Pro B650M-CT-CSM": {
@@ -10161,8 +10161,8 @@
       "vendor": "asus"
     },
     "PRO B650M-E": {
-      "bios": "7E28v2F3",
-      "date": "2026-09-09",
+      "bios": "7E28v2F4",
+      "date": "2026-12-09",
       "vendor": "msi"
     },
     "PRO B650M-P": {
@@ -10817,8 +10817,8 @@
       "vendor": "asus"
     },
     "Pro Q570M-C/CSM": {
-      "bios": "3002",
-      "date": "2026-06-26",
+      "bios": "3004",
+      "date": "2026-12-09",
       "url": "https://www.asus.com/supportonly/Pro%20Q570M-C%2FCSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -23147,14 +23147,14 @@
       "url": "https://downloads.dell.com/FOLDER15126151M/1/Dell_Pro_TC_Q9M1260_1.9.0.exe"
     },
     "0DB1": {
-      "bios": "1.12.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15085957M/1/Dell_EC24260_EC27260_1.12.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-12-04",
+      "url": "https://downloads.dell.com/FOLDER15171981M/1/Dell_EC24260_EC27260_1.13.0.exe"
     },
     "0DB2": {
-      "bios": "1.12.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15085957M/1/Dell_EC24260_EC27260_1.12.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-12-04",
+      "url": "https://downloads.dell.com/FOLDER15171981M/1/Dell_EC24260_EC27260_1.13.0.exe"
     },
     "0DB3": {
       "bios": "1.5.0",
@@ -23282,9 +23282,9 @@
       "url": "https://downloads.dell.com/FOLDER15222804M/1/Dell_Pro_QBT1250_QBS1250_QBM1250_QCT1250_QCS1250_QCM1250_SEMB_1.21.0.exe"
     },
     "0DF9": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15123781M/1/Dell_Pro_Precision_Tower_PW7T1260_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-03",
+      "url": "https://downloads.dell.com/FOLDER15223981M/1/Dell_Pro_Precision_Tower_PW7T1260_1.21.0.exe"
     },
     "0DFA": {
       "bios": "1.20.0",
@@ -23717,9 +23717,9 @@
       "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0E78": {
-      "bios": "1.20.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15123781M/1/Dell_Pro_Precision_Tower_PW7T1260_1.20.0.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-03",
+      "url": "https://downloads.dell.com/FOLDER15223981M/1/Dell_Pro_Precision_Tower_PW7T1260_1.21.0.exe"
     },
     "0E79": {
       "bios": "1.20.2",
