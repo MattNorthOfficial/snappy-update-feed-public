@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-10T01:04:47Z",
+  "updated": "2026-12-10T23:28:23Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-10T01:04:49Z",
-    "amd.chipset": "2026-12-10T01:04:49Z",
-    "windowsBuilds": "2026-12-10T01:04:54Z",
+    "amd.windows": "2026-12-10T23:28:25Z",
+    "amd.chipset": "2026-12-10T23:28:25Z",
+    "windowsBuilds": "2026-12-10T23:28:27Z",
     "motherboards.msi": "2026-12-10T01:18:36Z",
     "motherboards.gigabyte": "2026-12-10T01:18:36Z",
     "motherboards.asrock": "2026-12-10T01:18:36Z",
     "motherboards.asus": "2026-12-10T01:18:36Z",
     "dell": "2026-12-10T01:21:43Z",
-    "intel.chipset": "2026-12-10T01:21:54Z",
-    "intel.arc": "2026-12-10T01:21:54Z",
-    "intel.xe": "2026-12-10T01:21:54Z",
-    "intel.rst20": "2026-12-10T01:21:54Z",
-    "intel.rst21": "2026-12-10T01:21:54Z",
-    "intel.chipsetInf": "2026-12-10T01:21:54Z",
-    "nvidia": "2026-12-10T01:21:56Z"
+    "intel.chipset": "2026-12-10T23:28:58Z",
+    "intel.arc": "2026-12-10T23:28:58Z",
+    "intel.xe": "2026-12-10T23:28:58Z",
+    "intel.rst20": "2026-12-10T23:28:58Z",
+    "intel.rst21": "2026-12-10T23:28:58Z",
+    "intel.chipsetInf": "2026-12-10T23:28:58Z",
+    "nvidia": "2026-12-10T23:28:58Z"
   },
   "amd": {
     "windows": {
@@ -68,30 +68,30 @@
   },
   "windowsBuilds": {
     "26H2": {
-      "build": "26300.10248",
-      "date": "2026-12-08",
-      "kb": "KB5135566",
+      "build": "26300.10251",
+      "date": "2026-12-10",
+      "kb": "KB5143579",
       "eosHome": "2028-10-10",
       "eosEnterprise": "2029-10-09"
     },
     "26H1": {
-      "build": "28000.3779",
-      "date": "2026-12-08",
-      "kb": "KB5135564",
+      "build": "28000.3782",
+      "date": "2026-12-10",
+      "kb": "KB5143578",
       "eosHome": "2028-03-14",
       "eosEnterprise": "2029-03-13"
     },
     "25H2": {
-      "build": "26200.10248",
-      "date": "2026-12-08",
-      "kb": "KB5135566",
+      "build": "26200.10251",
+      "date": "2026-12-10",
+      "kb": "KB5143579",
       "eosHome": "2027-10-12",
       "eosEnterprise": "2028-10-10"
     },
     "24H2": {
-      "build": "26100.10248",
-      "date": "2026-12-08",
-      "kb": "KB5135566",
+      "build": "26100.10251",
+      "date": "2026-12-10",
+      "kb": "KB5143579",
       "eosHome": "2026-10-13",
       "eosEnterprise": "2027-10-12"
     },
@@ -119,9 +119,9 @@
   },
   "windows10Builds": {
     "22H2": {
-      "build": "19045.7940",
-      "date": "2026-12-08",
-      "kb": "KB5134642",
+      "build": "19045.7943",
+      "date": "2026-12-10",
+      "kb": "KB5143583",
       "consumerEsuEnds": "2027-10-12"
     }
   },
