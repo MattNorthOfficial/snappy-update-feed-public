@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-10T23:28:23Z",
+  "updated": "2026-12-11T03:47:08Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -13,21 +13,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-10T23:28:25Z",
-    "amd.chipset": "2026-12-10T23:28:25Z",
-    "windowsBuilds": "2026-12-10T23:28:27Z",
-    "motherboards.msi": "2026-12-10T01:18:36Z",
-    "motherboards.gigabyte": "2026-12-10T01:18:36Z",
-    "motherboards.asrock": "2026-12-10T01:18:36Z",
-    "motherboards.asus": "2026-12-10T01:18:36Z",
-    "dell": "2026-12-10T01:21:43Z",
-    "intel.chipset": "2026-12-10T23:28:58Z",
-    "intel.arc": "2026-12-10T23:28:58Z",
-    "intel.xe": "2026-12-10T23:28:58Z",
-    "intel.rst20": "2026-12-10T23:28:58Z",
-    "intel.rst21": "2026-12-10T23:28:58Z",
-    "intel.chipsetInf": "2026-12-10T23:28:58Z",
-    "nvidia": "2026-12-10T23:28:58Z"
+    "amd.windows": "2026-12-11T03:47:10Z",
+    "amd.chipset": "2026-12-11T03:47:11Z",
+    "windowsBuilds": "2026-12-11T03:47:13Z",
+    "motherboards.msi": "2026-12-11T04:00:44Z",
+    "motherboards.gigabyte": "2026-12-11T04:00:44Z",
+    "motherboards.asrock": "2026-12-11T04:00:44Z",
+    "motherboards.asus": "2026-12-11T04:00:44Z",
+    "dell": "2026-12-11T04:00:52Z",
+    "intel.chipset": "2026-12-11T04:01:04Z",
+    "intel.arc": "2026-12-11T04:01:04Z",
+    "intel.xe": "2026-12-11T04:01:04Z",
+    "intel.rst20": "2026-12-11T04:01:04Z",
+    "intel.rst21": "2026-12-11T04:01:04Z",
+    "intel.chipsetInf": "2026-12-11T04:01:04Z",
+    "nvidia": "2026-12-11T04:01:04Z"
   },
   "amd": {
     "windows": {
@@ -1770,8 +1770,8 @@
       "vendor": "asrock"
     },
     "B650 Rock WiFi 7": {
-      "bios": "4.60",
-      "date": "2026-10-19",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/AMD/B650%20Rock%20WiFi%207/BIOS.html",
       "vendor": "asrock"
     },
@@ -1891,8 +1891,8 @@
       "vendor": "gigabyte"
     },
     "B650EM DS3H WIFI6E": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650EM-DS3H-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -2053,14 +2053,14 @@
       "vendor": "gigabyte"
     },
     "B650M PG Lightning": {
-      "bios": "4.60",
-      "date": "2026-10-19",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://pg.asrock.com/mb/AMD/B650M%20PG%20Lightning/BIOS.html",
       "vendor": "asrock"
     },
     "B650M PG Lightning WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-19",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://pg.asrock.com/mb/AMD/B650M%20PG%20Lightning%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -2083,14 +2083,14 @@
       "vendor": "asrock"
     },
     "B650M Pro RS": {
-      "bios": "4.60",
-      "date": "2026-10-19",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/AMD/B650M%20Pro%20RS/BIOS.html",
       "vendor": "asrock"
     },
     "B650M Pro RS WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-19",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/AMD/B650M%20Pro%20RS%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -3289,6 +3289,12 @@
       "url": "https://www.asus.com/supportonly/B840M%20AYW%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
+    "B840M C": {
+      "bios": "F1",
+      "date": "2026-11-05",
+      "url": "https://www.gigabyte.com/Motherboard/B840M-C/support#Support-Bios",
+      "vendor": "gigabyte"
+    },
     "B840M D2H": {
       "bios": "F12",
       "date": "2026-05-21",
@@ -3346,8 +3352,8 @@
       "vendor": "msi"
     },
     "B840M GAMING X WIFI6E": {
-      "bios": "F5",
-      "date": "2026-05-21",
+      "bios": "F6",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-GAMING-X-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3370,9 +3376,9 @@
       "vendor": "asrock"
     },
     "B850 AI TOP": {
-      "bios": "F1",
-      "date": "2026-10-27",
-      "url": "https://www.gigabyte.com/Motherboard/B850-AI-TOP-rev-12/support#Support-Bios",
+      "bios": "FA3",
+      "date": "2026-12-07",
+      "url": "https://www.gigabyte.com/Motherboard/B850-AI-TOP-rev-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
@@ -3389,8 +3395,8 @@
       "vendor": "gigabyte"
     },
     "B850 AORUS ELITE X3D": {
-      "bios": "F1",
-      "date": "2026-05-13",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-AORUS-ELITE-X3D/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3401,8 +3407,8 @@
       "vendor": "gigabyte"
     },
     "B850 AORUS STEALTH": {
-      "bios": "F7",
-      "date": "2026-05-21",
+      "bios": "F8",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-AORUS-STEALTH/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3476,8 +3482,8 @@
       "vendor": "gigabyte"
     },
     "B850 GAMING WIFI7": {
-      "bios": "F1",
-      "date": "2026-10-29",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-GAMING-WIFI7/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3517,26 +3523,26 @@
       "vendor": "msi"
     },
     "B850 Pro RS": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/AMD/B850%20Pro%20RS/BIOS.html",
       "vendor": "asrock"
     },
     "B850 Pro RS WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/AMD/B850%20Pro%20RS%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B850 Pro-A": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/AMD/B850%20Pro-A/BIOS.html",
       "vendor": "asrock"
     },
     "B850 Pro-A WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/AMD/B850%20Pro-A%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -3633,20 +3639,20 @@
       "vendor": "gigabyte"
     },
     "B850M Challenger": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-11",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Challenger/BIOS.html",
       "vendor": "asrock"
     },
     "B850M Challenger WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-11",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Challenger%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B850M Challenger WiFi White": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-11",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Challenger%20WiFi%20White/BIOS.html",
       "vendor": "asrock"
     },
@@ -3792,20 +3798,20 @@
       "vendor": "asrock"
     },
     "B850M Riptide WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-08",
+      "bios": "4.70",
+      "date": "2026-12-11",
       "url": "https://pg.asrock.com/mb/AMD/B850M%20Riptide%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B850M Rock WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-12",
+      "bios": "4.70",
+      "date": "2026-12-11",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Rock%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B850M Steel Legend WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-08",
+      "bios": "4.70",
+      "date": "2026-12-11",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Steel%20Legend%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -7043,8 +7049,8 @@
       "vendor": "msi"
     },
     "MAG B850M GAMING PLUS MAX WIFI": {
-      "bios": "7F04v1A23",
-      "date": "2026-11-17",
+      "bios": "7F04v1A30",
+      "date": "2026-12-10",
       "vendor": "msi"
     },
     "MAG B850M GAMING PRO MAX WIFI": {
@@ -14084,8 +14090,8 @@
       "vendor": "gigabyte"
     },
     "X870 AORUS ELITE X3D": {
-      "bios": "F5",
-      "date": "2026-05-21",
+      "bios": "F6",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-X3D/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14096,14 +14102,14 @@
       "vendor": "gigabyte"
     },
     "X870 AORUS INFINITY": {
-      "bios": "F1",
-      "date": "2026-05-22",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-INFINITY/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870 AORUS STEALTH": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-STEALTH/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14115,8 +14121,8 @@
       "vendor": "gigabyte"
     },
     "X870 AORUS TACHYON ICE": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F10",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-TACHYON-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14127,14 +14133,14 @@
       "vendor": "asus"
     },
     "X870 Challenger WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-07",
+      "bios": "4.70",
+      "date": "2026-12-11",
       "url": "https://www.asrock.com/mb/AMD/X870%20Challenger%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "X870 Challenger WiFi White": {
-      "bios": "4.60",
-      "date": "2026-10-07",
+      "bios": "4.70",
+      "date": "2026-12-11",
       "url": "https://www.asrock.com/mb/AMD/X870%20Challenger%20WiFi%20White/BIOS.html",
       "vendor": "asrock"
     },
@@ -14210,14 +14216,14 @@
       "vendor": "asrock"
     },
     "X870 Riptide WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-07",
-      "url": "https://www.asrock.com/support/index.asp?cat=BIOS",
+      "bios": "4.70",
+      "date": "2026-12-10",
+      "url": "https://pg.asrock.com/mb/AMD/X870%20Riptide%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "X870 Steel Legend WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-07",
+      "bios": "4.70",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/AMD/X870%20Steel%20Legend%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -14316,8 +14322,8 @@
       "vendor": "gigabyte"
     },
     "X870E AORUS XTREME X3D AI TOP": {
-      "bios": "F7",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-XTREME-X3D-AI-TOP/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14340,8 +14346,8 @@
       "vendor": "gigabyte"
     },
     "X870E EAGLE X3D WIFI7": {
-      "bios": "F5",
-      "date": "2026-05-21",
+      "bios": "F6",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-EAGLE-X3D-WIFI7-rev-11/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
@@ -14382,9 +14388,9 @@
       "vendor": "asrock"
     },
     "X870I AORUS PRO ICE": {
-      "bios": "F11",
-      "date": "2026-05-21",
-      "url": "https://www.gigabyte.com/Motherboard/X870I-AORUS-PRO-ICE-rev-10/support#Support-Bios",
+      "bios": "FB1",
+      "date": "2026-12-07",
+      "url": "https://www.gigabyte.com/Motherboard/X870I-AORUS-PRO-ICE-rev-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
@@ -14395,8 +14401,8 @@
       "vendor": "gigabyte"
     },
     "X870M AORUS ELITE WIFI7 ICE": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870M-AORUS-ELITE-WIFI7-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -15330,8 +15336,8 @@
       "vendor": "asrock"
     },
     "Z790 PG-ITX/TB4": {
-      "bios": "19.01",
-      "date": "2026-06-29",
+      "bios": "19.02",
+      "date": "2026-12-10",
       "url": "https://pg.asrock.com/mb/Intel/Z790%20PG-ITXTB4/BIOS.html",
       "vendor": "asrock"
     },
@@ -15384,20 +15390,20 @@
       "vendor": "asrock"
     },
     "Z790 Taichi": {
-      "bios": "20.01",
-      "date": "2026-06-26",
+      "bios": "20.03",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/Intel/Z790%20Taichi/BIOS.html",
       "vendor": "asrock"
     },
     "Z790 Taichi Carrara": {
-      "bios": "20.01",
-      "date": "2026-06-26",
+      "bios": "20.03",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/Intel/Z790%20Taichi%20Carrara/BIOS.html",
       "vendor": "asrock"
     },
     "Z790 Taichi Lite": {
-      "bios": "13.01",
-      "date": "2026-06-26",
+      "bios": "13.03",
+      "date": "2026-12-10",
       "url": "https://www.asrock.com/mb/Intel/Z790%20Taichi%20Lite/BIOS.html",
       "vendor": "asrock"
     },
