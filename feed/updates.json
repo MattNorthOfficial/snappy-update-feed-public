@@ -1,33 +1,29 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-11T03:47:08Z",
+  "updated": "2026-12-12T03:40:49Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
       "commit": "07e2968fef8e3819a7ecd69c822301e06f5b467f"
-    },
-    "nvidiaGpuMap": {
-      "repository": "ZenitH-AT/nvidia-data",
-      "commit": "a94a519be9ec15b972533e501e47d5e8d67100c5"
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-11T03:47:10Z",
-    "amd.chipset": "2026-12-11T03:47:11Z",
-    "windowsBuilds": "2026-12-11T03:47:13Z",
-    "motherboards.msi": "2026-12-11T04:00:44Z",
-    "motherboards.gigabyte": "2026-12-11T04:00:44Z",
-    "motherboards.asrock": "2026-12-11T04:00:44Z",
-    "motherboards.asus": "2026-12-11T04:00:44Z",
-    "dell": "2026-12-11T04:00:52Z",
-    "intel.chipset": "2026-12-11T04:01:04Z",
-    "intel.arc": "2026-12-11T04:01:04Z",
-    "intel.xe": "2026-12-11T04:01:04Z",
-    "intel.rst20": "2026-12-11T04:01:04Z",
-    "intel.rst21": "2026-12-11T04:01:04Z",
-    "intel.chipsetInf": "2026-12-11T04:01:04Z",
-    "nvidia": "2026-12-11T04:01:04Z"
+    "amd.windows": "2026-12-12T03:40:51Z",
+    "amd.chipset": "2026-12-12T03:40:51Z",
+    "windowsBuilds": "2026-12-12T03:40:53Z",
+    "motherboards.msi": "2026-12-12T03:54:40Z",
+    "motherboards.gigabyte": "2026-12-12T03:54:40Z",
+    "motherboards.asrock": "2026-12-12T03:54:40Z",
+    "motherboards.asus": "2026-12-12T03:54:40Z",
+    "dell": "2026-12-12T03:56:50Z",
+    "intel.chipset": "2026-12-12T03:56:59Z",
+    "intel.arc": "2026-12-12T03:56:59Z",
+    "intel.xe": "2026-12-12T03:56:59Z",
+    "intel.rst20": "2026-12-12T03:56:59Z",
+    "intel.rst21": "2026-12-12T03:56:59Z",
+    "intel.chipsetInf": "2026-12-12T03:56:59Z",
+    "nvidia": "2026-12-12T03:57:00Z"
   },
   "amd": {
     "windows": {
@@ -385,8 +381,8 @@
       "vendor": "asrock"
     },
     "A620AM C": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F8",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/A620AM-C/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -445,8 +441,8 @@
       "vendor": "asrock"
     },
     "A620I AX": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/A620I-AX-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -458,14 +454,14 @@
       "vendor": "asrock"
     },
     "A620M C": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/A620M-C-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "A620M DS3H": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/A620M-DS3H-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -476,22 +472,22 @@
       "vendor": "msi"
     },
     "A620M GAMING X": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/A620M-GAMING-X-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "A620M GAMING X AX": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/A620M-GAMING-X-AX-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "A620M H": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/A620M-H-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -509,8 +505,8 @@
       "vendor": "asrock"
     },
     "A620M S2H": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/A620M-S2H-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -1651,59 +1647,59 @@
       "vendor": "asus"
     },
     "B650 AERO G": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-AERO-G-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650 AORUS ELITE": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-AORUS-ELITE-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650 AORUS ELITE AX": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-AORUS-ELITE-AX-rev-10-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650 AORUS ELITE AX ICE": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-AORUS-ELITE-AX-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650 AORUS ELITE AX V2": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-AORUS-ELITE-AX-V2/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650 AORUS ELITE V2": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-AORUS-ELITE-V2/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650 AORUS PRO AX": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-AORUS-PRO-AX-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650 EAGLE": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-EAGLE-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B650 EAGLE AX": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-EAGLE-AX-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
@@ -1719,22 +1715,22 @@
       "vendor": "msi"
     },
     "B650 GAMING X": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-GAMING-X-rev-10-11-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650 GAMING X AX": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-GAMING-X-AX-rev-10-11-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650 GAMING X AX V2": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-GAMING-X-AX-V2-rev-13/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
@@ -1782,58 +1778,58 @@
       "vendor": "asrock"
     },
     "B650 UD AC": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-UD-AC-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650 UD AX": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650-UD-AX-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650E AORUS ELITE X AX ICE": {
-      "bios": "F43",
-      "date": "2026-05-21",
+      "bios": "F44",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650E-AORUS-ELITE-X-AX-ICE-rev-10-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650E AORUS MASTER": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650E-AORUS-MASTER-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650E AORUS PRO X USB4": {
-      "bios": "F13",
-      "date": "2026-05-21",
+      "bios": "F14",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650E-AORUS-PRO-X-USB4-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650E AORUS STEALTH ICE": {
-      "bios": "F13",
-      "date": "2026-05-21",
+      "bios": "F14",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650E-AORUS-STEALTH-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650E AORUS TACHYON": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650E-AORUS-TACHYON-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650E EAGLE": {
-      "bios": "F4",
-      "date": "2026-05-20",
+      "bios": "F5",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650E-EAGLE/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650E EAGLE WIFI6E": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650E-EAGLE-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -1885,8 +1881,8 @@
       "vendor": "asrock"
     },
     "B650EM C": {
-      "bios": "F7",
-      "date": "2026-05-20",
+      "bios": "F8",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650EM-C/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -1897,8 +1893,8 @@
       "vendor": "gigabyte"
     },
     "B650EM FORCE WIFI6E": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650EM-FORCE-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -1909,15 +1905,15 @@
       "vendor": "asus"
     },
     "B650I AORUS ULTRA": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650I-AORUS-ULTRA-rev-13/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650I AX": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650I-AX-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -1929,28 +1925,28 @@
       "vendor": "asrock"
     },
     "B650M AORUS ELITE": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M AORUS ELITE AX": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-AX-rev-10-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M AORUS ELITE AX ICE": {
-      "bios": "F42",
-      "date": "2026-05-21",
+      "bios": "F43",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-AX-ICE-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650M AORUS PRO AX": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-AORUS-PRO-AX-rev-10-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -1961,55 +1957,55 @@
       "vendor": "msi"
     },
     "B650M C": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-C-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650M C V2": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-C-V2-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B650M C V3": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-C-V3-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M D2H": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-D2H-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M D2HP": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-D2HP-rev-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M D3HP": {
-      "bios": "FA8",
-      "date": "2026-05-21",
+      "bios": "FA9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-D3HP-rev-13/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M D3HP AX": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-D3HP-AX-rev-10-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M DS3H": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-DS3H-rev-10-11-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -2025,29 +2021,29 @@
       "vendor": "msi"
     },
     "B650M GAMING WIFI6E": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-GAMING-WIFI6E-rev-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M GAMING X AX": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-GAMING-X-AX-rev-10-11-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M H": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-H-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B650M K": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -2124,8 +2120,8 @@
       "vendor": "msi"
     },
     "B650M S2H": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B650M-S2H-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3260,8 +3256,8 @@
       "vendor": "asrock"
     },
     "B840 EAGLE WIFI6E": {
-      "bios": "F7",
-      "date": "2026-05-21",
+      "bios": "F8",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840-EAGLE-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3271,14 +3267,14 @@
       "vendor": "msi"
     },
     "B840 GAMING X WIFI6E": {
-      "bios": "F7",
-      "date": "2026-05-21",
+      "bios": "F8",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840-GAMING-X-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B840M AORUS ELITE WIFI6E": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-AORUS-ELITE-WIFI6E-rev-11/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
@@ -3290,54 +3286,54 @@
       "vendor": "asus"
     },
     "B840M C": {
-      "bios": "F1",
-      "date": "2026-11-05",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-C/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B840M D2H": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-D2H-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B840M D3HP": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-D3HP/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B840M D3HP WIFI6E": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-D3HP-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B840M DS3H": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-DS3H-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B840M DS3H WIFI6": {
-      "bios": "F7",
-      "date": "2026-05-21",
+      "bios": "F8",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-DS3H-WIFI6-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B840M EAGLE WIFI6": {
-      "bios": "F11",
-      "date": "2026-05-21",
+      "bios": "F12",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-EAGLE-WIFI6-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B840M FORCE WIFI6E": {
-      "bios": "F1",
-      "date": "2026-06-01",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-FORCE-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3358,8 +3354,8 @@
       "vendor": "gigabyte"
     },
     "B840M H": {
-      "bios": "F7",
-      "date": "2026-05-21",
+      "bios": "F8",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B840M-H/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3383,14 +3379,14 @@
       "vendor": "gigabyte"
     },
     "B850 AORUS ELITE WIFI7": {
-      "bios": "F11",
-      "date": "2026-05-21",
+      "bios": "F12",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-AORUS-ELITE-WIFI7-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850 AORUS ELITE WIFI7 ICE": {
-      "bios": "F11",
-      "date": "2026-05-21",
+      "bios": "F12",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-AORUS-ELITE-WIFI7-ICE-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3401,8 +3397,8 @@
       "vendor": "gigabyte"
     },
     "B850 AORUS ELITE-P ICE": {
-      "bios": "F1",
-      "date": "2026-05-14",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-AORUS-ELITE-P-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3413,8 +3409,8 @@
       "vendor": "gigabyte"
     },
     "B850 AORUS STEALTH ICE": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-AORUS-STEALTH-ICE-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3432,20 +3428,20 @@
       "vendor": "asrock"
     },
     "B850 EAGLE ICE": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-EAGLE-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850 EAGLE WIFI6E": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-EAGLE-WIFI6E-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850 EAGLE WIFI7 ICE": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F10",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-EAGLE-WIFI7-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3470,14 +3466,14 @@
       "vendor": "msi"
     },
     "B850 GAMING WIFI6": {
-      "bios": "F11",
-      "date": "2026-05-21",
+      "bios": "F12",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-GAMING-WIFI6-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850 GAMING WIFI6E": {
-      "bios": "F1",
-      "date": "2026-10-22",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-GAMING-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3488,8 +3484,8 @@
       "vendor": "gigabyte"
     },
     "B850 GAMING X WIFI6E": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-GAMING-X-WIFI6E-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3565,9 +3561,9 @@
       "vendor": "asrock"
     },
     "B850I AORUS PRO": {
-      "bios": "F1",
-      "date": "2026-10-16",
-      "url": "https://www.gigabyte.com/Motherboard/B850I-AORUS-PRO-rev-12/support#Support-Bios",
+      "bios": "F13",
+      "date": "2026-12-07",
+      "url": "https://www.gigabyte.com/Motherboard/B850I-AORUS-PRO-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
@@ -3578,45 +3574,45 @@
       "vendor": "asrock"
     },
     "B850M AORUS ELITE": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F10",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850M AORUS ELITE WIFI6E": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850M AORUS ELITE WIFI6E ICE": {
-      "bios": "F11",
-      "date": "2026-05-21",
+      "bios": "F12",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850M AORUS ELITE WIFI7 ICE-P": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F10",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI7-ICE-P/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850M AORUS PRO WIFI7": {
-      "bios": "FA1",
-      "date": "2026-08-12",
-      "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-PRO-WIFI7-rev-11/support#Support-Bios",
+      "bios": "F12",
+      "date": "2026-12-07",
+      "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-PRO-WIFI7-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B850M AORUS STEALTH": {
-      "bios": "F1",
-      "date": "2026-04-26",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-STEALTH/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850M AORUS STEALTH ICE": {
-      "bios": "F1",
-      "date": "2026-04-27",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-STEALTH-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3633,8 +3629,8 @@
       "vendor": "asus"
     },
     "B850M C": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-C/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3657,69 +3653,69 @@
       "vendor": "asrock"
     },
     "B850M D3HP": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-D3HP-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B850M DS3H": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-DS3H-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B850M DS3H ICE": {
-      "bios": "F11",
-      "date": "2026-05-21",
+      "bios": "F12",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-DS3H-ICE-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B850M EAGLE WIFI6E": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F10",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-EAGLE-WIFI6E-rev-11/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B850M EAGLE WIFI6E ICE": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F10",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-EAGLE-WIFI6E-ICE-rev-11/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B850M EAGLE WIFI7": {
-      "bios": "F5",
-      "date": "2026-05-21",
+      "bios": "F6",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-EAGLE-WIFI7/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850M FORCE": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-FORCE-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B850M FORCE V2": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-FORCE-V2/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850M FORCE WIFI6E": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-FORCE-WIFI6E-rev-12/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "B850M FORCE WIFI6E V2": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-FORCE-WIFI6E-V2/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -3749,8 +3745,8 @@
       "vendor": "msi"
     },
     "B850M GAMING X WIFI6E": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850M-GAMING-X-WIFI6E-rev-11/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
@@ -14004,39 +14000,39 @@
       "vendor": "asrock"
     },
     "X670 AORUS ELITE AX": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X670-AORUS-ELITE-AX-rev-10-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "X670 GAMING X AX": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X670-GAMING-X-AX-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X670 GAMING X AX V2": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X670-GAMING-X-AX-V2-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X670E AORUS MASTER": {
-      "bios": "F42",
-      "date": "2026-05-21",
+      "bios": "F43",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X670E-AORUS-MASTER-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X670E AORUS PRO X": {
-      "bios": "F40",
-      "date": "2026-05-21",
+      "bios": "F41",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X670E-AORUS-PRO-X/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X670E AORUS XTREME": {
-      "bios": "F41",
-      "date": "2026-05-21",
+      "bios": "F42",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X670E-AORUS-XTREME-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14076,15 +14072,15 @@
       "vendor": "asrock"
     },
     "X870 AORUS ELITE WIFI7": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-WIFI7-rev-10-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "X870 AORUS ELITE WIFI7 ICE": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-WIFI7-ICE-rev-10-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -14096,8 +14092,8 @@
       "vendor": "gigabyte"
     },
     "X870 AORUS ELITE X3D ICE": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-X3D-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14114,8 +14110,8 @@
       "vendor": "gigabyte"
     },
     "X870 AORUS STEALTH ICE": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F10",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-AORUS-STEALTH-ICE-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -14145,8 +14141,8 @@
       "vendor": "asrock"
     },
     "X870 EAGLE WIFI7": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-EAGLE-WIFI7-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14156,20 +14152,20 @@
       "vendor": "msi"
     },
     "X870 GAMING WIFI6": {
-      "bios": "F13",
-      "date": "2026-05-21",
+      "bios": "F14",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-GAMING-WIFI6-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870 GAMING WIFI7": {
-      "bios": "F1",
-      "date": "2026-07-07",
+      "bios": "F2",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-GAMING-WIFI7/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870 GAMING X WIFI7": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870-GAMING-X-WIFI7-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14234,90 +14230,90 @@
       "vendor": "asrock"
     },
     "X870E AERO X3D DARK WOOD": {
-      "bios": "F2",
-      "date": "2026-05-21",
+      "bios": "F4",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AERO-X3D-DARK-WOOD/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AERO X3D WOOD": {
-      "bios": "F5",
-      "date": "2026-05-20",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AERO-X3D-WOOD/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AORUS ELITE WIFI7": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-ELITE-WIFI7-rev-10-11/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "X870E AORUS ELITE WIFI7 ICE": {
-      "bios": "F10",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-ELITE-WIFI7-ICE-rev-12/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "X870E AORUS ELITE X3D": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-ELITE-X3D/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AORUS ELITE X3D ICE": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-ELITE-X3D-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AORUS MASTER": {
-      "bios": "F13",
-      "date": "2026-05-21",
+      "bios": "F14",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-MASTER/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AORUS MASTER X3D": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F8",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-MASTER-X3D/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AORUS MASTER X3D ICE": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F11",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-MASTER-X3D-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AORUS PRO": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-PRO-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "X870E AORUS PRO ICE": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-PRO-ICE-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "X870E AORUS PRO X3D": {
-      "bios": "F6",
-      "date": "2026-05-21",
+      "bios": "F7",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-PRO-X3D/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AORUS PRO X3D ICE": {
-      "bios": "F8",
-      "date": "2026-05-21",
+      "bios": "F9",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-PRO-X3D-ICE/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "X870E AORUS XTREME AI TOP": {
-      "bios": "F12",
-      "date": "2026-05-21",
+      "bios": "F13",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-XTREME-AI-TOP-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14340,8 +14336,8 @@
       "vendor": "asrock"
     },
     "X870E EAGLE WIFI7": {
-      "bios": "F4",
-      "date": "2026-05-21",
+      "bios": "F5",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870E-EAGLE-WIFI7/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -14395,8 +14391,8 @@
       "vendor": "gigabyte"
     },
     "X870M AORUS ELITE WIFI7": {
-      "bios": "F9",
-      "date": "2026-05-21",
+      "bios": "F10",
+      "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/X870M-AORUS-ELITE-WIFI7/support#Support-Bios",
       "vendor": "gigabyte"
     },
@@ -15828,8 +15824,8 @@
         "date": "2026-12-07"
       },
       "gigabyte": {
-        "bios": "F40",
-        "date": "2026-05-21",
+        "bios": "F41",
+        "date": "2026-12-07",
         "url": "https://www.gigabyte.com/Motherboard/B650M-GAMING-PLUS-WIFI-rev-10-11-12/support#Support-Bios",
         "revisionAmbiguous": true
       }
@@ -15840,8 +15836,8 @@
         "date": "2026-12-07"
       },
       "gigabyte": {
-        "bios": "F40",
-        "date": "2026-05-21",
+        "bios": "F41",
+        "date": "2026-12-07",
         "url": "https://www.gigabyte.com/Motherboard/B650M-GAMING-WIFI-rev-10/support#Support-Bios",
         "revisionAmbiguous": true
       }
@@ -15875,8 +15871,8 @@
         "date": "2026-11-20"
       },
       "gigabyte": {
-        "bios": "F6",
-        "date": "2026-05-21",
+        "bios": "F7",
+        "date": "2026-12-07",
         "url": "https://www.gigabyte.com/Motherboard/B840M-GAMING-PLUS-WIFI6E/support#Support-Bios"
       }
     }
@@ -22478,9 +22474,9 @@
       "url": "https://downloads.dell.com/FOLDER14965049M/1/Dell_Tower_Plus_EBT2250_1.21.0.exe"
     },
     "0CD9": {
-      "bios": "1.21.0",
-      "date": "2026-11-05",
-      "url": "https://downloads.dell.com/FOLDER15079242M/1/Dell_Pro_Rugged_RB14250_RA13250_1.21.0.exe"
+      "bios": "1.22.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15176004M/1/Dell_Pro_Rugged_RB14250_RA13250_1.22.0.exe"
     },
     "0CDA": {
       "bios": "1.21.0",
@@ -23013,14 +23009,14 @@
       "url": "https://downloads.dell.com/FOLDER14865828M/1/Dell_DB04255_DB14255_DB16255_1.13.0.exe"
     },
     "0D71": {
-      "bios": "1.16.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER15023346M/1/Dell_14_DC14255_1.16.0.exe"
+      "bios": "1.15.0",
+      "date": "2026-09-08",
+      "url": "https://downloads.dell.com/FOLDER14865847M/1/Dell_14_DC14255_1.15.0.exe"
     },
     "0D72": {
-      "bios": "1.16.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER15023346M/1/Dell_14_DC14255_1.16.0.exe"
+      "bios": "1.15.0",
+      "date": "2026-09-08",
+      "url": "https://downloads.dell.com/FOLDER14865847M/1/Dell_14_DC14255_1.15.0.exe"
     },
     "0D73": {
       "bios": "1.2.0",
@@ -23098,9 +23094,9 @@
       "url": "https://downloads.dell.com/FOLDER15203577M/1/XPS_16_DX16263_1_3_1.exe"
     },
     "0D92": {
-      "bios": "1.16.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER15023346M/1/Dell_14_DC14255_1.16.0.exe"
+      "bios": "1.15.0",
+      "date": "2026-09-08",
+      "url": "https://downloads.dell.com/FOLDER14865847M/1/Dell_14_DC14255_1.15.0.exe"
     },
     "0D93": {
       "bios": "1.14.0",
@@ -23208,9 +23204,9 @@
       "url": "https://downloads.dell.com/FOLDER15141483M/1/Alienware_Area-51_AAT2265_1.11.1.exe"
     },
     "0DD6": {
-      "bios": "1.9.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER15092602M/1/Dell_Pro_14_Premium_PA14260_1.9.0.exe"
+      "bios": "1.10.0",
+      "date": "2026-12-10",
+      "url": "https://downloads.dell.com/FOLDER15174980M/1/Dell_Pro_14_Premium_PA14260_1.10.0.exe"
     },
     "0DD7": {
       "bios": "2.8.0",
@@ -23903,9 +23899,9 @@
       "url": "https://downloads.dell.com/FOLDER15101048M/1/Alienware_15_DA15260_1.5.0.exe"
     },
     "0EC9": {
-      "bios": "A01",
-      "date": "2026-09-07",
-      "url": "https://downloads.dell.com/FOLDER14987799M/1/Dell_14S_DS14270_1.1.0.exe"
+      "bios": "A03",
+      "date": "2026-12-04",
+      "url": "https://downloads.dell.com/FOLDER15237725M/1/Dell_14S_DS14270_1.3.0.exe"
     },
     "0ECD": {
       "bios": "1.3.0",
@@ -23975,9 +23971,9 @@
       "download": "https://downloadmirror.intel.com/925343/SetupChipset.exe"
     },
     "arc": {
-      "version": "32.0.101.9175",
+      "version": "32.0.101.9261",
       "url": "https://www.intel.com/content/www/us/en/download/785597/intel-arc-graphics-windows.html",
-      "download": "https://downloadmirror.intel.com/932449/gfx_win_101.9175.exe"
+      "download": "https://downloadmirror.intel.com/934965/gfx_win_101.9261.exe"
     },
     "xe": {
       "version": "32.0.101.7095",
