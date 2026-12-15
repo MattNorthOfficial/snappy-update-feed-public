@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-12T03:40:49Z",
+  "updated": "2026-12-15T07:54:48Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-12T03:40:51Z",
-    "amd.chipset": "2026-12-12T03:40:51Z",
-    "windowsBuilds": "2026-12-12T03:40:53Z",
-    "motherboards.msi": "2026-12-12T03:54:40Z",
-    "motherboards.gigabyte": "2026-12-12T03:54:40Z",
-    "motherboards.asrock": "2026-12-12T03:54:40Z",
-    "motherboards.asus": "2026-12-12T03:54:40Z",
-    "dell": "2026-12-12T03:56:50Z",
-    "intel.chipset": "2026-12-12T03:56:59Z",
-    "intel.arc": "2026-12-12T03:56:59Z",
-    "intel.xe": "2026-12-12T03:56:59Z",
-    "intel.rst20": "2026-12-12T03:56:59Z",
-    "intel.rst21": "2026-12-12T03:56:59Z",
-    "intel.chipsetInf": "2026-12-12T03:56:59Z",
-    "nvidia": "2026-12-12T03:57:00Z"
+    "amd.windows": "2026-12-15T07:54:49Z",
+    "amd.chipset": "2026-12-15T07:54:50Z",
+    "windowsBuilds": "2026-12-15T07:54:52Z",
+    "motherboards.msi": "2026-12-15T08:08:41Z",
+    "motherboards.gigabyte": "2026-12-15T08:08:41Z",
+    "motherboards.asrock": "2026-12-15T08:08:41Z",
+    "motherboards.asus": "2026-12-15T08:08:41Z",
+    "dell": "2026-12-15T08:08:46Z",
+    "intel.chipset": "2026-12-15T08:08:55Z",
+    "intel.arc": "2026-12-15T08:08:55Z",
+    "intel.xe": "2026-12-15T08:08:55Z",
+    "intel.rst20": "2026-12-15T08:08:55Z",
+    "intel.rst21": "2026-12-15T08:08:55Z",
+    "intel.chipsetInf": "2026-12-15T08:08:55Z",
+    "nvidia": "2026-12-15T08:08:56Z"
   },
   "amd": {
     "windows": {
@@ -387,32 +387,32 @@
       "vendor": "gigabyte"
     },
     "A620AM Pro RS": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.71",
+      "date": "2026-12-14",
       "url": "https://www.asrock.com/mb/AMD/A620AM%20Pro%20RS/BIOS.html",
       "vendor": "asrock"
     },
     "A620AM Pro RS WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.71",
+      "date": "2026-12-14",
       "url": "https://www.asrock.com/mb/AMD/A620AM%20Pro%20RS%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "A620AM Pro-A": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.71",
+      "date": "2026-12-14",
       "url": "https://www.asrock.com/mb/AMD/A620AM%20Pro-A/BIOS.html",
       "vendor": "asrock"
     },
     "A620AM Pro-A WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-05",
+      "bios": "4.71",
+      "date": "2026-12-14",
       "url": "https://www.asrock.com/mb/AMD/A620AM%20Pro-A%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "A620AM-HVS": {
-      "bios": "4.60",
-      "date": "2026-10-21",
+      "bios": "4.71",
+      "date": "2026-12-15",
       "url": "https://www.asrock.com/mb/AMD/A620AM-HVS/BIOS.html",
       "vendor": "asrock"
     },
@@ -448,8 +448,8 @@
       "vendor": "gigabyte"
     },
     "A620I Lightning WiFi": {
-      "bios": "4.43",
-      "date": "2026-07-23",
+      "bios": "4.70",
+      "date": "2026-12-15",
       "url": "https://pg.asrock.com/mb/AMD/A620I%20Lightning%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -530,8 +530,8 @@
       "vendor": "asrock"
     },
     "A620M-HDV/M.2+": {
-      "bios": "4.60",
-      "date": "2026-10-20",
+      "bios": "4.70",
+      "date": "2026-12-15",
       "url": "https://www.asrock.com/mb/AMD/A620M-HDVM.2%2B/BIOS.html",
       "vendor": "asrock"
     },
@@ -1919,8 +1919,8 @@
       "vendor": "gigabyte"
     },
     "B650I Lightning WiFi": {
-      "bios": "4.43",
-      "date": "2026-07-23",
+      "bios": "4.70",
+      "date": "2026-12-15",
       "url": "https://pg.asrock.com/mb/AMD/B650I%20Lightning%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -2103,14 +2103,14 @@
       "vendor": "asrock"
     },
     "B650M Pro-A Gen5": {
-      "bios": "4.60",
-      "date": "2026-10-20",
+      "bios": "4.70",
+      "date": "2026-12-15",
       "url": "https://www.asrock.com/mb/AMD/B650M%20Pro-A%20Gen5/BIOS.html",
       "vendor": "asrock"
     },
     "B650M Pro-A Gen5 WiFi 6E": {
-      "bios": "4.61",
-      "date": "2026-10-20",
+      "bios": "4.70",
+      "date": "2026-12-15",
       "url": "https://www.asrock.com/mb/AMD/B650M%20Pro-A%20Gen5%20WiFi%206E/BIOS.html",
       "vendor": "asrock"
     },
@@ -2139,20 +2139,20 @@
       "vendor": "asus"
     },
     "B650M-H/M.2+": {
-      "bios": "4.60",
-      "date": "2026-10-20",
+      "bios": "4.70",
+      "date": "2026-12-15",
       "url": "https://www.asrock.com/mb/AMD/B650M-HM.2%2B/BIOS.html",
       "vendor": "asrock"
     },
     "B650M-H/M.2+ WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-20",
+      "bios": "4.70",
+      "date": "2026-12-15",
       "url": "https://www.asrock.com/mb/AMD/B650M-HM.2%2B%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B650M-HDV/M.2": {
-      "bios": "4.60",
-      "date": "2026-10-19",
+      "bios": "4.70",
+      "date": "2026-12-14",
       "url": "https://www.asrock.com/mb/AMD/B650M-HDVM.2/BIOS.html",
       "vendor": "asrock"
     },
@@ -3366,8 +3366,8 @@
       "vendor": "asus"
     },
     "B840M-HVS": {
-      "bios": "4.60",
-      "date": "2026-10-21",
+      "bios": "4.71",
+      "date": "2026-12-15",
       "url": "https://www.asrock.com/mb/AMD/B840M-HVS/BIOS.html",
       "vendor": "asrock"
     },
@@ -3568,8 +3568,8 @@
       "vendor": "gigabyte"
     },
     "B850I Lightning WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-15",
+      "bios": "4.70",
+      "date": "2026-12-15",
       "url": "https://pg.asrock.com/mb/AMD/B850I%20Lightning%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -6905,13 +6905,13 @@
       "vendor": "msi"
     },
     "MAG B650M MORTAR": {
-      "bios": "7D76vAO3",
-      "date": "2026-09-14",
+      "bios": "7D76vAO4",
+      "date": "2026-12-15",
       "vendor": "msi"
     },
     "MAG B650M MORTAR WIFI": {
-      "bios": "7D76vAO3",
-      "date": "2026-09-14",
+      "bios": "7D76vAO4",
+      "date": "2026-12-15",
       "vendor": "msi"
     },
     "MAG B660 TOMAHAWK EVA e-PROJECT": {
@@ -7141,8 +7141,8 @@
       "vendor": "msi"
     },
     "MAG X870E TOMAHAWK MAX WIFI PZ": {
-      "bios": "7E84v1A43",
-      "date": "2026-09-11",
+      "bios": "7E84v1A45",
+      "date": "2026-12-14",
       "vendor": "msi"
     },
     "MAG X870E TOMAHAWK WIFI": {
@@ -7308,8 +7308,8 @@
       "vendor": "msi"
     },
     "MEG X670E GODLIKE": {
-      "bios": "7D68v1L4",
-      "date": "2026-09-11",
+      "bios": "7D68v1L5",
+      "date": "2026-12-15",
       "vendor": "msi"
     },
     "MEG X870E ACE MAX": {
@@ -9987,8 +9987,8 @@
       "vendor": "msi"
     },
     "PRO A620AM-B EVO": {
-      "bios": "7E36v133",
-      "date": "2026-09-09",
+      "bios": "7E36v134",
+      "date": "2026-12-15",
       "vendor": "msi"
     },
     "PRO A620AM-G EVO WIFI": {
@@ -10008,8 +10008,8 @@
       "vendor": "msi"
     },
     "PRO A620M-C EX": {
-      "bios": "7E15v1B4",
-      "date": "2026-09-22",
+      "bios": "7E15v1B5",
+      "date": "2026-12-15",
       "vendor": "msi"
     },
     "Pro A620M-C-CSM": {
@@ -10482,18 +10482,18 @@
       "vendor": "msi"
     },
     "PRO B850M-P": {
-      "bios": "7E71v1A62",
-      "date": "2026-06-30",
+      "bios": "7E71v1A64",
+      "date": "2026-12-14",
       "vendor": "msi"
     },
     "PRO B850M-P WIFI": {
-      "bios": "7E71v1A62",
-      "date": "2026-06-30",
+      "bios": "7E71v1A64",
+      "date": "2026-12-14",
       "vendor": "msi"
     },
     "PRO B850M-VC WIFI6E": {
-      "bios": "7E71v1A62",
-      "date": "2026-06-30",
+      "bios": "7E71v1A64",
+      "date": "2026-12-14",
       "vendor": "msi"
     },
     "PRO B850M-X": {
@@ -10993,8 +10993,8 @@
       "vendor": "asus"
     },
     "PRO X670-P WIFI": {
-      "bios": "7D67v1O3",
-      "date": "2026-09-21",
+      "bios": "7D67v1O4",
+      "date": "2026-12-15",
       "vendor": "msi"
     },
     "PRO X870-P WIFI": {
@@ -15284,8 +15284,8 @@
       "vendor": "gigabyte"
     },
     "Z790 Lightning WiFi": {
-      "bios": "13.02",
-      "date": "2026-06-29",
+      "bios": "14.01",
+      "date": "2026-12-14",
       "url": "https://pg.asrock.com/mb/Intel/Z790%20Lightning%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -15350,8 +15350,8 @@
       "vendor": "asrock"
     },
     "Z790 Pro RS/D4": {
-      "bios": "17.01",
-      "date": "2026-06-26",
+      "bios": "18.03",
+      "date": "2026-12-14",
       "url": "https://www.asrock.com/mb/Intel/Z790%20Pro%20RSD4/BIOS.html",
       "vendor": "asrock"
     },
@@ -15380,8 +15380,8 @@
       "vendor": "gigabyte"
     },
     "Z790 Steel Legend WiFi": {
-      "bios": "22.02",
-      "date": "2026-06-29",
+      "bios": "23.01",
+      "date": "2026-12-14",
       "url": "https://www.asrock.com/mb/Intel/Z790%20Steel%20Legend%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -15476,8 +15476,8 @@
       "vendor": "gigabyte"
     },
     "Z790I Lightning WiFi": {
-      "bios": "11.02",
-      "date": "2026-06-29",
+      "bios": "12.01",
+      "date": "2026-12-14",
       "url": "https://pg.asrock.com/mb/Intel/Z790I%20Lightning%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -15507,8 +15507,8 @@
       "vendor": "msi"
     },
     "Z790M PG Lightning/D4": {
-      "bios": "17.01",
-      "date": "2026-06-26",
+      "bios": "18.02",
+      "date": "2026-12-14",
       "url": "https://pg.asrock.com/mb/Intel/Z790M%20PG%20LightningD4/BIOS.html",
       "vendor": "asrock"
     },
