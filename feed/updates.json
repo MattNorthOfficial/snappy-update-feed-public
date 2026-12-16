@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-16T04:51:26Z",
+  "updated": "2026-12-16T20:01:07Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,35 +9,35 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-16T04:51:28Z",
-    "amd.chipset": "2026-12-16T04:51:28Z",
-    "windowsBuilds": "2026-12-16T04:51:35Z",
-    "motherboards.msi": "2026-12-16T05:05:11Z",
-    "motherboards.gigabyte": "2026-12-16T05:05:11Z",
-    "motherboards.asrock": "2026-12-16T05:05:11Z",
-    "motherboards.asus": "2026-12-16T05:05:11Z",
-    "dell": "2026-12-16T05:08:26Z",
-    "intel.chipset": "2026-12-16T05:08:35Z",
-    "intel.arc": "2026-12-16T05:08:35Z",
-    "intel.xe": "2026-12-16T05:08:35Z",
-    "intel.rst20": "2026-12-16T05:08:35Z",
-    "intel.rst21": "2026-12-16T05:08:35Z",
-    "intel.chipsetInf": "2026-12-16T05:08:35Z",
-    "nvidia": "2026-12-16T05:08:36Z"
+    "amd.windows": "2026-12-16T20:01:10Z",
+    "amd.chipset": "2026-12-16T20:01:12Z",
+    "windowsBuilds": "2026-12-16T20:01:15Z",
+    "motherboards.msi": "2026-12-16T20:14:56Z",
+    "motherboards.gigabyte": "2026-12-16T20:14:56Z",
+    "motherboards.asrock": "2026-12-16T20:14:56Z",
+    "motherboards.asus": "2026-12-16T20:14:56Z",
+    "dell": "2026-12-16T20:15:03Z",
+    "intel.chipset": "2026-12-16T20:15:14Z",
+    "intel.arc": "2026-12-16T20:15:14Z",
+    "intel.xe": "2026-12-16T20:15:14Z",
+    "intel.rst20": "2026-12-16T20:15:14Z",
+    "intel.rst21": "2026-12-16T20:15:14Z",
+    "intel.chipsetInf": "2026-12-16T20:15:14Z",
+    "nvidia": "2026-12-16T20:15:15Z"
   },
   "amd": {
     "windows": {
       "current": {
-        "adrenalin": "26.11.2",
+        "adrenalin": "26.12.1",
         "whql": true,
-        "driverStore": "32.0.32029.2010",
-        "download": "https://drivers.amd.com/drivers/whql-amd-software-adrenalin-edition-26.11.2-win11-b.exe"
+        "driverStore": "32.0.32031.5009",
+        "download": "https://drivers.amd.com/drivers/whql-amd-software-adrenalin-edition-26.12.1-win11-b.exe"
       },
       "rdna1-2": {
-        "adrenalin": "26.11.2",
+        "adrenalin": "26.12.1",
         "whql": true,
-        "driverStore": "32.0.21045.29003",
-        "download": "https://drivers.amd.com/drivers/whql-amd-software-adrenalin-edition-26.11.2-win11-a.exe"
+        "driverStore": "32.0.21045.35002",
+        "download": "https://drivers.amd.com/drivers/whql-amd-software-adrenalin-edition-26.12.1-win11-a.exe"
       },
       "polaris-vega": {
         "adrenalin": "26.12.1",
@@ -4253,8 +4253,8 @@
       "vendor": "asrock"
     },
     "B860M-STX": {
-      "bios": "6.01",
-      "date": "2026-08-19",
+      "bios": "5.01",
+      "date": "2026-01-05",
       "url": "https://www.asrock.com/mb/Intel/B860M-STX/BIOS.html",
       "vendor": "asrock"
     },
@@ -7796,14 +7796,14 @@
       "vendor": "asus"
     },
     "PRIME A320M-K": {
-      "bios": "6265",
-      "date": "2026-08-27",
+      "bios": "6270",
+      "date": "2026-12-15",
       "url": "https://www.asus.com/supportonly/PRIME%20A320M-K/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME A320M-K/CSM": {
-      "bios": "6265",
-      "date": "2026-08-27",
+      "bios": "6270",
+      "date": "2026-12-15",
       "url": "https://www.asus.com/supportonly/PRIME%20A320M-K%2FCSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -10758,8 +10758,8 @@
       "vendor": "asus"
     },
     "Pro H610T-CSM": {
-      "bios": "4003",
-      "date": "2026-06-17",
+      "bios": "4007",
+      "date": "2026-12-15",
       "url": "https://www.asus.com/supportonly/Pro%20H610T-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -13988,8 +13988,8 @@
       "vendor": "gigabyte"
     },
     "X600M-STX R2.0": {
-      "bios": "1.33",
-      "date": "2026-09-10",
+      "bios": "1.23",
+      "date": "2025-11-06",
       "url": "https://www.asrock.com/mb/AMD/X600M-STX%20R2.0/BIOS.html",
       "vendor": "asrock"
     },
@@ -15290,8 +15290,8 @@
       "vendor": "asrock"
     },
     "Z790 LiveMixer": {
-      "bios": "24.02",
-      "date": "2026-06-29",
+      "bios": "25.01",
+      "date": "2026-12-16",
       "url": "https://www.asrock.com/mb/Intel/Z790%20LiveMixer/BIOS.html",
       "vendor": "asrock"
     },
