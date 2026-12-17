@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-16T20:01:07Z",
+  "updated": "2026-12-17T16:53:07Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-16T20:01:10Z",
-    "amd.chipset": "2026-12-16T20:01:12Z",
-    "windowsBuilds": "2026-12-16T20:01:15Z",
-    "motherboards.msi": "2026-12-16T20:14:56Z",
-    "motherboards.gigabyte": "2026-12-16T20:14:56Z",
-    "motherboards.asrock": "2026-12-16T20:14:56Z",
-    "motherboards.asus": "2026-12-16T20:14:56Z",
-    "dell": "2026-12-16T20:15:03Z",
-    "intel.chipset": "2026-12-16T20:15:14Z",
-    "intel.arc": "2026-12-16T20:15:14Z",
-    "intel.xe": "2026-12-16T20:15:14Z",
-    "intel.rst20": "2026-12-16T20:15:14Z",
-    "intel.rst21": "2026-12-16T20:15:14Z",
-    "intel.chipsetInf": "2026-12-16T20:15:14Z",
-    "nvidia": "2026-12-16T20:15:15Z"
+    "amd.windows": "2026-12-17T16:53:26Z",
+    "amd.chipset": "2026-12-17T16:53:32Z",
+    "windowsBuilds": "2026-12-17T16:53:37Z",
+    "motherboards.msi": "2026-12-17T17:15:10Z",
+    "motherboards.gigabyte": "2026-12-17T17:15:10Z",
+    "motherboards.asrock": "2026-12-17T17:15:10Z",
+    "motherboards.asus": "2026-12-17T17:15:10Z",
+    "dell": "2026-12-17T17:46:53Z",
+    "intel.chipset": "2026-12-17T17:47:09Z",
+    "intel.arc": "2026-12-17T17:47:09Z",
+    "intel.xe": "2026-12-17T17:47:09Z",
+    "intel.rst20": "2026-12-17T17:47:09Z",
+    "intel.rst21": "2026-12-17T17:47:09Z",
+    "intel.chipsetInf": "2026-12-17T17:47:09Z",
+    "nvidia": "2026-12-17T17:47:09Z"
   },
   "amd": {
     "windows": {
@@ -3456,8 +3456,8 @@
       "vendor": "msi"
     },
     "B850 GAMING PLUS WIFI6E": {
-      "bios": "7E80v1A57",
-      "date": "2026-11-26",
+      "bios": "7E80v1A60",
+      "date": "2026-12-17",
       "vendor": "msi"
     },
     "B850 GAMING PRO WIFI6E": {
@@ -3758,8 +3758,8 @@
       "vendor": "asus"
     },
     "B850M Pro Plus WiFi": {
-      "bios": "4.43",
-      "date": "2026-07-13",
+      "bios": "4.70",
+      "date": "2026-12-17",
       "url": "https://www.asrock.com/mb/AMD/B850M%20Pro%20Plus%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -8846,8 +8846,8 @@
       "vendor": "asus"
     },
     "PRIME H310M-F": {
-      "bios": "0404",
-      "date": "2024-01-08",
+      "bios": "3402",
+      "date": "2026-12-15",
       "url": "https://www.asus.com/supportonly/PRIME%20H310M-F/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -10402,8 +10402,8 @@
       "vendor": "msi"
     },
     "PRO B840M-B": {
-      "bios": "7E76v2A43",
-      "date": "2026-09-07",
+      "bios": "7E76v2A44",
+      "date": "2026-12-17",
       "vendor": "msi"
     },
     "PRO B840M-P EVO WIFI6E PZ": {
@@ -14060,14 +14060,14 @@
       "vendor": "asrock"
     },
     "X670E Taichi": {
-      "bios": "4.43",
-      "date": "2026-06-30",
+      "bios": "4.70",
+      "date": "2026-12-17",
       "url": "https://www.asrock.com/mb/AMD/X670E%20Taichi/BIOS.html",
       "vendor": "asrock"
     },
     "X670E Taichi Carrara": {
-      "bios": "4.43",
-      "date": "2026-06-30",
+      "bios": "4.70",
+      "date": "2026-12-17",
       "url": "https://www.asrock.com/mb/AMD/X670E%20Taichi%20Carrara/BIOS.html",
       "vendor": "asrock"
     },
@@ -15308,9 +15308,9 @@
       "vendor": "asrock"
     },
     "Z790 PG Lightning": {
-      "bios": "19.02",
-      "date": "2026-06-29",
-      "url": "https://pg.asrock.com/mb/Intel/Z790%20PG%20Lightning/BIOS.html",
+      "bios": "20.01",
+      "date": "2026-12-17",
+      "url": "https://www.asrock.com/support/index.asp?cat=BIOS",
       "vendor": "asrock"
     },
     "Z790 PG Lightning/D4": {
