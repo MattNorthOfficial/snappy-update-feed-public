@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-17T16:53:07Z",
+  "updated": "2026-12-18T16:28:33Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-17T16:53:26Z",
-    "amd.chipset": "2026-12-17T16:53:32Z",
-    "windowsBuilds": "2026-12-17T16:53:37Z",
-    "motherboards.msi": "2026-12-17T17:15:10Z",
-    "motherboards.gigabyte": "2026-12-17T17:15:10Z",
-    "motherboards.asrock": "2026-12-17T17:15:10Z",
-    "motherboards.asus": "2026-12-17T17:15:10Z",
-    "dell": "2026-12-17T17:46:53Z",
-    "intel.chipset": "2026-12-17T17:47:09Z",
-    "intel.arc": "2026-12-17T17:47:09Z",
-    "intel.xe": "2026-12-17T17:47:09Z",
-    "intel.rst20": "2026-12-17T17:47:09Z",
-    "intel.rst21": "2026-12-17T17:47:09Z",
-    "intel.chipsetInf": "2026-12-17T17:47:09Z",
-    "nvidia": "2026-12-17T17:47:09Z"
+    "amd.windows": "2026-12-18T16:28:34Z",
+    "amd.chipset": "2026-12-18T16:28:34Z",
+    "windowsBuilds": "2026-12-18T16:28:37Z",
+    "motherboards.msi": "2026-12-18T16:42:27Z",
+    "motherboards.gigabyte": "2026-12-18T16:42:27Z",
+    "motherboards.asrock": "2026-12-18T16:42:27Z",
+    "motherboards.asus": "2026-12-18T16:42:27Z",
+    "dell": "2026-12-18T16:42:34Z",
+    "intel.chipset": "2026-12-18T16:42:45Z",
+    "intel.arc": "2026-12-18T16:42:45Z",
+    "intel.xe": "2026-12-18T16:42:45Z",
+    "intel.rst20": "2026-12-18T16:42:45Z",
+    "intel.rst21": "2026-12-18T16:42:45Z",
+    "intel.chipsetInf": "2026-12-18T16:42:45Z",
+    "nvidia": "2026-12-18T16:42:46Z"
   },
   "amd": {
     "windows": {
@@ -3280,8 +3280,8 @@
       "vendor": "gigabyte"
     },
     "B840M AYW GAMING WIFI": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/B840M%20AYW%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -3437,6 +3437,12 @@
       "bios": "F11",
       "date": "2026-12-07",
       "url": "https://www.gigabyte.com/Motherboard/B850-EAGLE-WIFI6E-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte"
+    },
+    "B850 EAGLE WIFI7": {
+      "bios": "F2",
+      "date": "2026-12-09",
+      "url": "https://www.gigabyte.com/Motherboard/B850-EAGLE-WIFI7/support#Support-Bios",
       "vendor": "gigabyte"
     },
     "B850 EAGLE WIFI7 ICE": {
@@ -3617,14 +3623,14 @@
       "vendor": "gigabyte"
     },
     "B850M AYW GAMING OC WIFI7 W": {
-      "bios": "1805",
-      "date": "2026-10-16",
+      "bios": "1817",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/B850M%20AYW%20GAMING%20OC%20WIFI7%20W/helpdesk_bios/",
       "vendor": "asus"
     },
     "B850M AYW GAMING WIFI": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/B850M%20AYW%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -3818,14 +3824,14 @@
       "vendor": "asrock"
     },
     "B850M-E AYW GAMING WIFI": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/B850M-E%20AYW%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "B850M-E AYW GAMING WIFI-CSM": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/B850M-E%20AYW%20GAMING%20WIFI-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -9578,38 +9584,38 @@
       "vendor": "asus"
     },
     "PRIME X670-P": {
-      "bios": "4004",
-      "date": "2026-09-21",
+      "bios": "4016",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/PRIME%20X670-P/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME X670-P WIFI": {
-      "bios": "4004",
-      "date": "2026-09-21",
+      "bios": "4016",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/PRIME%20X670-P%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME X670-P WIFI-CSM": {
-      "bios": "4004",
-      "date": "2026-09-21",
+      "bios": "4016",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/PRIME%20X670-P%20WIFI-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME X670-P-CSM": {
-      "bios": "4004",
-      "date": "2026-09-21",
+      "bios": "4016",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/PRIME%20X670-P-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME X670E-PRO WIFI": {
-      "bios": "4005",
-      "date": "2026-10-27",
+      "bios": "4017",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/PRIME%20X670E-PRO%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "PRIME X670E-PRO WIFI-CSM": {
-      "bios": "4005",
-      "date": "2026-10-27",
+      "bios": "4017",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/PRIME%20X670E-PRO%20WIFI-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -11988,8 +11994,8 @@
       "vendor": "asus"
     },
     "ROG STRIX B850-A GAMING WIFI7 NEO": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20B850-A%20GAMING%20WIFI7%20NEO/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12006,8 +12012,8 @@
       "vendor": "asus"
     },
     "ROG STRIX B850-F GAMING WIFI7 NEO": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20B850-F%20GAMING%20WIFI7%20NEO/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12024,8 +12030,8 @@
       "vendor": "asus"
     },
     "ROG Strix B850-I Gaming WiFi7 W": {
-      "bios": "1805",
-      "date": "2026-10-16",
+      "bios": "1817",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/ROG%20Strix%20B850-I%20Gaming%20WiFi7%20W/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -13130,20 +13136,20 @@
       "vendor": "asus"
     },
     "TUF GAMING B850-PRO WIFI7 W NEO": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850-PRO%20WIFI7%20W%20NEO/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING B850I WIFI NEO": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850I%20WIFI%20NEO/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING B850M WIFI": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850M%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -13160,26 +13166,26 @@
       "vendor": "asus"
     },
     "TUF GAMING B850M-PLUS II": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850M-PLUS%20II/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING B850M-PLUS WIFI": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850M-PLUS%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING B850M-PLUS WIFI7": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850M-PLUS%20WIFI7/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING B850M-PLUS WIFI7 W": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850M-PLUS%20WIFI7%20W/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -13262,26 +13268,26 @@
       "vendor": "asus"
     },
     "TUF GAMING X670E-PLUS": {
-      "bios": "4005",
-      "date": "2026-10-27",
+      "bios": "4017",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20X670E-PLUS/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING X670E-PLUS WIFI": {
-      "bios": "4005",
-      "date": "2026-10-27",
+      "bios": "4017",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20X670E-PLUS%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING X870-PLUS WIFI": {
-      "bios": "1805",
-      "date": "2026-09-30",
+      "bios": "1817",
+      "date": "2026-12-18",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20X870-PLUS%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING X870-PRO WIFI7 W NEO": {
-      "bios": "1805",
-      "date": "2026-09-30",
+      "bios": "1817",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20X870-PRO%20WIFI7%20W%20NEO/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -13988,8 +13994,8 @@
       "vendor": "gigabyte"
     },
     "X600M-STX R2.0": {
-      "bios": "1.23",
-      "date": "2025-11-06",
+      "bios": "1.40",
+      "date": "2026-12-18",
       "url": "https://www.asrock.com/mb/AMD/X600M-STX%20R2.0/BIOS.html",
       "vendor": "asrock"
     },
@@ -15302,8 +15308,8 @@
       "vendor": "asus"
     },
     "Z790 Nova WiFi": {
-      "bios": "11.01",
-      "date": "2026-06-26",
+      "bios": "12.02",
+      "date": "2026-12-18",
       "url": "https://pg.asrock.com/mb/Intel/Z790%20Nova%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -15314,8 +15320,8 @@
       "vendor": "asrock"
     },
     "Z790 PG Lightning/D4": {
-      "bios": "18.01",
-      "date": "2026-06-29",
+      "bios": "19.01",
+      "date": "2026-12-18",
       "url": "https://pg.asrock.com/mb/Intel/Z790%20PG%20LightningD4/BIOS.html",
       "vendor": "asrock"
     },
