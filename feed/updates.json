@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-18T16:28:33Z",
+  "updated": "2026-12-19T15:35:17Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-18T16:28:34Z",
-    "amd.chipset": "2026-12-18T16:28:34Z",
-    "windowsBuilds": "2026-12-18T16:28:37Z",
-    "motherboards.msi": "2026-12-18T16:42:27Z",
-    "motherboards.gigabyte": "2026-12-18T16:42:27Z",
-    "motherboards.asrock": "2026-12-18T16:42:27Z",
-    "motherboards.asus": "2026-12-18T16:42:27Z",
-    "dell": "2026-12-18T16:42:34Z",
-    "intel.chipset": "2026-12-18T16:42:45Z",
-    "intel.arc": "2026-12-18T16:42:45Z",
-    "intel.xe": "2026-12-18T16:42:45Z",
-    "intel.rst20": "2026-12-18T16:42:45Z",
-    "intel.rst21": "2026-12-18T16:42:45Z",
-    "intel.chipsetInf": "2026-12-18T16:42:45Z",
-    "nvidia": "2026-12-18T16:42:46Z"
+    "amd.windows": "2026-12-19T15:35:19Z",
+    "amd.chipset": "2026-12-19T15:35:20Z",
+    "windowsBuilds": "2026-12-19T15:35:22Z",
+    "motherboards.msi": "2026-12-19T15:49:07Z",
+    "motherboards.gigabyte": "2026-12-19T15:49:07Z",
+    "motherboards.asrock": "2026-12-19T15:49:07Z",
+    "motherboards.asus": "2026-12-19T15:49:07Z",
+    "dell": "2026-12-19T16:04:33Z",
+    "intel.chipset": "2026-12-19T16:04:45Z",
+    "intel.arc": "2026-12-19T16:04:45Z",
+    "intel.xe": "2026-12-19T16:04:45Z",
+    "intel.rst20": "2026-12-19T16:04:45Z",
+    "intel.rst21": "2026-12-19T16:04:45Z",
+    "intel.chipsetInf": "2026-12-19T16:04:45Z",
+    "nvidia": "2026-12-19T16:04:45Z"
   },
   "amd": {
     "windows": {
@@ -7041,8 +7041,8 @@
       "vendor": "msi"
     },
     "MAG B850 TOMAHAWK MAX WIFI II": {
-      "bios": "7E62v5A38",
-      "date": "2026-11-19",
+      "bios": "7E62v5A50",
+      "date": "2026-12-18",
       "vendor": "msi"
     },
     "MAG B850 TOMAHAWK WIFI": {
@@ -19535,14 +19535,14 @@
       "url": "https://downloads.dell.com/FOLDER15202887M/1/OptiPlex_3080_2.37.0.exe"
     },
     "09AA": {
-      "bios": "1.40.0",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER14966256M/1/Precision_3440_1.40.0.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15197334M/1/Precision_3440_1.41.0.exe"
     },
     "09AB": {
-      "bios": "1.40.0",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER14966256M/1/Precision_3440_1.40.0.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15197334M/1/Precision_3440_1.41.0.exe"
     },
     "09AC": {
       "bios": "1.34.1",
@@ -19685,14 +19685,14 @@
       "url": "https://downloads.dell.com/FOLDER14970458M/1/Latitude_7X10_1.46.0.exe"
     },
     "09CE": {
-      "bios": "1.38.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14984880M/1/Alienware_m15_R3_m17_R3_1.38.0.EXE"
+      "bios": "1.39.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15201579M/1/Alienware_m15_R3_m17_R3_1.39.0.EXE"
     },
     "09D1": {
-      "bios": "1.38.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14984880M/1/Alienware_m15_R3_m17_R3_1.38.0.EXE"
+      "bios": "1.39.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15201579M/1/Alienware_m15_R3_m17_R3_1.39.0.EXE"
     },
     "09D6": {
       "bios": "1.24.0",
@@ -19935,9 +19935,9 @@
       "url": "https://downloads.dell.com/FOLDER12079491M/1/Inspiron_5405_5505_1.20.0.exe"
     },
     "0A1F": {
-      "bios": "1.53.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14981284M/1/Latitude_5320_1.53.0.exe"
+      "bios": "1.55.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15185698M/1/Latitude_5320_1.55.0.exe"
     },
     "0A20": {
       "bios": "1.59.0",
@@ -19945,14 +19945,14 @@
       "url": "https://downloads.dell.com/FOLDER15058912M/1/Latitude_5420_1.59.0.exe"
     },
     "0A21": {
-      "bios": "1.53.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14981651M/1/Precision_3560_Latitude_5520_1.53.0.exe"
+      "bios": "1.55.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15185618M/1/Precision_3560_Latitude_5520_1.55.0.exe"
     },
     "0A22": {
-      "bios": "1.53.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14981651M/1/Precision_3560_Latitude_5520_1.53.0.exe"
+      "bios": "1.55.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15185618M/1/Precision_3560_Latitude_5520_1.55.0.exe"
     },
     "0A23": {
       "bios": "1.44.0",
@@ -19985,24 +19985,24 @@
       "url": "https://downloads.dell.com/FOLDER14370482M/1/Inspiron_3501_Vostro_3400_3401_3500_3501_1.44.0.exe"
     },
     "0A2E": {
-      "bios": "1.45.0",
-      "date": "2026-10-14",
-      "url": "https://downloads.dell.com/FOLDER14965051M/1/OptiPlex_7090_UFF_1.45.0.exe"
+      "bios": "1.47.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15182310M/1/OptiPlex_7090_UFF_1.47.0.exe"
     },
     "0A2F": {
-      "bios": "1.45.0",
-      "date": "2026-10-14",
-      "url": "https://downloads.dell.com/FOLDER14965051M/1/OptiPlex_7090_UFF_1.45.0.exe"
+      "bios": "1.47.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15182310M/1/OptiPlex_7090_UFF_1.47.0.exe"
     },
     "0A30": {
-      "bios": "1.45.0",
-      "date": "2026-10-14",
-      "url": "https://downloads.dell.com/FOLDER14964625M/1/OptiPlex_3090_UFF_1.45.0.exe"
+      "bios": "1.47.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15182241M/1/OptiPlex_3090_UFF_1.47.0.exe"
     },
     "0A31": {
-      "bios": "1.45.0",
-      "date": "2026-10-14",
-      "url": "https://downloads.dell.com/FOLDER14964625M/1/OptiPlex_3090_UFF_1.45.0.exe"
+      "bios": "1.47.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15182241M/1/OptiPlex_3090_UFF_1.47.0.exe"
     },
     "0A32": {
       "bios": "1.51.0",
@@ -20040,14 +20040,14 @@
       "url": "https://downloads.dell.com/FOLDER15058961M/1/Latitude_7X20_1.54.0.exe"
     },
     "0A3A": {
-      "bios": "2.24.1",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER15121133M/1/Precision_7960_2.24.1.exe"
+      "bios": "2.25.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15172367M/1/Precision_7960_2.25.0.exe"
     },
     "0A3C": {
-      "bios": "3.12.1",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER15120618M/1/Precision_5860_3.12.1.exe"
+      "bios": "3.13.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15173270M/1/Precision_5860_3.13.0.exe"
     },
     "0A3E": {
       "bios": "1.51.0",
@@ -20065,14 +20065,14 @@
       "url": "https://downloads.dell.com/FOLDER15058912M/1/Latitude_5420_1.59.0.exe"
     },
     "0A41": {
-      "bios": "1.53.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14981651M/1/Precision_3560_Latitude_5520_1.53.0.exe"
+      "bios": "1.55.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15185618M/1/Precision_3560_Latitude_5520_1.55.0.exe"
     },
     "0A42": {
-      "bios": "1.53.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14981284M/1/Latitude_5320_1.53.0.exe"
+      "bios": "1.55.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15185698M/1/Latitude_5320_1.55.0.exe"
     },
     "0A43": {
       "bios": "3.37.0",
@@ -20145,14 +20145,14 @@
       "url": "https://downloads.dell.com/FOLDER13921978M/1/Vostro_3890_3690_1.40.0.exe"
     },
     "0A52": {
-      "bios": "1.45.0",
-      "date": "2026-10-14",
-      "url": "https://downloads.dell.com/FOLDER14953063M/1/OptiPlex_7090_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-11-05",
+      "url": "https://downloads.dell.com/FOLDER15075476M/1/OptiPlex_7090_1.46.0.exe"
     },
     "0A53": {
-      "bios": "1.45.0",
-      "date": "2026-10-14",
-      "url": "https://downloads.dell.com/FOLDER14953063M/1/OptiPlex_7090_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-11-05",
+      "url": "https://downloads.dell.com/FOLDER15075476M/1/OptiPlex_7090_1.46.0.exe"
     },
     "0A54": {
       "bios": "1.46.0",
@@ -20165,14 +20165,14 @@
       "url": "https://downloads.dell.com/FOLDER15075388M/1/OptiPlex_5090_1.46.0.exe"
     },
     "0A56": {
-      "bios": "1.45.0",
-      "date": "2026-10-14",
-      "url": "https://downloads.dell.com/FOLDER14953220M/1/Precision_3450_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-11-06",
+      "url": "https://downloads.dell.com/FOLDER15075577M/1/Precision_3450_1.46.0.exe"
     },
     "0A57": {
-      "bios": "1.45.0",
-      "date": "2026-10-14",
-      "url": "https://downloads.dell.com/FOLDER14953220M/1/Precision_3450_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-11-06",
+      "url": "https://downloads.dell.com/FOLDER15075577M/1/Precision_3450_1.46.0.exe"
     },
     "0A58": {
       "bios": "1.51.0",
@@ -20200,9 +20200,9 @@
       "url": "https://downloads.dell.com/FOLDER14390632M/1/XPS_17_9710_Precision_5760_1.39.0.exe"
     },
     "0A5E": {
-      "bios": "1.42.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15086887M/1/XPS_17_9710_Precision_5760_1.42.0.exe"
+      "bios": "1.43.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15180404M/1/XPS_17_9710_Precision_5760_1.43.0.exe"
     },
     "0A61": {
       "bios": "1.48.0",
@@ -20230,24 +20230,24 @@
       "url": "https://downloads.dell.com/FOLDER15076512M/1/Latitude_5421_1.50.0_64.exe"
     },
     "0A67": {
-      "bios": "1.45.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969865M/1/Precision_3561_Latitude_5521_1.45.0.exe"
+      "bios": "1.47.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15185513M/1/Precision_3561_Latitude_5521_1.47.0.exe"
     },
     "0A68": {
-      "bios": "1.45.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969865M/1/Precision_3561_Latitude_5521_1.45.0.exe"
+      "bios": "1.47.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15185513M/1/Precision_3561_Latitude_5521_1.47.0.exe"
     },
     "0A69": {
-      "bios": "1.51.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15083115M/1/Precision_7X60_1.51.0.exe"
+      "bios": "1.52.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15177346M/1/Precision_7X60_1.52.0.exe"
     },
     "0A6A": {
-      "bios": "1.51.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15083115M/1/Precision_7X60_1.51.0.exe"
+      "bios": "1.52.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15177346M/1/Precision_7X60_1.52.0.exe"
     },
     "0A6E": {
       "bios": "1.32.0",
@@ -20275,14 +20275,14 @@
       "url": "https://downloads.dell.com/FOLDER15075268M/1/Alienware_m15_R6_1.48.0.exe"
     },
     "0A74": {
-      "bios": "1.36.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14988954M/1/Alienware_m15_R4_m17_R4_1.36.0.EXE"
+      "bios": "1.37.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15197623M/1/Alienware_m15_R4_m17_R4_1.37.0.EXE"
     },
     "0A75": {
-      "bios": "1.36.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14988954M/1/Alienware_m15_R4_m17_R4_1.36.0.EXE"
+      "bios": "1.37.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15197623M/1/Alienware_m15_R4_m17_R4_1.37.0.EXE"
     },
     "0A77": {
       "bios": "1.34.1",
@@ -20315,24 +20315,24 @@
       "url": "https://downloads.dell.com/FOLDER15075491M/1/Latitude_3420_Latitude_3520_1.51.0.exe"
     },
     "0A7D": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0A7E": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0A7F": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0A80": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0A81": {
       "bios": "1.38.0",
@@ -20370,9 +20370,9 @@
       "url": "https://downloads.dell.com/FOLDER14609750M/1/Inspiron_5310_Vostro_5310_2.42.0.exe"
     },
     "0A88": {
-      "bios": "1.47.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15129741M/1/Latitude_3320_1.47.0.exe"
+      "bios": "1.48.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15167171M/1/Latitude_3320_1.48.0.exe"
     },
     "0A89": {
       "bios": "2.39.0",
@@ -20390,34 +20390,34 @@
       "url": "https://downloads.dell.com/FOLDER14540775M/1/Inspiron_7415_2-in-1_1.34.1.exe"
     },
     "0A8D": {
-      "bios": "1.35.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14984897M/1/Alienware_x15_x17_R1_1.35.0.exe"
+      "bios": "1.36.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15193097M/1/Alienware_x15_x17_R1_1.36.0.exe"
     },
     "0A8E": {
-      "bios": "1.35.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14984897M/1/Alienware_x15_x17_R1_1.35.0.exe"
+      "bios": "1.36.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15193097M/1/Alienware_x15_x17_R1_1.36.0.exe"
     },
     "0A8F": {
-      "bios": "1.35.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14984897M/1/Alienware_x15_x17_R1_1.35.0.exe"
+      "bios": "1.36.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15193097M/1/Alienware_x15_x17_R1_1.36.0.exe"
     },
     "0A90": {
-      "bios": "1.35.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14984897M/1/Alienware_x15_x17_R1_1.35.0.exe"
+      "bios": "1.36.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15193097M/1/Alienware_x15_x17_R1_1.36.0.exe"
     },
     "0A9D": {
-      "bios": "1.47.0",
-      "date": "2026-11-06",
-      "url": "https://downloads.dell.com/FOLDER15060201M/1/Latitude_5430_7330_Rugged_1.47.0.exe"
+      "bios": "1.48.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15175430M/1/Latitude_5430_7330_Rugged_1.48.0.exe"
     },
     "0A9E": {
-      "bios": "1.47.0",
-      "date": "2026-11-06",
-      "url": "https://downloads.dell.com/FOLDER15060201M/1/Latitude_5430_7330_Rugged_1.47.0.exe"
+      "bios": "1.48.0",
+      "date": "2026-12-01",
+      "url": "https://downloads.dell.com/FOLDER15175430M/1/Latitude_5430_7330_Rugged_1.48.0.exe"
     },
     "0A9F": {
       "bios": "2.41.0",
@@ -20450,24 +20450,24 @@
       "url": "https://downloads.dell.com/FOLDER14989314M/1/Inspiron_3510_1.31.0.exe"
     },
     "0AB0": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0AB1": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0AB2": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0AB3": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0AB4": {
       "bios": "1.39.0",
@@ -20495,14 +20495,14 @@
       "url": "https://downloads.dell.com/FOLDER15075540M/1/OptiPlex_7000_1.44.0.exe"
     },
     "0AC3": {
-      "bios": "1.43.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14963496M/1/OptiPlex_5000_1.43.0.exe"
+      "bios": "1.44.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075620M/1/OptiPlex_5000_1.44.0.exe"
     },
     "0AC4": {
-      "bios": "1.43.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14963496M/1/OptiPlex_5000_1.43.0.exe"
+      "bios": "1.44.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075620M/1/OptiPlex_5000_1.44.0.exe"
     },
     "0AC5": {
       "bios": "1.44.0",
@@ -20515,24 +20515,24 @@
       "url": "https://downloads.dell.com/FOLDER15075703M/1/OptiPlex_3000_1.44.0.exe"
     },
     "0AC7": {
-      "bios": "3.30.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15084223M/1/Precision_3260_3460_3.30.0_SEMB.exe"
+      "bios": "3.31.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15169973M/1/Precision_3260_3460_3.31.0_SEMB.exe"
     },
     "0AC8": {
-      "bios": "3.30.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15084223M/1/Precision_3260_3460_3.30.0_SEMB.exe"
+      "bios": "3.31.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15169973M/1/Precision_3260_3460_3.31.0_SEMB.exe"
     },
     "0AC9": {
-      "bios": "3.30.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15084223M/1/Precision_3260_3460_3.30.0_SEMB.exe"
+      "bios": "3.31.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15169973M/1/Precision_3260_3460_3.31.0_SEMB.exe"
     },
     "0ACA": {
-      "bios": "3.30.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15084223M/1/Precision_3260_3460_3.30.0_SEMB.exe"
+      "bios": "3.31.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15169973M/1/Precision_3260_3460_3.31.0_SEMB.exe"
     },
     "0ACB": {
       "bios": "1.44.0",
@@ -20580,44 +20580,44 @@
       "url": "https://downloads.dell.com/FOLDER14364929M/1/Inspiron_3910_1.39.1.exe"
     },
     "0AD9": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0ADA": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0ADB": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0ADC": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0ADF": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0AE0": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0AE1": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0AE2": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0AE7": {
       "bios": "2.33.0",
@@ -20625,9 +20625,9 @@
       "url": "https://downloads.dell.com/FOLDER14983735M/1/Alienware_Aurora_Ryzen_Edition_R14_2.33.0.exe"
     },
     "0AE8": {
-      "bios": "1.39.1",
-      "date": "2026-11-23",
-      "url": "https://downloads.dell.com/FOLDER15129708M/1/OptiPlex_TC_1.39.1.exe"
+      "bios": "1.40.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15152309M/1/OptiPlex_TC_1.40.0.exe"
     },
     "0AE9": {
       "bios": "1.34.1",
@@ -20720,19 +20720,19 @@
       "url": "https://downloads.dell.com/FOLDER15144089M/1/Latitude_5430_1.43.0.exe"
     },
     "0B06": {
-      "bios": "1.40.0",
-      "date": "2026-11-09",
-      "url": "https://downloads.dell.com/FOLDER15076236M/1/Precision_3570_Latitude_5530_1.40.0.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15191284M/1/Precision_3570_Latitude_5530_1.41.0.exe"
     },
     "0B07": {
-      "bios": "1.40.0",
-      "date": "2026-11-09",
-      "url": "https://downloads.dell.com/FOLDER15076236M/1/Precision_3570_Latitude_5530_1.40.0.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15191284M/1/Precision_3570_Latitude_5530_1.41.0.exe"
     },
     "0B08": {
-      "bios": "1.40.0",
-      "date": "2026-11-09",
-      "url": "https://downloads.dell.com/FOLDER15076236M/1/Precision_3570_Latitude_5530_1.40.0.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15191284M/1/Precision_3570_Latitude_5530_1.41.0.exe"
     },
     "0B09": {
       "bios": "1.44.0",
@@ -20765,14 +20765,14 @@
       "url": "https://downloads.dell.com/FOLDER15075206M/1/Latitude_5431_Precision_3470_1.43.0.exe"
     },
     "0B0F": {
-      "bios": "1.38.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969534M/1/Precision_3571_Latitude_5531_1.38.0.exe"
+      "bios": "1.39.0",
+      "date": "2026-11-05",
+      "url": "https://downloads.dell.com/FOLDER15075785M/1/Precision_3571_Latitude_5531_1.39.0.exe"
     },
     "0B10": {
-      "bios": "1.38.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969534M/1/Precision_3571_Latitude_5531_1.38.0.exe"
+      "bios": "1.39.0",
+      "date": "2026-11-05",
+      "url": "https://downloads.dell.com/FOLDER15075785M/1/Precision_3571_Latitude_5531_1.39.0.exe"
     },
     "0B11": {
       "bios": "1.44.0",
@@ -20840,24 +20840,24 @@
       "url": "https://downloads.dell.com/FOLDER15059376M/1/Precision_7865_1.30.0.exe"
     },
     "0B23": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0B24": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0B25": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0B26": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0B27": {
       "bios": "1.34.0",
@@ -20875,39 +20875,39 @@
       "url": "https://downloads.dell.com/FOLDER15075690M/1/Precision_5470_1.43.0.exe"
     },
     "0B2A": {
-      "bios": "1.42.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075214M/1/Precision_7x70_1.42.0.exe"
+      "bios": "1.43.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15171406M/1/Precision_7x70_1.43.0.exe"
     },
     "0B2B": {
-      "bios": "1.42.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075214M/1/Precision_7x70_1.42.0.exe"
+      "bios": "1.43.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15171406M/1/Precision_7x70_1.43.0.exe"
     },
     "0B30": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0B31": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0B32": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0B33": {
-      "bios": "2.42.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963909M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.42.0.exe"
+      "bios": "2.43.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15075951M/1/Inspiron_Vostro_5410_5418_5510_5518_5410_5510_2.43.0.exe"
     },
     "0B34": {
-      "bios": "1.31.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14971779M/1/XPS_9315_ADL_1.31.0.exe"
+      "bios": "1.32.0",
+      "date": "2026-11-10",
+      "url": "https://downloads.dell.com/FOLDER15087152M/1/XPS_9315_ADL_1.32.0.exe"
     },
     "0B36": {
       "bios": "1.35.0",
@@ -20925,9 +20925,9 @@
       "url": "https://downloads.dell.com/FOLDER14855539M/1/Inspiron_14_7425_2-in-1_1.29.0.exe"
     },
     "0B39": {
-      "bios": "1.34.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963972M/1/Inspiron_13_5320_Vostro_5320_1.34.0.exe"
+      "bios": "1.35.0",
+      "date": "2026-11-09",
+      "url": "https://downloads.dell.com/FOLDER15128570M/1/Inspiron_13_5320_Vostro_5320_1.35.0.exe"
     },
     "0B3A": {
       "bios": "1.39.0",
@@ -20945,9 +20945,9 @@
       "url": "https://downloads.dell.com/FOLDER15171997M/1/Inspiron_7420_7620_Vostro_7620_1.41.0.exe"
     },
     "0B3D": {
-      "bios": "1.34.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963972M/1/Inspiron_13_5320_Vostro_5320_1.34.0.exe"
+      "bios": "1.35.0",
+      "date": "2026-11-09",
+      "url": "https://downloads.dell.com/FOLDER15128570M/1/Inspiron_13_5320_Vostro_5320_1.35.0.exe"
     },
     "0B3E": {
       "bios": "1.39.0",
@@ -20960,14 +20960,14 @@
       "url": "https://downloads.dell.com/FOLDER15171997M/1/Inspiron_7420_7620_Vostro_7620_1.41.0.exe"
     },
     "0B40": {
-      "bios": "1.37.0",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14963871M/1/Latitude_3330_1.37.0.exe"
+      "bios": "1.39.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15201292M/1/Latitude_3330_1.39.0.exe"
     },
     "0B43": {
-      "bios": "1.37.0",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14963871M/1/Latitude_3330_1.37.0.exe"
+      "bios": "1.39.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15201292M/1/Latitude_3330_1.39.0.exe"
     },
     "0B46": {
       "bios": "1.29.0",
@@ -20985,9 +20985,9 @@
       "url": "https://downloads.dell.com/FOLDER14855541M/1/Inspiron_Vostro_5425_5625_1.29.0.exe"
     },
     "0B49": {
-      "bios": "1.31.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14971779M/1/XPS_9315_ADL_1.31.0.exe"
+      "bios": "1.32.0",
+      "date": "2026-11-10",
+      "url": "https://downloads.dell.com/FOLDER15087152M/1/XPS_9315_ADL_1.32.0.exe"
     },
     "0B4A": {
       "bios": "1.41.0",
@@ -21065,34 +21065,34 @@
       "url": "https://downloads.dell.com/FOLDER15075801M/1/Dell_G15_5520_5521_G16_7620_1.45.0.exe"
     },
     "0B65": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B66": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B67": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B68": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B69": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B6A": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B6B": {
       "bios": "1.36.0",
@@ -21130,34 +21130,34 @@
       "url": "https://downloads.dell.com/FOLDER15171997M/1/Inspiron_7420_7620_Vostro_7620_1.41.0.exe"
     },
     "0B75": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B76": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B77": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B78": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B79": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B7A": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B7B": {
       "bios": "1.36.0",
@@ -21220,34 +21220,34 @@
       "url": "https://downloads.dell.com/FOLDER15078458M/1/Latitude_9330_1.41.0.exe"
     },
     "0B92": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B93": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B94": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B95": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B96": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B97": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0B99": {
       "bios": "1.45.0",
@@ -21310,24 +21310,24 @@
       "url": "https://downloads.dell.com/FOLDER15075930M/1/Inspiron_Vostro_5420_5620_1.39.0.exe"
     },
     "0BB2": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BB3": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BB4": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BB6": {
-      "bios": "1.51.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075463M/1/Inspiron_Vostro_3511_1510.exe"
+      "bios": "1.52.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15203252M/1/Inspiron_Vostro_3511_1521.exe"
     },
     "0BB7": {
       "bios": "1.36.0",
@@ -21335,34 +21335,34 @@
       "url": "https://downloads.dell.com/FOLDER15075731M/1/Latitude_7230_1.36.0.exe"
     },
     "0BB8": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BB9": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BBA": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BBB": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BBC": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BBD": {
-      "bios": "1.45.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15082519M/1/Inspiron_Vostro_3420_3520_1.45.0.exe"
+      "bios": "1.46.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186856M/1/Inspiron_Vostro_3420_3520_1.46.0.exe"
     },
     "0BBF": {
       "bios": "1.30.0",
@@ -21380,14 +21380,14 @@
       "url": "https://downloads.dell.com/FOLDER15075206M/1/Latitude_5431_Precision_3470_1.43.0.exe"
     },
     "0BC2": {
-      "bios": "1.36.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963943M/1/Latitude_3430_3530_1.36.0.exe"
+      "bios": "1.37.0",
+      "date": "2026-11-09",
+      "url": "https://downloads.dell.com/FOLDER15130019M/1/Latitude_3430_3530_1.37.0.exe"
     },
     "0BC3": {
-      "bios": "1.36.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963943M/1/Latitude_3430_3530_1.36.0.exe"
+      "bios": "1.37.0",
+      "date": "2026-11-09",
+      "url": "https://downloads.dell.com/FOLDER15130019M/1/Latitude_3430_3530_1.37.0.exe"
     },
     "0BC4": {
       "bios": "1.39.0",
@@ -21420,54 +21420,54 @@
       "url": "https://downloads.dell.com/FOLDER15075199M/1/ChengMing_3910_3911_1.40.0.exe"
     },
     "0BCA": {
-      "bios": "1.38.0",
-      "date": "2026-10-12",
-      "url": "https://downloads.dell.com/FOLDER14964244M/1/OptiPlex_7410_1.38.0.exe"
+      "bios": "1.40.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15157345M/1/OptiPlex_7410_1.40.0.exe"
     },
     "0BCB": {
-      "bios": "1.38.0",
-      "date": "2026-10-12",
-      "url": "https://downloads.dell.com/FOLDER14964244M/1/OptiPlex_7410_1.38.0.exe"
+      "bios": "1.40.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15157345M/1/OptiPlex_7410_1.40.0.exe"
     },
     "0BCC": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BCD": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BCE": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BCF": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BD0": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BD1": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BD2": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BD3": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BD4": {
       "bios": "1.40.0",
@@ -21500,14 +21500,14 @@
       "url": "https://downloads.dell.com/FOLDER14979857M/1/Alienware_Aurora_R15_AMD_1.28.0.exe"
     },
     "0BDA": {
-      "bios": "1.29.0",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER14969556M/1/XPS_17_9730_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15180543M/1/XPS_9730_1.31.0.exe"
     },
     "0BDB": {
-      "bios": "1.29.0",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER14969556M/1/XPS_17_9730_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15180543M/1/XPS_9730_1.31.0.exe"
     },
     "0BDC": {
       "bios": "1.34.0",
@@ -21515,14 +21515,14 @@
       "url": "https://downloads.dell.com/FOLDER15059045M/1/Latitdue_3140_1.34.0.exe"
     },
     "0BE0": {
-      "bios": "1.38.0",
-      "date": "2026-10-12",
-      "url": "https://downloads.dell.com/FOLDER14964244M/1/OptiPlex_7410_1.38.0.exe"
+      "bios": "1.40.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15157345M/1/OptiPlex_7410_1.40.0.exe"
     },
     "0BE1": {
-      "bios": "1.38.0",
-      "date": "2026-10-12",
-      "url": "https://downloads.dell.com/FOLDER14964244M/1/OptiPlex_7410_1.38.0.exe"
+      "bios": "1.40.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15157345M/1/OptiPlex_7410_1.40.0.exe"
     },
     "0BE2": {
       "bios": "1.34.0",
@@ -21530,24 +21530,24 @@
       "url": "https://downloads.dell.com/FOLDER15059045M/1/Latitdue_3140_1.34.0.exe"
     },
     "0BE3": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BE4": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BE5": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BE6": {
-      "bios": "1.39.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14969294M/1/OptiPlex_7010_1.39.0_SEMB.exe"
+      "bios": "1.41.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15175849M/1/OptiPlex_7010_1.41.0_SEMB.exe"
     },
     "0BEB": {
       "bios": "1.35.0",
@@ -21555,14 +21555,14 @@
       "url": "https://downloads.dell.com/FOLDER15081741M/1/XPS_9530_1.35.0.exe"
     },
     "0BEF": {
-      "bios": "1.36.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15083538M/1/Alienware_x14_R2_x16_R1_1.36.0.exe"
+      "bios": "1.37.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15177142M/1/Alienware_x14_R2_x16_R1_1.37.0.exe"
     },
     "0BF0": {
-      "bios": "1.36.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15083538M/1/Alienware_x14_R2_x16_R1_1.36.0.exe"
+      "bios": "1.37.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15177142M/1/Alienware_x14_R2_x16_R1_1.37.0.exe"
     },
     "0BF1": {
       "bios": "1.33.0",
@@ -21600,14 +21600,14 @@
       "url": "https://downloads.dell.com/FOLDER15075566M/1/Dell_G15_5530_G16_7630_1.37.0.exe"
     },
     "0BFB": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15086267M/1/Alienware_m16_R1_m18_R1_1.37.0.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15180780M/1/Alienware_m16_R1_m18_R1_1.38.0.exe"
     },
     "0BFC": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15086267M/1/Alienware_m16_R1_m18_R1_1.37.0.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15180780M/1/Alienware_m16_R1_m18_R1_1.38.0.exe"
     },
     "0BFD": {
       "bios": "1.26.0",
@@ -21650,19 +21650,19 @@
       "url": "https://downloads.dell.com/FOLDER15075261M/1/Latitude_5340_1.33.0.exe"
     },
     "0C05": {
-      "bios": "1.32.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14964492M/1/Precision_3580_Latitude_5540_1.32.0.exe"
+      "bios": "1.33.0",
+      "date": "2026-11-05",
+      "url": "https://downloads.dell.com/FOLDER15075298M/1/Precision_3580_Latitude_5540_1.33.0.exe"
     },
     "0C06": {
-      "bios": "1.32.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14964492M/1/Precision_3580_Latitude_5540_1.32.0.exe"
+      "bios": "1.33.0",
+      "date": "2026-11-05",
+      "url": "https://downloads.dell.com/FOLDER15075298M/1/Precision_3580_Latitude_5540_1.33.0.exe"
     },
     "0C07": {
-      "bios": "1.32.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14964860M/1/Precision_3581_1.32.0.exe"
+      "bios": "1.33.0",
+      "date": "2026-11-05",
+      "url": "https://downloads.dell.com/FOLDER15075322M/1/Precision_3581_1.33.0.exe"
     },
     "0C08": {
       "bios": "1.35.0",
@@ -21710,9 +21710,9 @@
       "url": "https://downloads.dell.com/FOLDER15075246M/1/XPS_9320_2_34_0.exe"
     },
     "0C11": {
-      "bios": "1.33.0",
-      "date": "2026-11-26",
-      "url": "https://downloads.dell.com/FOLDER15060270M/1/Precision_5680_1_33_0.exe"
+      "bios": "1.34.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15169844M/1/Precision_5680_1_34_0.exe"
     },
     "0C12": {
       "bios": "1.33.0",
@@ -21720,74 +21720,74 @@
       "url": "https://downloads.dell.com/FOLDER15084004M/1/Latitude_9440_1.33.0.exe"
     },
     "0C13": {
-      "bios": "1.35.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075417M/1/Inspiron_13_5330_1.35.0.exe"
+      "bios": "1.36.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15167248M/1/Inspiron_13_5330_1.36.0.exe"
     },
     "0C14": {
-      "bios": "1.31.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963908M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.31.0.exe"
+      "bios": "1.33.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15157076M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.33.0.exe"
     },
     "0C15": {
-      "bios": "1.31.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963908M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.31.0.exe"
+      "bios": "1.33.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15157076M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.33.0.exe"
     },
     "0C16": {
-      "bios": "1.31.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963908M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.31.0.exe"
+      "bios": "1.33.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15157076M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.33.0.exe"
     },
     "0C17": {
-      "bios": "1.31.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963908M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.31.0.exe"
+      "bios": "1.33.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15157076M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.33.0.exe"
     },
     "0C18": {
-      "bios": "1.31.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963908M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.31.0.exe"
+      "bios": "1.33.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15157076M/1/Inspiron_5430_5630_7430_7630_Vostro_5630_1.33.0.exe"
     },
     "0C19": {
-      "bios": "1.33.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963582M/1/Latitude_3340_1.33.0.exe"
+      "bios": "1.34.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15097397M/1/Latitude_3340_1.34.0.exe"
     },
     "0C1A": {
-      "bios": "1.33.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963582M/1/Latitude_3340_1.33.0.exe"
+      "bios": "1.34.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15097397M/1/Latitude_3340_1.34.0.exe"
     },
     "0C1B": {
-      "bios": "1.34.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963649M/1/Latitude_3440_3540_1.34.0.exe"
+      "bios": "1.35.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15101341M/1/Latitude_3440_3540_1.35.0.exe"
     },
     "0C1C": {
-      "bios": "1.34.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963649M/1/Latitude_3440_3540_1.34.0.exe"
+      "bios": "1.35.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15101341M/1/Latitude_3440_3540_1.35.0.exe"
     },
     "0C1D": {
-      "bios": "1.34.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963649M/1/Latitude_3440_3540_1.34.0.exe"
+      "bios": "1.35.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15101341M/1/Latitude_3440_3540_1.35.0.exe"
     },
     "0C1E": {
-      "bios": "1.34.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14963649M/1/Latitude_3440_3540_1.34.0.exe"
+      "bios": "1.35.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15101341M/1/Latitude_3440_3540_1.35.0.exe"
     },
     "0C1F": {
-      "bios": "1.32.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14964117M/1/Inspiron_Plus_7430_7630_1.32.0.exe"
+      "bios": "1.34.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15157138M/1/Inspiron_Plus_7430_7630_1.34.0.exe"
     },
     "0C20": {
-      "bios": "1.32.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14964117M/1/Inspiron_Plus_7430_7630_1.32.0.exe"
+      "bios": "1.34.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15157138M/1/Inspiron_Plus_7430_7630_1.34.0.exe"
     },
     "0C23": {
       "bios": "1.23.0",
@@ -21815,64 +21815,64 @@
       "url": "https://downloads.dell.com/FOLDER14855548M/1/Inspiron_7435_7635_1.23.0.exe"
     },
     "0C28": {
-      "bios": "1.32.0",
-      "date": "2026-10-22",
-      "url": "https://downloads.dell.com/FOLDER14964117M/1/Inspiron_Plus_7430_7630_1.32.0.exe"
+      "bios": "1.34.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15157138M/1/Inspiron_Plus_7430_7630_1.34.0.exe"
     },
     "0C2C": {
-      "bios": "1.35.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15075417M/1/Inspiron_13_5330_1.35.0.exe"
+      "bios": "1.36.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15167248M/1/Inspiron_13_5330_1.36.0.exe"
     },
     "0C2E": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C2F": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C30": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C31": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C32": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C33": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C34": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C35": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C36": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C37": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15075654M/1/Inspiron_3530_Vostro_3430_3530_1370.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186764M/1/Inspiron_3530_Vostro_3430_3530_1380.exe"
     },
     "0C38": {
       "bios": "1.33.0",
@@ -21920,14 +21920,14 @@
       "url": "https://downloads.dell.com/FOLDER15083082M/1/Precision_5480_1.31.0.exe"
     },
     "0C41": {
-      "bios": "1.34.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15083409M/1/Precision_7X80_1.34.0.exe"
+      "bios": "1.35.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15267733M/1/Precision_7X80_1.35.0.exe"
     },
     "0C42": {
-      "bios": "1.34.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15083409M/1/Precision_7X80_1.34.0.exe"
+      "bios": "1.35.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15267733M/1/Precision_7X80_1.35.0.exe"
     },
     "0C43": {
       "bios": "1.40.0",
@@ -21935,14 +21935,14 @@
       "url": "https://downloads.dell.com/FOLDER15075409M/1/Inspiron_3020_1.40.0.exe"
     },
     "0C48": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15086267M/1/Alienware_m16_R1_m18_R1_1.37.0.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15180780M/1/Alienware_m16_R1_m18_R1_1.38.0.exe"
     },
     "0C49": {
-      "bios": "1.37.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15086267M/1/Alienware_m16_R1_m18_R1_1.37.0.exe"
+      "bios": "1.38.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15180780M/1/Alienware_m16_R1_m18_R1_1.38.0.exe"
     },
     "0C4A": {
       "bios": "1.26.0",
@@ -21960,9 +21960,9 @@
       "url": "https://downloads.dell.com/FOLDER15135922M/1/Alienware_m16_R1_m18_R1_1.26.0.exe"
     },
     "0C4F": {
-      "bios": "1.33.0",
-      "date": "2026-11-26",
-      "url": "https://downloads.dell.com/FOLDER15060270M/1/Precision_5680_1_33_0.exe"
+      "bios": "1.34.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15169844M/1/Precision_5680_1_34_0.exe"
     },
     "0C50": {
       "bios": "1.40.0",
@@ -21995,14 +21995,14 @@
       "url": "https://downloads.dell.com/FOLDER15172000M/1/Precision_7875_SHP_02.15.00.exe"
     },
     "0C62": {
-      "bios": "1.27.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15088600M/1/XPS_9640_1.27.0.exe"
+      "bios": "1.28.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15177429M/1/XPS_9640_1.28.0.exe"
     },
     "0C63": {
-      "bios": "1.27.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15088600M/1/XPS_9640_1.27.0.exe"
+      "bios": "1.28.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15177429M/1/XPS_9640_1.28.0.exe"
     },
     "0C64": {
       "bios": "1.26.1",
@@ -22010,9 +22010,9 @@
       "url": "https://downloads.dell.com/FOLDER15151382M/1/Latitude_7350_Detachable_1.26.1.exe"
     },
     "0C69": {
-      "bios": "2.15.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER14963468M/1/XPS_9345_2.15.0.exe"
+      "bios": "2.16.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15221832M/1/XPS_9345_2.16.0.exe"
     },
     "0C6B": {
       "bios": "1.29.1",
@@ -22020,44 +22020,44 @@
       "url": "https://downloads.dell.com/FOLDER15151515M/1/XPS_14_9440_1.29.1.exe"
     },
     "0C6D": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C6E": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C6F": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C70": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C71": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C72": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C73": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14969899M/1/Vostro_3030_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-11-10",
+      "url": "https://downloads.dell.com/FOLDER15093334M/1/Vostro_3030_1.30.0.exe"
     },
     "0C74": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14969899M/1/Vostro_3030_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-11-10",
+      "url": "https://downloads.dell.com/FOLDER15093334M/1/Vostro_3030_1.30.0.exe"
     },
     "0C75": {
       "bios": "1.30.0",
@@ -22070,34 +22070,34 @@
       "url": "https://downloads.dell.com/FOLDER15093345M/1/Inspiron_3030_1.30.0.exe"
     },
     "0C77": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C78": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C79": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C7A": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C7B": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C7C": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972138M/1/OptiPlex_7020_1.29.0_SEMB.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C7D": {
       "bios": "1.30.0",
@@ -22110,39 +22110,39 @@
       "url": "https://downloads.dell.com/FOLDER15093345M/1/Inspiron_3030_1.30.0.exe"
     },
     "0C7F": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14969899M/1/Vostro_3030_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-11-10",
+      "url": "https://downloads.dell.com/FOLDER15093334M/1/Vostro_3030_1.30.0.exe"
     },
     "0C80": {
-      "bios": "1.29.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14969899M/1/Vostro_3030_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-11-10",
+      "url": "https://downloads.dell.com/FOLDER15093334M/1/Vostro_3030_1.30.0.exe"
     },
     "0C81": {
-      "bios": "1.29.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15092869M/1/Precision_3280_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15177533M/1/Precision_3280_1.30.0.exe"
     },
     "0C83": {
-      "bios": "2.17.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER14967363M/1/Inspiron_5441_7441_Latitude_5455_7455_2.17.0.exe"
+      "bios": "2.18.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15224234M/1/Inspiron_5441_7441_Latitude_5455_7455_2.18.0.exe"
     },
     "0C84": {
-      "bios": "2.17.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER14967363M/1/Inspiron_5441_7441_Latitude_5455_7455_2.17.0.exe"
+      "bios": "2.18.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15224234M/1/Inspiron_5441_7441_Latitude_5455_7455_2.18.0.exe"
     },
     "0C85": {
-      "bios": "2.17.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER14967363M/1/Inspiron_5441_7441_Latitude_5455_7455_2.17.0.exe"
+      "bios": "2.18.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15224234M/1/Inspiron_5441_7441_Latitude_5455_7455_2.18.0.exe"
     },
     "0C86": {
-      "bios": "2.17.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER14967363M/1/Inspiron_5441_7441_Latitude_5455_7455_2.17.0.exe"
+      "bios": "2.18.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15224234M/1/Inspiron_5441_7441_Latitude_5455_7455_2.18.0.exe"
     },
     "0C87": {
       "bios": "1.31.1",
@@ -22150,24 +22150,24 @@
       "url": "https://downloads.dell.com/FOLDER15158201M/1/XPS_9340_1.31.1.exe"
     },
     "0C88": {
-      "bios": "1.29.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075416M/1/OptiPlex_7420_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15157392M/1/OptiPlex_7420_1.30.0.exe"
     },
     "0C89": {
-      "bios": "1.29.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075416M/1/OptiPlex_7420_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15157392M/1/OptiPlex_7420_1.30.0.exe"
     },
     "0C8A": {
-      "bios": "1.29.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075416M/1/OptiPlex_7420_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15157392M/1/OptiPlex_7420_1.30.0.exe"
     },
     "0C8B": {
-      "bios": "1.29.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075416M/1/OptiPlex_7420_1.29.0.exe"
+      "bios": "1.30.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15157392M/1/OptiPlex_7420_1.30.0.exe"
     },
     "0C8C": {
       "bios": "1.32.1",
@@ -22190,19 +22190,19 @@
       "url": "https://downloads.dell.com/FOLDER15086747M/1/Alienware_m16_R2_1.25.0.exe"
     },
     "0C93": {
-      "bios": "1.29.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969576M/1/Inspiron_7440_7640_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15191479M/1/Inspiron_7440_7640_1.31.0.exe"
     },
     "0C94": {
-      "bios": "1.29.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969576M/1/Inspiron_7440_7640_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15191479M/1/Inspiron_7440_7640_1.31.0.exe"
     },
     "0C95": {
-      "bios": "1.29.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969576M/1/Inspiron_7440_7640_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15191479M/1/Inspiron_7440_7640_1.31.0.exe"
     },
     "0C96": {
       "bios": "1.25.0",
@@ -22230,14 +22230,14 @@
       "url": "https://downloads.dell.com/FOLDER15075888M/1/Latitude_3450_3550_1.27.0.exe"
     },
     "0C9C": {
-      "bios": "1.26.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15084903M/1/Alienware_m18_R2_1.26.0.exe"
+      "bios": "1.27.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182277M/1/Alienware_m18_R2_1.27.0.exe"
     },
     "0C9D": {
-      "bios": "1.26.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15084903M/1/Alienware_m18_R2_1.26.0.exe"
+      "bios": "1.27.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182277M/1/Alienware_m18_R2_1.27.0.exe"
     },
     "0C9E": {
       "bios": "1.22.0",
@@ -22245,14 +22245,14 @@
       "url": "https://downloads.dell.com/FOLDER15092796M/1/Inspiron_16_5645_1.22.0.exe"
     },
     "0C9F": {
-      "bios": "1.25.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075602M/1/Inspiron_16_5640_Vostro_16_5640_1250_RPL.exe"
+      "bios": "1.26.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186682M/1/Inspiron_16_5640_Vostro_16_5640_1260_RPL.exe"
     },
     "0CA0": {
-      "bios": "1.25.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075602M/1/Inspiron_16_5640_Vostro_16_5640_1250_RPL.exe"
+      "bios": "1.26.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15186682M/1/Inspiron_16_5640_Vostro_16_5640_1260_RPL.exe"
     },
     "0CA1": {
       "bios": "1.26.0",
@@ -22265,24 +22265,24 @@
       "url": "https://downloads.dell.com/FOLDER15059119M/1/Inspiron_5430_7730_1.26.0.exe"
     },
     "0CA3": {
-      "bios": "1.25.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14981989M/1/Inspiron_7440_2in1_5440_CS_Vostro_3440_CS_1.25.1.exe"
+      "bios": "1.27.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15153663M/1/Inspiron_7440_2in1_5440_CS_Vostro_3440_CS_1.27.0.exe"
     },
     "0CA4": {
-      "bios": "1.25.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14981989M/1/Inspiron_7440_2in1_5440_CS_Vostro_3440_CS_1.25.1.exe"
+      "bios": "1.27.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15153663M/1/Inspiron_7440_2in1_5440_CS_Vostro_3440_CS_1.27.0.exe"
     },
     "0CA6": {
-      "bios": "1.25.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14981989M/1/Inspiron_7440_2in1_5440_CS_Vostro_3440_CS_1.25.1.exe"
+      "bios": "1.27.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15153663M/1/Inspiron_7440_2in1_5440_CS_Vostro_3440_CS_1.27.0.exe"
     },
     "0CA7": {
-      "bios": "1.25.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14981989M/1/Inspiron_7440_2in1_5440_CS_Vostro_3440_CS_1.25.1.exe"
+      "bios": "1.27.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15153663M/1/Inspiron_7440_2in1_5440_CS_Vostro_3440_CS_1.27.0.exe"
     },
     "0CA8": {
       "bios": "1.23.0",
@@ -22425,14 +22425,14 @@
       "url": "https://downloads.dell.com/FOLDER15059108M/1/XPS_13_9350_1.26.0_64.exe"
     },
     "0CCA": {
-      "bios": "1.29.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969576M/1/Inspiron_7440_7640_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15191479M/1/Inspiron_7440_7640_1.31.0.exe"
     },
     "0CCB": {
-      "bios": "1.29.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969576M/1/Inspiron_7440_7640_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15191479M/1/Inspiron_7440_7640_1.31.0.exe"
     },
     "0CCC": {
       "bios": "2.9.0",
@@ -22445,14 +22445,14 @@
       "url": "https://downloads.dell.com/FOLDER15096814M/1/Alienware_Area-51_AA16250_AA18250_2.9.0_64.exe"
     },
     "0CCE": {
-      "bios": "1.29.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969576M/1/Inspiron_7440_7640_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15191479M/1/Inspiron_7440_7640_1.31.0.exe"
     },
     "0CCF": {
-      "bios": "1.29.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14969576M/1/Inspiron_7440_7640_1.29.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15191479M/1/Inspiron_7440_7640_1.31.0.exe"
     },
     "0CD2": {
       "bios": "2.26.0",
@@ -22460,9 +22460,9 @@
       "url": "https://downloads.dell.com/FOLDER14986117M/1/Alienware_Aurora_R16_2.26.0_x64.exe"
     },
     "0CD3": {
-      "bios": "1.27.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15077150M/1/Latitude_7030_1.27.0.exe"
+      "bios": "1.28.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15174969M/1/Latitude_7030_1.28.0.exe"
     },
     "0CD6": {
       "bios": "1.22.0",
@@ -22475,9 +22475,9 @@
       "url": "https://downloads.dell.com/FOLDER15078495M/1/Alienware_Aurora_ACT1250_1.21.0.exe"
     },
     "0CD8": {
-      "bios": "1.21.0",
-      "date": "2026-10-08",
-      "url": "https://downloads.dell.com/FOLDER14965049M/1/Dell_Tower_Plus_EBT2250_1.21.0.exe"
+      "bios": "1.22.0",
+      "date": "2026-11-05",
+      "url": "https://downloads.dell.com/FOLDER15090320M/1/Dell_Tower_Plus_EBT2250_1.22.0.exe"
     },
     "0CD9": {
       "bios": "1.22.0",
@@ -22490,19 +22490,19 @@
       "url": "https://downloads.dell.com/FOLDER15176004M/1/Dell_Pro_Rugged_RB14250_RA13250_1.22.0.exe"
     },
     "0CDB": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CDC": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CDD": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CE1": {
       "bios": "1.21.0",
@@ -22515,14 +22515,14 @@
       "url": "https://downloads.dell.com/FOLDER15223965M/1/Dell_Pro_Max_FCM2250_FCS1250_FCT2250_1.21.0.exe"
     },
     "0CE3": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CE4": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CE5": {
       "bios": "1.16.1",
@@ -22530,19 +22530,19 @@
       "url": "https://downloads.dell.com/FOLDER15146876M/1/Dell_14_Premium_DA14250_1.16.1_64.exe"
     },
     "0CE6": {
-      "bios": "1.17.0",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER15005894M/1/XPS_16_Dell_16_Premium_DA16250_1.17.0.exe"
+      "bios": "1.19.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15224236M/1/XPS_16_Dell_16_Premium_DA16250_1.19.0.exe"
     },
     "0CE7": {
-      "bios": "1.17.0",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER15005894M/1/XPS_16_Dell_16_Premium_DA16250_1.17.0.exe"
+      "bios": "1.19.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15224236M/1/XPS_16_Dell_16_Premium_DA16250_1.19.0.exe"
     },
     "0CE8": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CE9": {
       "bios": "1.20.2",
@@ -22560,59 +22560,59 @@
       "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
     },
     "0CF0": {
-      "bios": "1.21.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15097378M/1/Dell_Pro_Max_MC16250_MC14250_1.21.0.exe"
+      "bios": "1.22.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15224228M/1/Dell_Pro_Max_MC16250_MC14250_1.22.0.exe"
     },
     "0CF1": {
-      "bios": "1.21.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15097378M/1/Dell_Pro_Max_MC16250_MC14250_1.21.0.exe"
+      "bios": "1.22.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15224228M/1/Dell_Pro_Max_MC16250_MC14250_1.22.0.exe"
     },
     "0CF3": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CF4": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CF5": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CF6": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CF7": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CF8": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CF9": {
-      "bios": "2.19.0",
-      "date": "2026-11-02",
-      "url": "https://downloads.dell.com/FOLDER15092981M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.19.0.exe"
+      "bios": "2.20.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CFB": {
-      "bios": "1.19.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14975059M/1/Dell_Pro_PC14250_PC16250_1.19.0.exe"
+      "bios": "1.20.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER15096931M/1/Dell_Pro_PC14250_PC16250_1.20.0.exe"
     },
     "0CFC": {
-      "bios": "1.19.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14975059M/1/Dell_Pro_PC14250_PC16250_1.19.0.exe"
+      "bios": "1.20.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER15096931M/1/Dell_Pro_PC14250_PC16250_1.20.0.exe"
     },
     "0CFD": {
       "bios": "1.21.0",
@@ -22705,14 +22705,14 @@
       "url": "https://downloads.dell.com/FOLDER15123725M/1/Dell_ECT1250_ECS1250_1.20.0.exe"
     },
     "0D12": {
-      "bios": "3.5.2",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER15129891M/1/Dell_Pro_Max_MB16250_MB18250_3.5.2.exe"
+      "bios": "3.7.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15175078M/1/Dell_Pro_Max_MB16250_MB18250_3.7.0.exe"
     },
     "0D13": {
-      "bios": "3.5.2",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER15129891M/1/Dell_Pro_Max_MB16250_MB18250_3.5.2.exe"
+      "bios": "3.7.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15175078M/1/Dell_Pro_Max_MB16250_MB18250_3.7.0.exe"
     },
     "0D14": {
       "bios": "1.21.0",
@@ -22785,34 +22785,34 @@
       "url": "https://downloads.dell.com/FOLDER15075568M/1/Dell_DC16251_DC16250_1.15.0.exe"
     },
     "0D2B": {
-      "bios": "1.18.0",
-      "date": "2026-10-12",
-      "url": "https://downloads.dell.com/FOLDER14917050M/1/Dell_EC27250_EC24250_1.18.0.exe"
+      "bios": "1.19.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15059151M/1/Dell_EC27250_EC24250_1.19.0.exe"
     },
     "0D2C": {
-      "bios": "1.18.0",
-      "date": "2026-10-12",
-      "url": "https://downloads.dell.com/FOLDER14917050M/1/Dell_EC27250_EC24250_1.18.0.exe"
+      "bios": "1.19.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15059151M/1/Dell_EC27250_EC24250_1.19.0.exe"
     },
     "0D2D": {
-      "bios": "1.17.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14971381M/1/Dell_Plus_DB04250_DB06250_DB14250_DB16250_LNL_1.17.0.exe"
+      "bios": "1.19.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15219999M/1/Dell_Plus_DB04250_DB06250_DB14250_DB16250_LNL_1.19.1.exe"
     },
     "0D2E": {
-      "bios": "1.17.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14971381M/1/Dell_Plus_DB04250_DB06250_DB14250_DB16250_LNL_1.17.0.exe"
+      "bios": "1.19.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15219999M/1/Dell_Plus_DB04250_DB06250_DB14250_DB16250_LNL_1.19.1.exe"
     },
     "0D30": {
-      "bios": "1.17.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14971381M/1/Dell_Plus_DB04250_DB06250_DB14250_DB16250_LNL_1.17.0.exe"
+      "bios": "1.19.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15219999M/1/Dell_Plus_DB04250_DB06250_DB14250_DB16250_LNL_1.19.1.exe"
     },
     "0D31": {
-      "bios": "1.17.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14971381M/1/Dell_Plus_DB04250_DB06250_DB14250_DB16250_LNL_1.17.0.exe"
+      "bios": "1.19.1",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15219999M/1/Dell_Plus_DB04250_DB06250_DB14250_DB16250_LNL_1.19.1.exe"
     },
     "0D32": {
       "bios": "1.13.1",
@@ -22825,14 +22825,14 @@
       "url": "https://downloads.dell.com/FOLDER14855464M/1/Dell_Pro_Max_MA14250_MA16250_1.13.1.exe"
     },
     "0D34": {
-      "bios": "2.8.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER15006260M/1/Alienware_16X_Aurora_AC16251_2.8.0.exe"
+      "bios": "2.10.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15224251M/1/Alienware_16X_Aurora_AC16251_2.10.0.exe"
     },
     "0D35": {
-      "bios": "1.17.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER14968139M/1/Alienware_16_Aurora_AC16250_1.17.0.exe"
+      "bios": "1.19.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182397M/1/Alienware_16_Aurora_AC16250_1.19.0.exe"
     },
     "0D47": {
       "bios": "1.19.0",
@@ -22880,34 +22880,34 @@
       "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
     },
     "0D50": {
-      "bios": "1.19.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075773M/1/Dell_Pro_PC14255_PC16255_1.19.0.exe"
+      "bios": "1.18.1",
+      "date": "2026-10-19",
+      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
     },
     "0D51": {
-      "bios": "1.19.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075773M/1/Dell_Pro_PC14255_PC16255_1.19.0.exe"
+      "bios": "1.18.1",
+      "date": "2026-10-19",
+      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
     },
     "0D52": {
-      "bios": "1.19.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075773M/1/Dell_Pro_PC14255_PC16255_1.19.0.exe"
+      "bios": "1.18.1",
+      "date": "2026-10-19",
+      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
     },
     "0D53": {
-      "bios": "1.19.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075773M/1/Dell_Pro_PC14255_PC16255_1.19.0.exe"
+      "bios": "1.18.1",
+      "date": "2026-10-19",
+      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
     },
     "0D54": {
-      "bios": "1.19.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075773M/1/Dell_Pro_PC14255_PC16255_1.19.0.exe"
+      "bios": "1.18.1",
+      "date": "2026-10-19",
+      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
     },
     "0D55": {
-      "bios": "1.19.0",
-      "date": "2026-11-11",
-      "url": "https://downloads.dell.com/FOLDER15075773M/1/Dell_Pro_PC14255_PC16255_1.19.0.exe"
+      "bios": "1.18.1",
+      "date": "2026-10-19",
+      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
     },
     "0D56": {
       "bios": "2.5.1",
@@ -22960,14 +22960,14 @@
       "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
     },
     "0D63": {
-      "bios": "1.19.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14975059M/1/Dell_Pro_PC14250_PC16250_1.19.0.exe"
+      "bios": "1.20.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER15096931M/1/Dell_Pro_PC14250_PC16250_1.20.0.exe"
     },
     "0D64": {
-      "bios": "1.19.0",
-      "date": "2026-10-16",
-      "url": "https://downloads.dell.com/FOLDER14975059M/1/Dell_Pro_PC14250_PC16250_1.19.0.exe"
+      "bios": "1.20.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER15096931M/1/Dell_Pro_PC14250_PC16250_1.20.0.exe"
     },
     "0D65": {
       "bios": "1.19.0",
@@ -22975,14 +22975,14 @@
       "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
     },
     "0D66": {
-      "bios": "1.15.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15058250M/1/Dell_Pro_Rugged_RA00260_RA02260_1.15.0.exe"
+      "bios": "1.16.1",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15200779M/1/Dell_Pro_Rugged_RA00260_RA02260_1.16.1.exe"
     },
     "0D67": {
-      "bios": "1.15.0",
-      "date": "2026-11-16",
-      "url": "https://downloads.dell.com/FOLDER15058250M/1/Dell_Pro_Rugged_RA00260_RA02260_1.15.0.exe"
+      "bios": "1.16.1",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15200779M/1/Dell_Pro_Rugged_RA00260_RA02260_1.16.1.exe"
     },
     "0D68": {
       "bios": "1.19.0",
@@ -23025,44 +23025,44 @@
       "url": "https://downloads.dell.com/FOLDER14865847M/1/Dell_14_DC14255_1.15.0.exe"
     },
     "0D73": {
-      "bios": "1.2.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14983829M/1/Dell_Pro_Precision_9_PW9T2260_4260_6260_1.2.0.exe"
+      "bios": "1.4.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15158904M/1/Dell_Pro_Precision_9_PW9T2260_4260_6260_1.4.0.exe"
     },
     "0D74": {
-      "bios": "1.2.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14983829M/1/Dell_Pro_Precision_9_PW9T2260_4260_6260_1.2.0.exe"
+      "bios": "1.4.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15158904M/1/Dell_Pro_Precision_9_PW9T2260_4260_6260_1.4.0.exe"
     },
     "0D77": {
-      "bios": "1.15.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075859M/1/Dell_DC15250_1150.exe"
+      "bios": "1.16.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182698M/1/Dell_DC15250_1160.exe"
     },
     "0D78": {
-      "bios": "1.15.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075859M/1/Dell_DC15250_1150.exe"
+      "bios": "1.16.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182698M/1/Dell_DC15250_1160.exe"
     },
     "0D79": {
-      "bios": "1.15.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075859M/1/Dell_DC15250_1150.exe"
+      "bios": "1.16.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182698M/1/Dell_DC15250_1160.exe"
     },
     "0D7A": {
-      "bios": "1.14.1",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15152260M/1/Dell_DC15255_1.14.1.exe"
+      "bios": "1.15.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15238024M/1/Dell_DC15255_1.15.0.exe"
     },
     "0D7B": {
-      "bios": "1.14.1",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15152260M/1/Dell_DC15255_1.14.1.exe"
+      "bios": "1.15.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15238024M/1/Dell_DC15255_1.15.0.exe"
     },
     "0D7C": {
-      "bios": "1.14.1",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15152260M/1/Dell_DC15255_1.14.1.exe"
+      "bios": "1.15.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15238024M/1/Dell_DC15255_1.15.0.exe"
     },
     "0D7D": {
       "bios": "1.7.0",
@@ -23105,39 +23105,39 @@
       "url": "https://downloads.dell.com/FOLDER14865847M/1/Dell_14_DC14255_1.15.0.exe"
     },
     "0D93": {
-      "bios": "1.14.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15092897M/1/DELL_DC16255_DC16256_1.14.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER14975757M/1/DELL_DC16255_DC16256_1.13.0.exe"
     },
     "0D94": {
-      "bios": "1.14.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15092897M/1/DELL_DC16255_DC16256_1.14.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER14975757M/1/DELL_DC16255_DC16256_1.13.0.exe"
     },
     "0D95": {
-      "bios": "1.14.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15092897M/1/DELL_DC16255_DC16256_1.14.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER14975757M/1/DELL_DC16255_DC16256_1.13.0.exe"
     },
     "0D98": {
-      "bios": "1.2.0",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER14983829M/1/Dell_Pro_Precision_9_PW9T2260_4260_6260_1.2.0.exe"
+      "bios": "1.4.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15158904M/1/Dell_Pro_Precision_9_PW9T2260_4260_6260_1.4.0.exe"
     },
     "0D9B": {
-      "bios": "1.11.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15076609M/1/Dell_14_DC14250_1.11.0.exe"
+      "bios": "1.12.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15153522M/1/Dell_14_DC14250_1.12.0.exe"
     },
     "0D9E": {
-      "bios": "1.14.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15092897M/1/DELL_DC16255_DC16256_1.14.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER14975757M/1/DELL_DC16255_DC16256_1.13.0.exe"
     },
     "0D9F": {
-      "bios": "1.14.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15092897M/1/DELL_DC16255_DC16256_1.14.0.exe"
+      "bios": "1.13.0",
+      "date": "2026-10-22",
+      "url": "https://downloads.dell.com/FOLDER14975757M/1/DELL_DC16255_DC16256_1.13.0.exe"
     },
     "0DAA": {
       "bios": "1.26.1",
@@ -23145,14 +23145,14 @@
       "url": "https://downloads.dell.com/FOLDER15151382M/1/Latitude_7350_Detachable_1.26.1.exe"
     },
     "0DAB": {
-      "bios": "1.26.0",
-      "date": "2026-11-24",
-      "url": "https://downloads.dell.com/FOLDER15059108M/1/XPS_13_9350_1.26.0_64.exe"
+      "bios": "1.27.1",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15198667M/1/XPS_13_9350_1.27.1_64.exe"
     },
     "0DB0": {
-      "bios": "1.9.0",
-      "date": "2026-11-19",
-      "url": "https://downloads.dell.com/FOLDER15126151M/1/Dell_Pro_TC_Q9M1260_1.9.0.exe"
+      "bios": "1.10.1",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15266116M/1/Dell_Pro_TC_Q9M1260_1.10.1.exe"
     },
     "0DB1": {
       "bios": "1.13.0",
@@ -23165,29 +23165,29 @@
       "url": "https://downloads.dell.com/FOLDER15171981M/1/Dell_EC24260_EC27260_1.13.0.exe"
     },
     "0DB3": {
-      "bios": "1.5.0",
-      "date": "2026-08-12",
-      "url": "https://downloads.dell.com/FOLDER14789387M/1/Dell_Pro_Precision_7_14_16_PW714260_PW716260_1.5.0.exe"
+      "bios": "1.8.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15192358M/1/Dell_Pro_Precision_7_14_16_PW714260_PW716260_1.8.0.exe"
     },
     "0DB4": {
-      "bios": "1.5.0",
-      "date": "2026-08-12",
-      "url": "https://downloads.dell.com/FOLDER14789387M/1/Dell_Pro_Precision_7_14_16_PW714260_PW716260_1.5.0.exe"
+      "bios": "1.8.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15192358M/1/Dell_Pro_Precision_7_14_16_PW714260_PW716260_1.8.0.exe"
     },
     "0DB9": {
-      "bios": "1.13.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15096940M/1/XPS_DA14260_DA16260_1.13.0.exe"
+      "bios": "1.14.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15246597M/1/XPS_DA14260_DA16260_1.14.0.exe"
     },
     "0DBA": {
-      "bios": "1.13.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15096940M/1/XPS_DA14260_DA16260_1.13.0.exe"
+      "bios": "1.14.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15246597M/1/XPS_DA14260_DA16260_1.14.0.exe"
     },
     "0DBB": {
-      "bios": "2.8.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER15006260M/1/Alienware_16X_Aurora_AC16251_2.8.0.exe"
+      "bios": "2.10.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15224251M/1/Alienware_16X_Aurora_AC16251_2.10.0.exe"
     },
     "0DBC": {
       "bios": "1.8.0",
@@ -23205,9 +23205,9 @@
       "url": "https://downloads.dell.com/FOLDER15193278M/1/Dell_Pro_Max_MC14255_MC16255_2.9.0.exe"
     },
     "0DD5": {
-      "bios": "1.11.1",
-      "date": "2026-11-13",
-      "url": "https://downloads.dell.com/FOLDER15141483M/1/Alienware_Area-51_AAT2265_1.11.1.exe"
+      "bios": "1.12.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15202259M/1/Alienware_Area-51_AAT2265_1.12.0.exe"
     },
     "0DD6": {
       "bios": "1.10.0",
@@ -23215,39 +23215,39 @@
       "url": "https://downloads.dell.com/FOLDER15174980M/1/Dell_Pro_14_Premium_PA14260_1.10.0.exe"
     },
     "0DD7": {
-      "bios": "2.8.0",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER15006260M/1/Alienware_16X_Aurora_AC16251_2.8.0.exe"
+      "bios": "2.10.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15224251M/1/Alienware_16X_Aurora_AC16251_2.10.0.exe"
     },
     "0DE2": {
-      "bios": "1.11.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075738M/1/Dell_Pro_PV15250_1110.exe"
+      "bios": "1.12.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182644M/1/Dell_Pro_PV15250_1120.exe"
     },
     "0DE3": {
-      "bios": "1.11.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075738M/1/Dell_Pro_PV15250_1110.exe"
+      "bios": "1.12.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182644M/1/Dell_Pro_PV15250_1120.exe"
     },
     "0DE4": {
-      "bios": "1.11.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15075738M/1/Dell_Pro_PV15250_1110.exe"
+      "bios": "1.12.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15182644M/1/Dell_Pro_PV15250_1120.exe"
     },
     "0DE7": {
-      "bios": "1.13.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15093175M/1/Dell_Pro_Essential_PV15255_1.13.0.exe"
+      "bios": "1.14.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15237852M/1/Dell_Pro_Essential_PV15255_1.14.0.exe"
     },
     "0DE8": {
-      "bios": "1.9.0",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14964334M/1/Dell_Pro_14_Essential_PV14250_1.9.0.exe"
+      "bios": "1.11.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15153238M/1/Dell_Pro_14_Essential_PV14250_1.11.0.exe"
     },
     "0DE9": {
-      "bios": "1.9.0",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14964334M/1/Dell_Pro_14_Essential_PV14250_1.9.0.exe"
+      "bios": "1.11.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15153238M/1/Dell_Pro_14_Essential_PV14250_1.11.0.exe"
     },
     "0DEA": {
       "bios": "1.17.0",
@@ -23270,14 +23270,14 @@
       "url": "https://downloads.dell.com/FOLDER15076790M/1/Dell_Pro_Education_11_PE11260_14_PE14260_1.7.0.exe"
     },
     "0DF0": {
-      "bios": "1.10.0",
-      "date": "2026-12-01",
-      "url": "https://downloads.dell.com/FOLDER15222675M/1/Dell_Pro_5_P5M1260_1.10.0.exe"
+      "bios": "1.11.0",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15272914M/1/Dell_Pro_5_P5M1260_1.11.0.exe"
     },
     "0DF4": {
-      "bios": "2.5.3",
-      "date": "2026-10-28",
-      "url": "https://downloads.dell.com/FOLDER15123124M/1/Dell_Pro_P31x260_P51x260_P7xx260_Dell_Pro_Precision_PW51x260_2.5.3.exe"
+      "bios": "2.6.1",
+      "date": "2026-12-02",
+      "url": "https://downloads.dell.com/FOLDER15278802M/1/Dell_Pro_P31x260_P51x260_P7xx260_Dell_Pro_Precision_PW51x260_2.6.1.exe"
     },
     "0DF5": {
       "bios": "2.5.3",
@@ -23330,14 +23330,14 @@
       "url": "https://downloads.dell.com/FOLDER15239999M/1/Dell_D15265_1.11.1.exe"
     },
     "0E01": {
-      "bios": "1.9.1",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER15025820M/1/Dell_Pro_PV15265_1.9.1.exe"
+      "bios": "1.11.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15240038M/1/Dell_Pro_PV15265_1.11.1.exe"
     },
     "0E02": {
-      "bios": "1.4.0",
-      "date": "2026-10-12",
-      "url": "https://downloads.dell.com/FOLDER14964808M/1/Dell_Pro_Precision_7_R1_PW7R1260_1.4.0.exe"
+      "bios": "1.6.2",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15228879M/1/Dell_Pro_Precision_7_R1_PW7R1260_1.6.2.exe"
     },
     "0E04": {
       "bios": "1.4.1",
@@ -23350,9 +23350,9 @@
       "url": "https://downloads.dell.com/FOLDER15226027M/1/Dell_Pro_Rugged_PR514260_PR713260_1.4.1.exe"
     },
     "0E06": {
-      "bios": "1.5.1",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14992899M/1/Dell_D15260_1.5.1_64.exe"
+      "bios": "1.6.0",
+      "date": "2026-11-10",
+      "url": "https://downloads.dell.com/FOLDER15090312M/1/Dell_D15260_1.6.0_64.exe"
     },
     "0E07": {
       "bios": "1.6.0",
@@ -23360,49 +23360,49 @@
       "url": "https://downloads.dell.com/FOLDER15090195M/1/Dell_Pro_PV15260_1.6.0_64.exe"
     },
     "0E08": {
-      "bios": "1.5.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14972053M/1/Dell_14_D14260_ARL_1.5.0_64.exe"
+      "bios": "1.6.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15113717M/1/Dell_14_D14260_ARL_1.6.0_64.exe"
     },
     "0E09": {
-      "bios": "1.5.0",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14971624M/1/Dell_Pro_Essential_14_PV14260_ARL_1.5.0_64.exe"
+      "bios": "1.6.0",
+      "date": "2026-11-08",
+      "url": "https://downloads.dell.com/FOLDER15113598M/1/Dell_Pro_Essential_14_PV14260_ARL_1.6.0_64.exe"
     },
     "0E0C": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E0D": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E0E": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E0F": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E10": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E13": {
-      "bios": "1.10.0",
-      "date": "2026-12-11",
-      "url": "https://downloads.dell.com/FOLDER15097347M/1/Dell_S_DS14260_DS16260_1.10.0.exe"
+      "bios": "1.11.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15221240M/1/Dell_S_DS14260_DS16260_1.11.0.exe"
     },
     "0E14": {
-      "bios": "1.10.0",
-      "date": "2026-12-11",
-      "url": "https://downloads.dell.com/FOLDER15097347M/1/Dell_S_DS14260_DS16260_1.10.0.exe"
+      "bios": "1.11.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15221240M/1/Dell_S_DS14260_DS16260_1.11.0.exe"
     },
     "0E1A": {
       "bios": "2.5.3",
@@ -23490,14 +23490,14 @@
       "url": "https://downloads.dell.com/FOLDER15187233M/1/Dell_Pro_P31x265_P51x265_P7xx265_Dell_Pro_Precision_PW51x265_2.2.0.exe"
     },
     "0E2B": {
-      "bios": "1.5.3",
-      "date": "2026-08-30",
-      "url": "https://downloads.dell.com/FOLDER14901683M/1/Dell_14S_DS14265_16S_DS16265_1.5.3.exe"
+      "bios": "2.3.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15239133M/1/Dell_14S_DS14265_16S_DS16265_2.3.0.exe"
     },
     "0E2C": {
-      "bios": "1.5.3",
-      "date": "2026-08-30",
-      "url": "https://downloads.dell.com/FOLDER14901683M/1/Dell_14S_DS14265_16S_DS16265_1.5.3.exe"
+      "bios": "2.3.0",
+      "date": "2026-12-15",
+      "url": "https://downloads.dell.com/FOLDER15239133M/1/Dell_14S_DS14265_16S_DS16265_2.3.0.exe"
     },
     "0E31": {
       "bios": "2.2.0",
@@ -23565,19 +23565,19 @@
       "url": "https://downloads.dell.com/FOLDER14714340M/1/Dell_Pro_P31x260_P51x260_P7xx260_Dell_Pro_Precision_PW51x260_2.2.3.exe"
     },
     "0E48": {
-      "bios": "1.9.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15144288M/1/Alienware_15_DA15265_1.9.0.exe"
+      "bios": "1.10.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15266652M/1/Alienware_15_DA15265_1.10.0.exe"
     },
     "0E4A": {
-      "bios": "1.9.0",
-      "date": "2026-11-18",
-      "url": "https://downloads.dell.com/FOLDER15144288M/1/Alienware_15_DA15265_1.9.0.exe"
+      "bios": "1.10.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15266652M/1/Alienware_15_DA15265_1.10.0.exe"
     },
     "0E4F": {
-      "bios": "1.5.1",
-      "date": "2026-10-15",
-      "url": "https://downloads.dell.com/FOLDER14992899M/1/Dell_D15260_1.5.1_64.exe"
+      "bios": "1.6.0",
+      "date": "2026-11-10",
+      "url": "https://downloads.dell.com/FOLDER15090312M/1/Dell_D15260_1.6.0_64.exe"
     },
     "0E50": {
       "bios": "1.6.0",
@@ -23595,14 +23595,14 @@
       "url": "https://downloads.dell.com/FOLDER14788257M/1/Dell_XPS_13_DX13260_1.6.0.exe"
     },
     "0E55": {
-      "bios": "1.5.0",
-      "date": "2026-11-10",
-      "url": "https://downloads.dell.com/FOLDER15101048M/1/Alienware_15_DA15260_1.5.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15293648M/1/Alienware_15_DA15260_1.6.0.exe"
     },
     "0E56": {
-      "bios": "1.5.0",
-      "date": "2026-11-10",
-      "url": "https://downloads.dell.com/FOLDER15101048M/1/Alienware_15_DA15260_1.5.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15293648M/1/Alienware_15_DA15260_1.6.0.exe"
     },
     "0E5B": {
       "bios": "2.2.0",
@@ -23740,29 +23740,29 @@
       "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
     },
     "0E7B": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E7C": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E7D": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E7E": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E7F": {
-      "bios": "2.4.1",
-      "date": "2026-10-13",
-      "url": "https://downloads.dell.com/FOLDER15030567M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.4.1.exe"
+      "bios": "2.6.2",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15308143M/1/Dell_Pro_PVT1265_DT1265_PVS1265_DS1265_PVM1265_2.6.2.exe"
     },
     "0E80": {
       "bios": "1.11.1",
@@ -23770,9 +23770,9 @@
       "url": "https://downloads.dell.com/FOLDER15239999M/1/Dell_D15265_1.11.1.exe"
     },
     "0E81": {
-      "bios": "1.9.1",
-      "date": "2026-10-21",
-      "url": "https://downloads.dell.com/FOLDER15025820M/1/Dell_Pro_PV15265_1.9.1.exe"
+      "bios": "1.11.1",
+      "date": "2026-12-17",
+      "url": "https://downloads.dell.com/FOLDER15240038M/1/Dell_Pro_PV15265_1.11.1.exe"
     },
     "0E82": {
       "bios": "2.2.3",
@@ -23795,14 +23795,14 @@
       "url": "https://downloads.dell.com/FOLDER14714340M/1/Dell_Pro_P31x260_P51x260_P7xx260_Dell_Pro_Precision_PW51x260_2.2.3.exe"
     },
     "0E86": {
-      "bios": "3.5.2",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER15129891M/1/Dell_Pro_Max_MB16250_MB18250_3.5.2.exe"
+      "bios": "3.7.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15175078M/1/Dell_Pro_Max_MB16250_MB18250_3.7.0.exe"
     },
     "0E87": {
-      "bios": "3.5.2",
-      "date": "2026-10-23",
-      "url": "https://downloads.dell.com/FOLDER15129891M/1/Dell_Pro_Max_MB16250_MB18250_3.5.2.exe"
+      "bios": "3.7.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15175078M/1/Dell_Pro_Max_MB16250_MB18250_3.7.0.exe"
     },
     "0E8E": {
       "bios": "1.2.0",
@@ -23815,14 +23815,14 @@
       "url": "https://downloads.dell.com/FOLDER14892761M/2/Dell_D14261_D15261_PV14261_PV15261_1.2.0.exe"
     },
     "0E90": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0E91": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0E92": {
       "bios": "1.2.0",
@@ -23835,54 +23835,54 @@
       "url": "https://downloads.dell.com/FOLDER14892761M/2/Dell_D14261_D15261_PV14261_PV15261_1.2.0.exe"
     },
     "0E94": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0E96": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0E97": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0E9B": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0E9C": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0E9D": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0E9E": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0E9F": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0EA0": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0EA3": {
-      "bios": "2.5.3",
-      "date": "2026-10-28",
-      "url": "https://downloads.dell.com/FOLDER15123124M/1/Dell_Pro_P31x260_P51x260_P7xx260_Dell_Pro_Precision_PW51x260_2.5.3.exe"
+      "bios": "2.6.1",
+      "date": "2026-12-02",
+      "url": "https://downloads.dell.com/FOLDER15278802M/1/Dell_Pro_P31x260_P51x260_P7xx260_Dell_Pro_Precision_PW51x260_2.6.1.exe"
     },
     "0EA4": {
       "bios": "2.5.3",
@@ -23900,9 +23900,9 @@
       "url": "https://downloads.dell.com/FOLDER15123124M/1/Dell_Pro_P31x260_P51x260_P7xx260_Dell_Pro_Precision_PW51x260_2.5.3.exe"
     },
     "0EAE": {
-      "bios": "1.5.0",
-      "date": "2026-11-10",
-      "url": "https://downloads.dell.com/FOLDER15101048M/1/Alienware_15_DA15260_1.5.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-16",
+      "url": "https://downloads.dell.com/FOLDER15293648M/1/Alienware_15_DA15260_1.6.0.exe"
     },
     "0EC9": {
       "bios": "A03",
@@ -23910,44 +23910,44 @@
       "url": "https://downloads.dell.com/FOLDER15237725M/1/Dell_14S_DS14270_1.3.0.exe"
     },
     "0ECD": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0ECE": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0ECF": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0ED0": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0ED1": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0ED2": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0ED3": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987794M/1/Dell_D14265_D15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240297M/1/Dell_D14265_D15266_1.6.0.exe"
     },
     "0ED4": {
-      "bios": "1.3.0",
-      "date": "2026-11-03",
-      "url": "https://downloads.dell.com/FOLDER14987986M/1/Dell_PV14265_PV15266_1.3.0.exe"
+      "bios": "1.6.0",
+      "date": "2026-12-14",
+      "url": "https://downloads.dell.com/FOLDER15240296M/1/Dell_PV14265_PV15266_1.6.0.exe"
     },
     "0EFB": {
       "bios": "2.2.0",
