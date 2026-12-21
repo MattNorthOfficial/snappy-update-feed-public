@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-19T15:35:17Z",
+  "updated": "2026-12-21T19:55:44Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-19T15:35:19Z",
-    "amd.chipset": "2026-12-19T15:35:20Z",
-    "windowsBuilds": "2026-12-19T15:35:22Z",
-    "motherboards.msi": "2026-12-19T15:49:07Z",
-    "motherboards.gigabyte": "2026-12-19T15:49:07Z",
-    "motherboards.asrock": "2026-12-19T15:49:07Z",
-    "motherboards.asus": "2026-12-19T15:49:07Z",
-    "dell": "2026-12-19T16:04:33Z",
-    "intel.chipset": "2026-12-19T16:04:45Z",
-    "intel.arc": "2026-12-19T16:04:45Z",
-    "intel.xe": "2026-12-19T16:04:45Z",
-    "intel.rst20": "2026-12-19T16:04:45Z",
-    "intel.rst21": "2026-12-19T16:04:45Z",
-    "intel.chipsetInf": "2026-12-19T16:04:45Z",
-    "nvidia": "2026-12-19T16:04:45Z"
+    "amd.windows": "2026-12-21T19:55:47Z",
+    "amd.chipset": "2026-12-21T19:55:47Z",
+    "windowsBuilds": "2026-12-21T19:55:51Z",
+    "motherboards.msi": "2026-12-21T20:09:36Z",
+    "motherboards.gigabyte": "2026-12-21T20:09:36Z",
+    "motherboards.asrock": "2026-12-21T20:09:36Z",
+    "motherboards.asus": "2026-12-21T20:09:36Z",
+    "dell": "2026-12-21T20:09:41Z",
+    "intel.chipset": "2026-12-21T20:09:50Z",
+    "intel.arc": "2026-12-21T20:09:50Z",
+    "intel.xe": "2026-12-21T20:09:50Z",
+    "intel.rst20": "2026-12-21T20:09:50Z",
+    "intel.rst21": "2026-12-21T20:09:50Z",
+    "intel.chipsetInf": "2026-12-21T20:09:50Z",
+    "nvidia": "2026-12-21T20:09:51Z"
   },
   "amd": {
     "windows": {
@@ -375,8 +375,8 @@
       "vendor": "asrock"
     },
     "A620AI WiFi": {
-      "bios": "4.60",
-      "date": "2026-10-21",
+      "bios": "4.71",
+      "date": "2026-12-21",
       "url": "https://www.asrock.com/mb/AMD/A620AI%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -1175,9 +1175,10 @@
       "vendor": "gigabyte"
     },
     "B550M C": {
-      "bios": "F2",
-      "date": "2026-08-27",
-      "url": "https://www.gigabyte.com/Motherboard/B550M-C/support#Support-Bios",
+      "bios": "FA1",
+      "date": "2026-12-01",
+      "url": "https://www.gigabyte.com/Motherboard/B550M-C-rev-11/support#Support-Bios",
+      "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
     "B550M DS3H": {
@@ -3378,6 +3379,12 @@
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
+    "B850 AORUS ARI": {
+      "bios": "F2",
+      "date": "2026-12-08",
+      "url": "https://www.gigabyte.com/Motherboard/B850-AORUS-ARI/support#Support-Bios",
+      "vendor": "gigabyte"
+    },
     "B850 AORUS ELITE WIFI7": {
       "bios": "F12",
       "date": "2026-12-07",
@@ -3860,8 +3867,8 @@
       "vendor": "asrock"
     },
     "B850MPOWER": {
-      "bios": "7E83v1A3C",
-      "date": "2026-11-17",
+      "bios": "7E83v1A40",
+      "date": "2026-12-21",
       "vendor": "msi"
     },
     "B860 AORUS ELITE WIFI7 ICE": {
@@ -7021,8 +7028,8 @@
       "vendor": "msi"
     },
     "MAG B840 GAMING EVO WIFI6E": {
-      "bios": "7E93v2A24",
-      "date": "2026-11-20",
+      "bios": "7E93v2A30",
+      "date": "2026-12-21",
       "vendor": "msi"
     },
     "MAG B850 GAMING PLUS MAX WIFI": {
@@ -7046,8 +7053,8 @@
       "vendor": "msi"
     },
     "MAG B850 TOMAHAWK WIFI": {
-      "bios": "7E53v1A44",
-      "date": "2026-11-17",
+      "bios": "7E53v1A50",
+      "date": "2026-12-21",
       "vendor": "msi"
     },
     "MAG B850M GAMING PLUS MAX WIFI": {
@@ -7524,8 +7531,8 @@
       "vendor": "msi"
     },
     "MPG B850 EDGE TI WIFI": {
-      "bios": "7E62v1A66",
-      "date": "2026-11-20",
+      "bios": "7E62v1A70",
+      "date": "2026-12-21",
       "vendor": "msi"
     },
     "MPG B850I EDGE TI WIFI": {
@@ -10398,8 +10405,8 @@
       "vendor": "msi"
     },
     "PRO B840-S EVO WIFI6E": {
-      "bios": "7E93v1A34",
-      "date": "2026-11-20",
+      "bios": "7E93v1A40",
+      "date": "2026-12-21",
       "vendor": "msi"
     },
     "PRO B840-VC WIFI": {
@@ -13484,14 +13491,14 @@
       "vendor": "gigabyte"
     },
     "WRX80 Creator": {
-      "bios": "10.03",
-      "date": "2025-12-23",
+      "bios": "11.03",
+      "date": "2026-12-21",
       "url": "https://www.asrock.com/mb/AMD/WRX80%20Creator/BIOS.html",
       "vendor": "asrock"
     },
     "WRX80 Creator R2.0": {
-      "bios": "10.03",
-      "date": "2025-12-23",
+      "bios": "11.03",
+      "date": "2026-12-21",
       "url": "https://www.asrock.com/mb/AMD/WRX80%20Creator%20R2.0/BIOS.html",
       "vendor": "asrock"
     },
