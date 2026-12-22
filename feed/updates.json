@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-21T19:55:44Z",
+  "updated": "2026-12-22T17:39:43Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-21T19:55:47Z",
-    "amd.chipset": "2026-12-21T19:55:47Z",
-    "windowsBuilds": "2026-12-21T19:55:51Z",
-    "motherboards.msi": "2026-12-21T20:09:36Z",
-    "motherboards.gigabyte": "2026-12-21T20:09:36Z",
-    "motherboards.asrock": "2026-12-21T20:09:36Z",
-    "motherboards.asus": "2026-12-21T20:09:36Z",
-    "dell": "2026-12-21T20:09:41Z",
-    "intel.chipset": "2026-12-21T20:09:50Z",
-    "intel.arc": "2026-12-21T20:09:50Z",
-    "intel.xe": "2026-12-21T20:09:50Z",
-    "intel.rst20": "2026-12-21T20:09:50Z",
-    "intel.rst21": "2026-12-21T20:09:50Z",
-    "intel.chipsetInf": "2026-12-21T20:09:50Z",
-    "nvidia": "2026-12-21T20:09:51Z"
+    "amd.windows": "2026-12-22T17:39:45Z",
+    "amd.chipset": "2026-12-22T17:39:45Z",
+    "windowsBuilds": "2026-12-22T17:39:47Z",
+    "motherboards.msi": "2026-12-22T17:53:29Z",
+    "motherboards.gigabyte": "2026-12-22T17:53:29Z",
+    "motherboards.asrock": "2026-12-22T17:53:29Z",
+    "motherboards.asus": "2026-12-22T17:53:29Z",
+    "dell": "2026-12-22T17:57:05Z",
+    "intel.chipset": "2026-12-22T17:57:16Z",
+    "intel.arc": "2026-12-22T17:57:16Z",
+    "intel.xe": "2026-12-22T17:57:16Z",
+    "intel.rst20": "2026-12-22T17:57:16Z",
+    "intel.rst21": "2026-12-22T17:57:16Z",
+    "intel.chipsetInf": "2026-12-22T17:57:16Z",
+    "nvidia": "2026-12-22T17:57:16Z"
   },
   "amd": {
     "windows": {
@@ -2568,20 +2568,20 @@
       "vendor": "gigabyte"
     },
     "B760 Pro RS": {
-      "bios": "14.02",
-      "date": "2026-07-07",
+      "bios": "15.01",
+      "date": "2026-12-22",
       "url": "https://www.asrock.com/mb/Intel/B760%20Pro%20RS/BIOS.html",
       "vendor": "asrock"
     },
     "B760 Pro RS WiFi": {
-      "bios": "12.02",
-      "date": "2026-07-07",
+      "bios": "13.01",
+      "date": "2026-12-22",
       "url": "https://www.asrock.com/mb/Intel/B760%20Pro%20RS%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B760 Pro RS WiFi White": {
-      "bios": "6.02",
-      "date": "2026-07-07",
+      "bios": "7.01",
+      "date": "2026-12-22",
       "url": "https://www.asrock.com/mb/Intel/B760%20Pro%20RS%20WiFi%20White/BIOS.html",
       "vendor": "asrock"
     },
@@ -3748,8 +3748,8 @@
       "vendor": "msi"
     },
     "B850M GAMING WIFI": {
-      "bios": "7E82v2A34",
-      "date": "2026-11-25",
+      "bios": "7E82v2A40",
+      "date": "2026-12-21",
       "vendor": "msi"
     },
     "B850M GAMING WIFI6E": {
@@ -7577,8 +7577,8 @@
       "vendor": "msi"
     },
     "MPG X870E CARBON MAX WIFI": {
-      "bios": "7E49v2A26",
-      "date": "2026-11-18",
+      "bios": "7E49v2A30",
+      "date": "2026-12-22",
       "vendor": "msi"
     },
     "MPG X870E CARBON WIFI": {
@@ -10359,8 +10359,8 @@
       "vendor": "asus"
     },
     "Pro B760M-CT-CSM": {
-      "bios": "1846",
-      "date": "2026-11-20",
+      "bios": "1848",
+      "date": "2026-12-22",
       "url": "https://www.asus.com/supportonly/Pro%20B760M-CT-CSM/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -20667,9 +20667,9 @@
       "url": "https://downloads.dell.com/FOLDER14610949M/1/ChengMing_3900_3901_1.41.0.exe"
     },
     "0AF3": {
-      "bios": "2.34.0",
-      "date": "2026-11-23",
-      "url": "https://downloads.dell.com/FOLDER15075246M/1/XPS_9320_2_34_0.exe"
+      "bios": "2.35.0",
+      "date": "2026-12-21",
+      "url": "https://downloads.dell.com/FOLDER15171562M/1/XPS_9320_2_35_0.exe"
     },
     "0AF4": {
       "bios": "1.39.0",
@@ -21712,9 +21712,9 @@
       "url": "https://downloads.dell.com/FOLDER15084004M/1/Latitude_9440_1.33.0.exe"
     },
     "0C10": {
-      "bios": "2.34.0",
-      "date": "2026-11-23",
-      "url": "https://downloads.dell.com/FOLDER15075246M/1/XPS_9320_2_34_0.exe"
+      "bios": "2.35.0",
+      "date": "2026-12-21",
+      "url": "https://downloads.dell.com/FOLDER15171562M/1/XPS_9320_2_35_0.exe"
     },
     "0C11": {
       "bios": "1.34.0",
@@ -22057,14 +22057,14 @@
       "url": "https://downloads.dell.com/FOLDER15177613M/1/OptiPlex_7020_1.31.0_SEMB.exe"
     },
     "0C73": {
-      "bios": "1.30.0",
-      "date": "2026-11-10",
-      "url": "https://downloads.dell.com/FOLDER15093334M/1/Vostro_3030_1.30.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-22",
+      "url": "https://downloads.dell.com/FOLDER15226610M/1/Vostro_3030_1.31.0.exe"
     },
     "0C74": {
-      "bios": "1.30.0",
-      "date": "2026-11-10",
-      "url": "https://downloads.dell.com/FOLDER15093334M/1/Vostro_3030_1.30.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-22",
+      "url": "https://downloads.dell.com/FOLDER15226610M/1/Vostro_3030_1.31.0.exe"
     },
     "0C75": {
       "bios": "1.30.0",
@@ -22117,14 +22117,14 @@
       "url": "https://downloads.dell.com/FOLDER15093345M/1/Inspiron_3030_1.30.0.exe"
     },
     "0C7F": {
-      "bios": "1.30.0",
-      "date": "2026-11-10",
-      "url": "https://downloads.dell.com/FOLDER15093334M/1/Vostro_3030_1.30.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-22",
+      "url": "https://downloads.dell.com/FOLDER15226610M/1/Vostro_3030_1.31.0.exe"
     },
     "0C80": {
-      "bios": "1.30.0",
-      "date": "2026-11-10",
-      "url": "https://downloads.dell.com/FOLDER15093334M/1/Vostro_3030_1.30.0.exe"
+      "bios": "1.31.0",
+      "date": "2026-12-22",
+      "url": "https://downloads.dell.com/FOLDER15226610M/1/Vostro_3030_1.31.0.exe"
     },
     "0C81": {
       "bios": "1.30.0",
@@ -22262,14 +22262,14 @@
       "url": "https://downloads.dell.com/FOLDER15186682M/1/Inspiron_16_5640_Vostro_16_5640_1260_RPL.exe"
     },
     "0CA1": {
-      "bios": "1.26.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15059119M/1/Inspiron_5430_7730_1.26.0.exe"
+      "bios": "1.27.0",
+      "date": "2026-12-21",
+      "url": "https://downloads.dell.com/FOLDER15170314M/1/Inspiron_5430_7730_1.27.0.exe"
     },
     "0CA2": {
-      "bios": "1.26.0",
-      "date": "2026-11-17",
-      "url": "https://downloads.dell.com/FOLDER15059119M/1/Inspiron_5430_7730_1.26.0.exe"
+      "bios": "1.27.0",
+      "date": "2026-12-21",
+      "url": "https://downloads.dell.com/FOLDER15170314M/1/Inspiron_5430_7730_1.27.0.exe"
     },
     "0CA3": {
       "bios": "1.27.0",
@@ -22427,9 +22427,9 @@
       "url": "https://downloads.dell.com/FOLDER15170033M/1/Precision_5690_1.28.1.exe"
     },
     "0CC9": {
-      "bios": "1.26.0",
-      "date": "2026-11-24",
-      "url": "https://downloads.dell.com/FOLDER15059108M/1/XPS_13_9350_1.26.0_64.exe"
+      "bios": "1.27.1",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15198667M/1/XPS_13_9350_1.27.1_64.exe"
     },
     "0CCA": {
       "bios": "1.31.0",
@@ -22532,9 +22532,9 @@
       "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CE5": {
-      "bios": "1.16.1",
-      "date": "2026-11-24",
-      "url": "https://downloads.dell.com/FOLDER15146876M/1/Dell_14_Premium_DA14250_1.16.1_64.exe"
+      "bios": "1.17.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15200878M/1/Dell_14_Premium_DA14250_1.17.0_64.exe"
     },
     "0CE6": {
       "bios": "1.19.0",
@@ -22552,19 +22552,19 @@
       "url": "https://downloads.dell.com/FOLDER15200525M/1/Dell_Pro_PA13250_PA14250_PB13250_PB14250_PB16250_2.20.1.exe"
     },
     "0CE9": {
-      "bios": "1.20.2",
-      "date": "2026-12-01",
-      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15243596M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.21.0.exe"
     },
     "0CEB": {
-      "bios": "1.20.2",
-      "date": "2026-12-01",
-      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15243596M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.21.0.exe"
     },
     "0CED": {
-      "bios": "1.20.2",
-      "date": "2026-12-01",
-      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15243596M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.21.0.exe"
     },
     "0CF0": {
       "bios": "1.22.0",
@@ -23102,9 +23102,9 @@
       "url": "https://downloads.dell.com/FOLDER15193278M/1/Dell_Pro_Max_MC14255_MC16255_2.9.0.exe"
     },
     "0D8E": {
-      "bios": "1.3.1",
-      "date": "2026-11-22",
-      "url": "https://downloads.dell.com/FOLDER15203577M/1/XPS_16_DX16263_1_3_1.exe"
+      "bios": "1.4.1",
+      "date": "2026-12-10",
+      "url": "https://downloads.dell.com/FOLDER15276645M/2/XPS_16_DX16263_1_4_1.exe"
     },
     "0D92": {
       "bios": "1.15.0",
@@ -23737,14 +23737,14 @@
       "url": "https://downloads.dell.com/FOLDER15223981M/1/Dell_Pro_Precision_Tower_PW7T1260_1.21.0.exe"
     },
     "0E79": {
-      "bios": "1.20.2",
-      "date": "2026-12-01",
-      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15243596M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.21.0.exe"
     },
     "0E7A": {
-      "bios": "1.20.2",
-      "date": "2026-12-01",
-      "url": "https://downloads.dell.com/FOLDER15150840M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.20.2.exe"
+      "bios": "1.21.0",
+      "date": "2026-12-18",
+      "url": "https://downloads.dell.com/FOLDER15243596M/1/Dell_Pro_Plus_QB24250_QC24250_QC24251_Combine_1.21.0.exe"
     },
     "0E7B": {
       "bios": "2.6.2",
