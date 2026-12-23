@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-22T17:39:43Z",
+  "updated": "2026-12-23T17:31:15Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-22T17:39:45Z",
-    "amd.chipset": "2026-12-22T17:39:45Z",
-    "windowsBuilds": "2026-12-22T17:39:47Z",
-    "motherboards.msi": "2026-12-22T17:53:29Z",
-    "motherboards.gigabyte": "2026-12-22T17:53:29Z",
-    "motherboards.asrock": "2026-12-22T17:53:29Z",
-    "motherboards.asus": "2026-12-22T17:53:29Z",
-    "dell": "2026-12-22T17:57:05Z",
-    "intel.chipset": "2026-12-22T17:57:16Z",
-    "intel.arc": "2026-12-22T17:57:16Z",
-    "intel.xe": "2026-12-22T17:57:16Z",
-    "intel.rst20": "2026-12-22T17:57:16Z",
-    "intel.rst21": "2026-12-22T17:57:16Z",
-    "intel.chipsetInf": "2026-12-22T17:57:16Z",
-    "nvidia": "2026-12-22T17:57:16Z"
+    "amd.windows": "2026-12-23T17:31:25Z",
+    "amd.chipset": "2026-12-23T17:31:26Z",
+    "windowsBuilds": "2026-12-23T17:31:28Z",
+    "motherboards.msi": "2026-12-23T17:46:03Z",
+    "motherboards.gigabyte": "2026-12-23T17:46:03Z",
+    "motherboards.asrock": "2026-12-23T17:46:03Z",
+    "motherboards.asus": "2026-12-23T17:46:03Z",
+    "dell": "2026-12-23T17:46:09Z",
+    "intel.chipset": "2026-12-23T17:46:20Z",
+    "intel.arc": "2026-12-23T17:46:20Z",
+    "intel.xe": "2026-12-23T17:46:20Z",
+    "intel.rst20": "2026-12-23T17:46:20Z",
+    "intel.rst21": "2026-12-23T17:46:20Z",
+    "intel.chipsetInf": "2026-12-23T17:46:20Z",
+    "nvidia": "2026-12-23T17:46:21Z"
   },
   "amd": {
     "windows": {
@@ -3105,6 +3105,18 @@
       "bios": "12.02",
       "date": "2026-07-14",
       "url": "https://www.asrock.com/mb/Intel/B760M%20Pro%20RSD4/BIOS.html",
+      "vendor": "asrock"
+    },
+    "B760M Pro RS/D4 Gen5": {
+      "bios": "1.07",
+      "date": "2026-12-23",
+      "url": "https://www.asrock.com/mb/Intel/B760M%20Pro%20RSD4%20Gen5/BIOS.html",
+      "vendor": "asrock"
+    },
+    "B760M Pro RS/D4 Gen5 WiFi": {
+      "bios": "1.07",
+      "date": "2026-12-23",
+      "url": "https://www.asrock.com/mb/Intel/B760M%20Pro%20RSD4%20Gen5%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
     "B760M Pro RS/D4 WiFi": {
@@ -7149,8 +7161,8 @@
       "vendor": "msi"
     },
     "MAG X870E TOMAHAWK MAX WIFI": {
-      "bios": "7E59v5A35",
-      "date": "2026-11-27",
+      "bios": "7E59v5A40",
+      "date": "2026-12-23",
       "vendor": "msi"
     },
     "MAG X870E TOMAHAWK MAX WIFI PZ": {
