@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-24T17:25:46Z",
+  "updated": "2026-12-25T17:21:42Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-24T17:25:49Z",
-    "amd.chipset": "2026-12-24T17:25:49Z",
-    "windowsBuilds": "2026-12-24T17:25:52Z",
-    "motherboards.msi": "2026-12-24T17:39:27Z",
-    "motherboards.gigabyte": "2026-12-24T17:39:27Z",
-    "motherboards.asrock": "2026-12-24T17:39:27Z",
-    "motherboards.asus": "2026-12-24T17:39:27Z",
-    "dell": "2026-12-24T17:43:34Z",
-    "intel.chipset": "2026-12-24T17:43:45Z",
-    "intel.arc": "2026-12-24T17:43:45Z",
-    "intel.xe": "2026-12-24T17:43:45Z",
-    "intel.rst20": "2026-12-24T17:43:45Z",
-    "intel.rst21": "2026-12-24T17:43:45Z",
-    "intel.chipsetInf": "2026-12-24T17:43:45Z",
-    "nvidia": "2026-12-24T17:43:45Z"
+    "amd.windows": "2026-12-25T17:21:43Z",
+    "amd.chipset": "2026-12-25T17:21:44Z",
+    "windowsBuilds": "2026-12-25T17:21:46Z",
+    "motherboards.msi": "2026-12-25T17:43:10Z",
+    "motherboards.gigabyte": "2026-12-25T17:43:10Z",
+    "motherboards.asrock": "2026-12-25T17:43:10Z",
+    "motherboards.asus": "2026-12-25T17:43:10Z",
+    "dell": "2026-12-25T17:49:22Z",
+    "intel.chipset": "2026-12-25T17:49:32Z",
+    "intel.arc": "2026-12-25T17:49:32Z",
+    "intel.xe": "2026-12-25T17:49:32Z",
+    "intel.rst20": "2026-12-25T17:49:32Z",
+    "intel.rst21": "2026-12-25T17:49:32Z",
+    "intel.chipsetInf": "2026-12-25T17:49:32Z",
+    "nvidia": "2026-12-25T17:49:32Z"
   },
   "amd": {
     "windows": {
@@ -22866,49 +22866,49 @@
       "url": "https://downloads.dell.com/FOLDER15182397M/1/Alienware_16_Aurora_AC16250_1.19.0.exe"
     },
     "0D47": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D48": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D49": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D4A": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D4B": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D4C": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D4D": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D4E": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D4F": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D50": {
       "bios": "1.18.1",
@@ -22956,39 +22956,39 @@
       "url": "https://downloads.dell.com/FOLDER15284417M/1/Dell_Pro_QCT1255_QCS1255_QCM1255_SEMB_2.5.1.exe"
     },
     "0D5C": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D5D": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D5E": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D5F": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D60": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D61": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D62": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D63": {
       "bios": "1.21.0",
@@ -23001,9 +23001,9 @@
       "url": "https://downloads.dell.com/FOLDER15200631M/1/Dell_Pro_PC14250_PC16250_1.21.0.exe"
     },
     "0D65": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D66": {
       "bios": "1.16.1",
@@ -23016,19 +23016,19 @@
       "url": "https://downloads.dell.com/FOLDER15200779M/1/Dell_Pro_Rugged_RA00260_RA02260_1.16.1.exe"
     },
     "0D68": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D69": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D6A": {
-      "bios": "1.19.0",
-      "date": "2026-10-20",
-      "url": "https://downloads.dell.com/FOLDER14994395M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.19.0.exe"
+      "bios": "1.18.0",
+      "date": "2026-09-15",
+      "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D6E": {
       "bios": "1.13.0",
