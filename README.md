@@ -192,14 +192,18 @@ fetched key alone can never move a machine's trust root.
   every revision to one file. Where every revision page links the same BIOS
   file, the entry is not ambiguous - its verdict and link apply to every
   revision - and carries `revisionsShareBios: true`, the builder's record of
-  that proof; consumers can ignore it.
+  that proof; consumers can ignore it. Some boards tell Windows another name
+  than their page's (Gigabyte's GA-H110M-S2 is "H110M-S2-CF"), and such a
+  board is listed a second time under that name. The copy carries `sameAs`,
+  the name of the board it repeats, so a consumer that counts or lists boards
+  can leave it out.
 - `motherboardConflicts` records models whose name is claimed by more than
   one vendor, with each vendor's answer kept separate.
 - `dell` is keyed by the 4-hex system id every Dell and Alienware reports as
   its SKU, from Dell's own catalogs - the index of every client system Dell
   Command Update reads, and the catalog it names for each model. A system
-  keeps its entry when no catalog lists it any more, so the section only
-  grows.
+  keeps its entry when no catalog lists it any more, unless the version in it
+  is not one a Dell reports.
 - `url` and `download` are not the same kind of link in every section. On
   `nvidia`, the five `intel` branches (`chipset`, `arc`, `xe`, `rst20`,
   `rst21`) and every board entry that has one, `url` is the vendor's page.
