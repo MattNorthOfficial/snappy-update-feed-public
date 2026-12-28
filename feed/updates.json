@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-25T17:21:42Z",
+  "updated": "2026-12-28T20:39:41Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,21 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-25T17:21:43Z",
-    "amd.chipset": "2026-12-25T17:21:44Z",
-    "windowsBuilds": "2026-12-25T17:21:46Z",
-    "motherboards.msi": "2026-12-25T17:43:10Z",
-    "motherboards.gigabyte": "2026-12-25T17:43:10Z",
-    "motherboards.asrock": "2026-12-25T17:43:10Z",
-    "motherboards.asus": "2026-12-25T17:43:10Z",
-    "dell": "2026-12-25T17:49:22Z",
-    "intel.chipset": "2026-12-25T17:49:32Z",
-    "intel.arc": "2026-12-25T17:49:32Z",
-    "intel.xe": "2026-12-25T17:49:32Z",
-    "intel.rst20": "2026-12-25T17:49:32Z",
-    "intel.rst21": "2026-12-25T17:49:32Z",
-    "intel.chipsetInf": "2026-12-25T17:49:32Z",
-    "nvidia": "2026-12-25T17:49:32Z"
+    "amd.windows": "2026-12-28T20:39:43Z",
+    "amd.chipset": "2026-12-28T20:39:44Z",
+    "windowsBuilds": "2026-12-28T20:39:46Z",
+    "motherboards.msi": "2026-12-28T20:54:15Z",
+    "motherboards.gigabyte": "2026-12-28T20:54:15Z",
+    "motherboards.asrock": "2026-12-28T20:54:15Z",
+    "motherboards.asus": "2026-12-28T20:54:15Z",
+    "dell": "2026-12-28T21:14:40Z",
+    "intel.chipset": "2026-12-28T21:14:51Z",
+    "intel.arc": "2026-12-28T21:14:51Z",
+    "intel.xe": "2026-12-28T21:14:51Z",
+    "intel.rst20": "2026-12-28T21:14:51Z",
+    "intel.rst21": "2026-12-28T21:14:51Z",
+    "intel.chipsetInf": "2026-12-28T21:14:51Z",
+    "nvidia": "2026-12-28T21:14:52Z"
   },
   "amd": {
     "windows": {
@@ -128,13 +128,68 @@
       "url": "https://www.asrock.com/mb/AMD/A320M/BIOS.html",
       "vendor": "asrock"
     },
+    "A320M BAZOOKA": {
+      "bios": "7A38v2KA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M GAMING PRO": {
+      "bios": "7A39v1MA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M GRENADE": {
+      "bios": "7A39vAKA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "A320M PRO-C": {
       "bios": "7C58v275",
       "date": "2026-08-21",
       "vendor": "msi"
     },
+    "A320M PRO-E": {
+      "bios": "7A36vH7C",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M PRO-M2": {
+      "bios": "7B84v198",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M PRO-M2 V2": {
+      "bios": "7B84v367",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M PRO-VD PLUS": {
+      "bios": "7B38v1IA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M PRO-VD/S": {
+      "bios": "7A36v2LC",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M PRO-VD/S V2": {
+      "bios": "7A36vA6C",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "A320M PRO-VH": {
       "bios": "7C52v1B8",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M PRO-VH PLUS": {
+      "bios": "7B07v3IB",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M PRO-VHL": {
+      "bios": "7B07v1IB",
       "date": "2026-08-21",
       "vendor": "msi"
     },
@@ -155,6 +210,16 @@
       "date": "2026-04-08",
       "url": "https://www.asrock.com/mb/AMD/A320M%20Pro4-F/BIOS.html",
       "vendor": "asrock"
+    },
+    "A320M-A PRO": {
+      "bios": "7C51v196",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "A320M-A PRO M2": {
+      "bios": "7C52v1B8",
+      "date": "2026-08-21",
+      "vendor": "msi"
     },
     "A320M-A PRO MAX": {
       "bios": "7C52v2H5",
@@ -216,6 +281,13 @@
       "url": "https://www.gigabyte.com/Motherboard/A520I-AC-rev-1x/support#Support-Bios",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
+    },
+    "A520I-DASH": {
+      "bios": "F2",
+      "date": "2021-04-07",
+      "url": "https://www.gigabyte.com/Motherboard/GA-A520I-DASH-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-A520I-DASH"
     },
     "A520M AORUS ELITE": {
       "bios": "F17",
@@ -541,6 +613,20 @@
       "url": "https://www.asrock.com/mb/AMD/A620M-HDVP/BIOS.html",
       "vendor": "asrock"
     },
+    "AB350 Gaming K4": {
+      "bios": "10.50",
+      "date": "2026-04-08",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20AB350%20Gaming%20K4/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty AB350 Gaming K4"
+    },
+    "AB350 Gaming-ITX/ac": {
+      "bios": "10.50",
+      "date": "2026-04-08",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20AB350%20Gaming-ITXac/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty AB350 Gaming-ITX/ac"
+    },
     "AB350 Pro4": {
       "bios": "10.50",
       "date": "2026-04-08",
@@ -595,6 +681,81 @@
       "url": "https://www.asrock.com/mb/AMD/AB350M-HDV%20R4.0/BIOS.html",
       "vendor": "asrock"
     },
+    "B350 GAMING PLUS": {
+      "bios": "7A34vMJE",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350 GAMING PRO CARBON": {
+      "bios": "7B00v1L9",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350 KRAIT GAMING": {
+      "bios": "7B08v1KB",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350 PC MATE": {
+      "bios": "7A34vANE",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350 TOMAHAWK": {
+      "bios": "7A34v1QG",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350 TOMAHAWK ARCTIC": {
+      "bios": "7A34vHME",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350 TOMAHAWK PLUS": {
+      "bios": "7B36v1GB",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350I PRO AC": {
+      "bios": "7A40v1EA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350M BAZOOKA": {
+      "bios": "7A38v1NA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350M GAMING PRO": {
+      "bios": "7A39v2PB",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350M MORTAR": {
+      "bios": "7A37v1OD",
+      "date": "2026-08-31",
+      "vendor": "msi"
+    },
+    "B350M MORTAR ARCTIC": {
+      "bios": "7A37vAMC",
+      "date": "2026-08-31",
+      "vendor": "msi"
+    },
+    "B350M PRO-VD PLUS": {
+      "bios": "7B38v2IB",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350M PRO-VDH": {
+      "bios": "7A38vALA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B350M PRO-VH PLUS": {
+      "bios": "7B07v2H8",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "B450 AORUS ELITE": {
       "bios": "F67",
       "date": "2025-10-29",
@@ -607,11 +768,32 @@
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-Elite-V2-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "B450 AORUS Elite V2-CF": {
+      "bios": "F68",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-Elite-V2-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450 AORUS Elite V2"
+    },
+    "B450 AORUS ELITE-CF": {
+      "bios": "F67",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-ELITE-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450 AORUS ELITE"
+    },
     "B450 AORUS M": {
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-M-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "B450 AORUS M-CF": {
+      "bios": "F67",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-M-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450 AORUS M"
     },
     "B450 AORUS PRO": {
       "bios": "F66",
@@ -625,6 +807,42 @@
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-PRO-WIFI-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "B450 AORUS PRO WIFI-CF": {
+      "bios": "F66",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-PRO-WIFI-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450 AORUS PRO WIFI"
+    },
+    "B450 AORUS PRO-CF": {
+      "bios": "F66",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-PRO-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450 AORUS PRO"
+    },
+    "B450 Gaming K4": {
+      "bios": "10.70",
+      "date": "2026-09-15",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20B450%20Gaming%20K4/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty B450 Gaming K4"
+    },
+    "B450 GAMING PLUS": {
+      "bios": "7B86v1JA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450 GAMING PLUS MAX": {
+      "bios": "7B86vHP3",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450 GAMING PRO CARBON AC": {
+      "bios": "7B85v1H9",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "B450 GAMING PRO CARBON MAX WIFI": {
       "bios": "7B85v2I3",
       "date": "2026-08-21",
@@ -636,11 +854,32 @@
       "url": "https://www.gigabyte.com/Motherboard/B450-Gaming-X-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "B450 Gaming X-CF": {
+      "bios": "F67",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450-Gaming-X-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450 Gaming X"
+    },
+    "B450 Gaming-ITX/ac": {
+      "bios": "10.60",
+      "date": "2026-05-11",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20B450%20Gaming-ITXac/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty B450 Gaming-ITX/ac"
+    },
     "B450 I AORUS PRO WIFI": {
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-I-AORUS-PRO-WIFI-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "B450 I AORUS PRO WIFI-CF": {
+      "bios": "F66",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450-I-AORUS-PRO-WIFI-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450 I AORUS PRO WIFI"
     },
     "B450 Pro4": {
       "bios": "10.70",
@@ -660,8 +899,33 @@
       "url": "https://www.asrock.com/mb/AMD/B450%20Steel%20Legend/BIOS.html",
       "vendor": "asrock"
     },
+    "B450 TOMAHAWK": {
+      "bios": "7C02v1JB",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450 TOMAHAWK MAX": {
+      "bios": "7C02v3M5",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "B450 TOMAHAWK MAX II": {
       "bios": "7C02vHG5",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450-A PRO": {
+      "bios": "7B86vAIA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450-A PRO MAX": {
+      "bios": "7B86vMP4",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450I GAMING PLUS AC": {
+      "bios": "7A40vAH9",
       "date": "2026-08-21",
       "vendor": "msi"
     },
@@ -676,8 +940,30 @@
       "url": "https://www.gigabyte.com/Motherboard/B450M-AORUS-ELITE-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "B450M AORUS ELITE-CF": {
+      "bios": "F68",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-AORUS-ELITE-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M AORUS ELITE"
+    },
+    "B450M BAZOOKA": {
+      "bios": "7A38vHJ7",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "B450M BAZOOKA MAX WIFI": {
       "bios": "7C87v1H3",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M BAZOOKA PLUS": {
+      "bios": "7B90v1H8",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M BAZOOKA V2": {
+      "bios": "7A38vPG8",
       "date": "2026-08-21",
       "vendor": "msi"
     },
@@ -693,6 +979,20 @@
       "url": "https://www.gigabyte.com/Motherboard/B450M-D3HP-WIFI6E/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "B450M D3HP WIFI6E-CF": {
+      "bios": "F1",
+      "date": "2026-07-31",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-D3HP-WIFI6E/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M D3HP WIFI6E"
+    },
+    "B450M D3HP-CF": {
+      "bios": "F1",
+      "date": "2026-07-28",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-D3HP/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M D3HP"
+    },
     "B450M DS3H": {
       "bios": "F67",
       "date": "2025-10-29",
@@ -705,11 +1005,25 @@
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-V2-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "B450M DS3H V2-CF": {
+      "bios": "F67",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-V2-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M DS3H V2"
+    },
     "B450M DS3H V3": {
       "bios": "F3",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-V3-rev-15/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "B450M DS3H V3-CF": {
+      "bios": "F3",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-V3-rev-15/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M DS3H V3"
     },
     "B450M DS3H WIFI": {
       "bios": "F69",
@@ -718,11 +1032,38 @@
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
+    "B450M DS3H WIFI-CF": {
+      "bios": "F69",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-10-11-12-13/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "B450M DS3H WIFI"
+    },
+    "B450M DS3H-CF": {
+      "bios": "F67",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M DS3H"
+    },
     "B450M GAMING": {
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-GAMING-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "B450M GAMING PLUS": {
+      "bios": "7B87v1H7",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M GAMING-CF": {
+      "bios": "F67",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-GAMING-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M GAMING"
     },
     "B450M H": {
       "bios": "F67",
@@ -736,12 +1077,84 @@
       "url": "https://www.gigabyte.com/Motherboard/B450M-H-ARGB/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "B450M H ARGB-CF": {
+      "bios": "F2",
+      "date": "2026-07-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-H-ARGB/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M H ARGB"
+    },
+    "B450M H-CF": {
+      "bios": "F67",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-H-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M H"
+    },
     "B450M K": {
       "bios": "F6",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-K-rev-10/support#Support-Bios",
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
+    },
+    "B450M K-CF": {
+      "bios": "F6",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-K-rev-10/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "B450M K"
+    },
+    "B450M MORTAR": {
+      "bios": "7B89v1JC",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M MORTAR MAX": {
+      "bios": "7B89v2P3",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M MORTAR TITANIUM": {
+      "bios": "7B89vAI8",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M PRO-M2": {
+      "bios": "7B84v2J8",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M PRO-M2 MAX": {
+      "bios": "7B84vAO3",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M PRO-M2 V2": {
+      "bios": "7B84v4F7",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M PRO-VDH": {
+      "bios": "7A38vMI7",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M PRO-VDH MAX": {
+      "bios": "7A38vBP4",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M PRO-VDH PLUS": {
+      "bios": "7A38v9F7",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "B450M PRO-VDH V2": {
+      "bios": "7A38v8H8",
+      "date": "2026-08-21",
+      "vendor": "msi"
     },
     "B450M Pro4": {
       "bios": "10.60",
@@ -779,11 +1192,30 @@
       "url": "https://www.gigabyte.com/Motherboard/B450M-S2H-V2-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "B450M S2H V2-CF": {
+      "bios": "F66",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-S2H-V2-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M S2H V2"
+    },
+    "B450M S2H-CF": {
+      "bios": "F67",
+      "date": "2025-10-29",
+      "url": "https://www.gigabyte.com/Motherboard/B450M-S2H-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "B450M S2H"
+    },
     "B450M Steel Legend": {
       "bios": "10.70",
       "date": "2026-08-25",
       "url": "https://www.asrock.com/mb/AMD/B450M%20Steel%20Legend/BIOS1.html",
       "vendor": "asrock"
+    },
+    "B450M-A PRO MAX": {
+      "bios": "7C52v3P4",
+      "date": "2026-08-21",
+      "vendor": "msi"
     },
     "B450M-A PRO MAX II": {
       "bios": "7C52vA63",
@@ -1598,6 +2030,13 @@
       "bios": "7D20v2A1",
       "date": "2026-04-09",
       "vendor": "msi"
+    },
+    "B560M-D3P": {
+      "bios": "F11",
+      "date": "2023-12-19",
+      "url": "https://www.gigabyte.com/Motherboard/GA-B560M-D3P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-B560M-D3P"
     },
     "B560M-HDV": {
       "bios": "2.70",
@@ -4307,11 +4746,76 @@
       "url": "https://www.asrock.com/mb/Intel/B860M-X%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
+    "C1007UN": {
+      "bios": "F2",
+      "date": "2013-03-05",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C1007UN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-C1007UN"
+    },
+    "C1007UN-D": {
+      "bios": "F2",
+      "date": "2013-03-05",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C1007UN-D-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-C1007UN-D"
+    },
+    "C1037UN": {
+      "bios": "FA",
+      "date": "2014-03-14",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C1037UN-rev-20/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-C1037UN"
+    },
+    "C1037UN-EU": {
+      "bios": "FA",
+      "date": "2014-03-05",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C1037UN-EU-rev-20/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-C1037UN-EU"
+    },
+    "C1037UN-L": {
+      "bios": "F2",
+      "date": "2013-12-04",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C1037UN-L-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-C1037UN-L"
+    },
+    "C1037UN-LA": {
+      "bios": "F1",
+      "date": "2014-03-05",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C1037UN-LA-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-C1037UN-LA"
+    },
     "C621 AORUS XTREME": {
       "bios": "F3",
       "date": "2020-10-27",
       "url": "https://www.gigabyte.com/Motherboard/C621-AORUS-XTREME-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "C807N": {
+      "bios": "F3",
+      "date": "2013-02-07",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C807N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-C807N"
+    },
+    "C847N": {
+      "bios": "F3",
+      "date": "2013-02-07",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C847N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-C847N"
+    },
+    "C847N-D": {
+      "bios": "F2",
+      "date": "2013-02-07",
+      "url": "https://www.gigabyte.com/Motherboard/GA-C847N-D-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-C847N-D"
     },
     "Creator TRX40": {
       "bios": "7C59v198",
@@ -4328,6 +4832,100 @@
       "date": "2025-09-22",
       "url": "https://www.asus.com/supportonly/CROSSHAIR%20VI%20HERO/helpdesk_bios/",
       "vendor": "asus"
+    },
+    "D425TU": {
+      "bios": "F2",
+      "date": "2013-01-22",
+      "url": "https://www.gigabyte.com/Motherboard/GA-D425TU-rev-14/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-D425TU"
+    },
+    "D425TUD": {
+      "bios": "F7",
+      "date": "2012-12-03",
+      "url": "https://www.gigabyte.com/Motherboard/GA-D425TUD-rev-1x/support#Support-Bios",
+      "revisionsShareBios": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-D425TUD"
+    },
+    "D510UD": {
+      "bios": "F4",
+      "date": "2010-04-22",
+      "url": "https://www.gigabyte.com/Motherboard/GA-D510UD-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-D510UD"
+    },
+    "D525TUD": {
+      "bios": "FA",
+      "date": "2013-10-04",
+      "url": "https://www.gigabyte.com/Motherboard/GA-D525TUD-rev-15/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-D525TUD"
+    },
+    "E2100N": {
+      "bios": "F2",
+      "date": "2014-06-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E2100N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-E2100N"
+    },
+    "E240N": {
+      "bios": "F1",
+      "date": "2012-07-27",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E240N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-E240N"
+    },
+    "E2500N": {
+      "bios": "F1",
+      "date": "2018-11-21",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E2500N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-E2500N"
+    },
+    "E3000N": {
+      "bios": "F1",
+      "date": "2018-02-01",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E3000N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-E3000N"
+    },
+    "E350N": {
+      "bios": "FA",
+      "date": "2012-10-01",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E350N-rev-30/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-E350N"
+    },
+    "E350N WIN8": {
+      "bios": "F3",
+      "date": "2013-01-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E350N-WIN8-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-E350N WIN8"
+    },
+    "E350N-USB3": {
+      "bios": "F2",
+      "date": "2011-09-19",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E350N-USB3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-E350N-USB3"
+    },
+    "E3800N": {
+      "bios": "F2",
+      "date": "2017-07-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E3800N-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-E3800N"
+    },
+    "E6010N": {
+      "bios": "F1",
+      "date": "2020-03-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-E6010N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-E6010N"
     },
     "EX-A320M-GAMING": {
       "bios": "6265",
@@ -4526,6 +5124,77 @@
       "date": "2026-07-07",
       "url": "https://www.asus.com/supportonly/EX-H610M-V3%20D4-CSM/helpdesk_bios/",
       "vendor": "asus"
+    },
+    "F2A55-DS3": {
+      "bios": "F4",
+      "date": "2014-05-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A55-DS3-rev-30/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A55-DS3"
+    },
+    "F2A55M-DS2": {
+      "bios": "FE",
+      "date": "2014-05-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A55M-DS2-rev-30/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A55M-DS2"
+    },
+    "F2A55M-HD2": {
+      "bios": "FF",
+      "date": "2014-05-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A55M-HD2-rev-30/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A55M-HD2"
+    },
+    "F2A55M-S1": {
+      "bios": "FD",
+      "date": "2014-05-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A55M-S1-rev-30/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A55M-S1"
+    },
+    "F2A58-DS3": {
+      "bios": "F2",
+      "date": "2014-07-21",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A58-DS3-rev-3x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A58-DS3"
+    },
+    "F2A58M-DS2": {
+      "bios": "F2",
+      "date": "2014-05-06",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A58M-DS2-rev-3x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A58M-DS2"
+    },
+    "F2A58M-DS2H": {
+      "bios": "F1",
+      "date": "2014-04-28",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A58M-DS2H-rev-30/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A58M-DS2H"
+    },
+    "F2A58M-H": {
+      "bios": "F1",
+      "date": "2014-08-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A58M-H-rev-31/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A58M-H"
+    },
+    "F2A58M-HD2": {
+      "bios": "F2",
+      "date": "2014-07-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A58M-HD2-rev-3x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A58M-HD2"
+    },
+    "F2A58M-S1": {
+      "bios": "FB",
+      "date": "2015-04-10",
+      "url": "https://www.gigabyte.com/Motherboard/GA-F2A58M-S1-rev-33/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-F2A58M-S1"
     },
     "Fatal1ty AB350 Gaming K4": {
       "bios": "10.50",
@@ -4851,17 +5520,38 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110-D3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110-D3-CF": {
+      "bios": "F24",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110-D3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110-D3"
+    },
     "GA-H110-D3A": {
       "bios": "F25",
       "date": "2018-04-20",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110-D3A-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110-D3A-CF": {
+      "bios": "F25",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110-D3A-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110-D3A"
+    },
     "GA-H110M-A": {
       "bios": "F24",
       "date": "2018-04-20",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-A-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110M-A-CF": {
+      "bios": "F24",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-A-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-A"
     },
     "GA-H110M-D3H": {
       "bios": "F21",
@@ -4881,6 +5571,27 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-D3H-R2-TPM-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-D3H R2 TPM-CF": {
+      "bios": "F21",
+      "date": "2017-11-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-D3H-R2-TPM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-D3H R2 TPM"
+    },
+    "GA-H110M-D3H R2-CF": {
+      "bios": "F23",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-D3H-R2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-D3H R2"
+    },
+    "GA-H110M-D3H-CF": {
+      "bios": "F21",
+      "date": "2017-03-02",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-D3H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-D3H"
+    },
     "GA-H110M-DS2": {
       "bios": "F27",
       "date": "2024-03-26",
@@ -4894,6 +5605,21 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-DS2 DDR3-CF": {
+      "bios": "F5",
+      "date": "2016-03-21",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-DS2 DDR3"
+    },
+    "GA-H110M-DS2-CF": {
+      "bios": "F27",
+      "date": "2024-03-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2-rev-10-11-12/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-DS2"
+    },
     "GA-H110M-DS2V": {
       "bios": "F24",
       "date": "2018-04-18",
@@ -4906,11 +5632,32 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2V-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-DS2V DDR3-CF": {
+      "bios": "F21",
+      "date": "2018-04-17",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2V-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-DS2V DDR3"
+    },
+    "GA-H110M-DS2V-CF": {
+      "bios": "F24",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-DS2V"
+    },
     "GA-H110M-Gaming 3": {
       "bios": "F25",
       "date": "2018-04-18",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-Gaming-3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110M-Gaming 3-CF": {
+      "bios": "F25",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-Gaming-3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-Gaming 3"
     },
     "GA-H110M-H": {
       "bios": "FA",
@@ -4925,11 +5672,33 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-H-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-H DDR3-CF": {
+      "bios": "F20",
+      "date": "2016-12-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-H-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-H DDR3"
+    },
+    "GA-H110M-H-CF": {
+      "bios": "FA",
+      "date": "2023-08-24",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-H-rev-13/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-H"
+    },
     "GA-H110M-HD2": {
       "bios": "F24",
       "date": "2018-04-23",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-HD2-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110M-HD2-CF": {
+      "bios": "F24",
+      "date": "2018-04-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-HD2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-HD2"
     },
     "GA-H110M-HD3 DDR3": {
       "bios": "F5",
@@ -4937,11 +5706,25 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-HD3-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-HD3 DDR3-CF": {
+      "bios": "F5",
+      "date": "2016-03-22",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-HD3-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-HD3 DDR3"
+    },
     "GA-H110M-M.2": {
       "bios": "F24",
       "date": "2018-04-16",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-M2-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110M-M.2-CF": {
+      "bios": "F24",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-M2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-M.2"
     },
     "GA-H110M-S2": {
       "bios": "F24",
@@ -4955,6 +5738,20 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-S2 DDR3-CF": {
+      "bios": "F4",
+      "date": "2016-03-21",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2 DDR3"
+    },
+    "GA-H110M-S2-CF": {
+      "bios": "F24",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2"
+    },
     "GA-H110M-S2H": {
       "bios": "F25",
       "date": "2018-04-20",
@@ -4967,11 +5764,32 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2H-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-S2H DDR3-CF": {
+      "bios": "F20",
+      "date": "2018-04-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2H-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2H DDR3"
+    },
+    "GA-H110M-S2H-CF": {
+      "bios": "F25",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2H"
+    },
     "GA-H110M-S2HP": {
       "bios": "F21",
       "date": "2017-05-26",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2HP-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110M-S2HP-CF": {
+      "bios": "F21",
+      "date": "2017-05-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2HP-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2HP"
     },
     "GA-H110M-S2PH": {
       "bios": "F1",
@@ -4986,11 +5804,33 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PH-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-S2PH DDR3-CF": {
+      "bios": "F4",
+      "date": "2016-03-17",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PH-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PH DDR3"
+    },
+    "GA-H110M-S2PH-CF": {
+      "bios": "F1",
+      "date": "2026-06-30",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PH-rev-20/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PH"
+    },
     "GA-H110M-S2PT": {
       "bios": "F24",
       "date": "2018-04-16",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PT-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110M-S2PT-CF": {
+      "bios": "F24",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PT-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PT"
     },
     "GA-H110M-S2PV": {
       "bios": "F25",
@@ -5005,6 +5845,21 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PV-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-S2PV DDR3-CF": {
+      "bios": "F5",
+      "date": "2016-03-22",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PV-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PV DDR3"
+    },
+    "GA-H110M-S2PV-CF": {
+      "bios": "F25",
+      "date": "2022-01-10",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PV-rev-11/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PV"
+    },
     "GA-H110M-S2V": {
       "bios": "F25",
       "date": "2018-04-16",
@@ -5017,11 +5872,32 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2V-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110M-S2V DDR3-CF": {
+      "bios": "F20",
+      "date": "2017-10-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2V-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2V DDR3"
+    },
+    "GA-H110M-S2V-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2V"
+    },
     "GA-H110M-WW": {
       "bios": "F24",
       "date": "2018-04-18",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110M-WW-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110M-WW-CF": {
+      "bios": "F24",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-WW-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-WW"
     },
     "GA-H110MSTX-HD3": {
       "bios": "F25",
@@ -5029,11 +5905,25 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110MSTX-HD3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110MSTX-HD3-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110MSTX-HD3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110MSTX-HD3"
+    },
     "GA-H110MSTX-HD3-ZK": {
       "bios": "F25",
       "date": "2018-04-16",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110MSTX-HD3-ZK-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110MSTX-HD3-ZK-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110MSTX-HD3-ZK-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110MSTX-HD3-ZK"
     },
     "GA-H110N": {
       "bios": "F24",
@@ -5041,11 +5931,25 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110N-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110N-CF": {
+      "bios": "F24",
+      "date": "2018-04-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110N"
+    },
     "GA-H110TN": {
       "bios": "F25",
       "date": "2018-04-16",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110TN-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110TN"
     },
     "GA-H110TN-CM": {
       "bios": "F25",
@@ -5053,17 +5957,38 @@
       "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-CM-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110TN-CM-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-CM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110TN-CM"
+    },
     "GA-H110TN-E": {
       "bios": "F21",
       "date": "2017-03-02",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-E-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GA-H110TN-E-CF": {
+      "bios": "F21",
+      "date": "2017-03-02",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-E-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110TN-E"
+    },
     "GA-H110TN-M": {
       "bios": "F22",
       "date": "2017-03-08",
       "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-M-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "GA-H110TN-M-CF": {
+      "bios": "F22",
+      "date": "2017-03-08",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-M-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110TN-M"
     },
     "GA-H310MSTX-HD3": {
       "bios": "F7",
@@ -5576,17 +6501,145 @@
       "url": "https://www.gigabyte.com/Motherboard/GB-SBCAP3450-rev-11/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "GC220": {
+      "bios": "F1",
+      "date": "2008-03-27",
+      "url": "https://www.gigabyte.com/Motherboard/GA-GC220-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-GC220"
+    },
+    "GC230D": {
+      "bios": "F2",
+      "date": "2009-08-04",
+      "url": "https://www.gigabyte.com/Motherboard/GA-GC230D-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-GC230D"
+    },
+    "GC330UD": {
+      "bios": "F3",
+      "date": "2009-09-30",
+      "url": "https://www.gigabyte.com/Motherboard/GA-GC330UD-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-GC330UD"
+    },
+    "H110-D3-CF": {
+      "bios": "F24",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110-D3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110-D3"
+    },
+    "H110-D3A-CF": {
+      "bios": "F25",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110-D3A-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110-D3A"
+    },
+    "H110M-A-CF": {
+      "bios": "F24",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-A-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-A"
+    },
+    "H110M-D3H R2 TPM-CF": {
+      "bios": "F21",
+      "date": "2017-11-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-D3H-R2-TPM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-D3H R2 TPM"
+    },
+    "H110M-D3H R2-CF": {
+      "bios": "F23",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-D3H-R2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-D3H R2"
+    },
+    "H110M-D3H-CF": {
+      "bios": "F21",
+      "date": "2017-03-02",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-D3H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-D3H"
+    },
     "H110M-DS2": {
       "bios": "F1",
       "date": "2025-02-24",
       "url": "https://www.gigabyte.com/Motherboard/H110M-DS2-rev-14/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H110M-DS2 DDR3-CF": {
+      "bios": "F5",
+      "date": "2016-03-21",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-DS2 DDR3"
+    },
+    "H110M-DS2-CF": {
+      "bios": "F27",
+      "date": "2024-03-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2-rev-10-11-12/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-DS2"
+    },
+    "H110M-DS2V DDR3-CF": {
+      "bios": "F21",
+      "date": "2018-04-17",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2V-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-DS2V DDR3"
+    },
+    "H110M-DS2V-CF": {
+      "bios": "F24",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-DS2V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-DS2V"
+    },
     "H110M-F": {
       "bios": "4401",
       "date": "2024-01-08",
       "url": "https://www.asus.com/supportonly/H110M-F/helpdesk_bios/",
       "vendor": "asus"
+    },
+    "H110M-Gaming 3-CF": {
+      "bios": "F25",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-Gaming-3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-Gaming 3"
+    },
+    "H110M-H DDR3-CF": {
+      "bios": "F20",
+      "date": "2016-12-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-H-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-H DDR3"
+    },
+    "H110M-H-CF": {
+      "bios": "FA",
+      "date": "2023-08-24",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-H-rev-13/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-H"
+    },
+    "H110M-HD2-CF": {
+      "bios": "F24",
+      "date": "2018-04-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-HD2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-HD2"
+    },
+    "H110M-HD3 DDR3-CF": {
+      "bios": "F5",
+      "date": "2016-03-22",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-HD3-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-HD3 DDR3"
     },
     "H110M-K": {
       "bios": "4401",
@@ -5601,11 +6654,161 @@
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
+    "H110M-M.2-CF": {
+      "bios": "F24",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-M2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-M.2",
+      "revisionAmbiguous": true
+    },
+    "H110M-S2 DDR3-CF": {
+      "bios": "F4",
+      "date": "2016-03-21",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2 DDR3"
+    },
+    "H110M-S2-CF": {
+      "bios": "F24",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2"
+    },
+    "H110M-S2H DDR3-CF": {
+      "bios": "F20",
+      "date": "2018-04-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2H-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2H DDR3"
+    },
+    "H110M-S2H-CF": {
+      "bios": "F25",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2H"
+    },
+    "H110M-S2HP-CF": {
+      "bios": "F21",
+      "date": "2017-05-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2HP-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2HP"
+    },
+    "H110M-S2PH DDR3-CF": {
+      "bios": "F4",
+      "date": "2016-03-17",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PH-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PH DDR3"
+    },
+    "H110M-S2PH-CF": {
+      "bios": "F1",
+      "date": "2026-06-30",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PH-rev-20/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PH"
+    },
+    "H110M-S2PT-CF": {
+      "bios": "F24",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PT-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PT"
+    },
+    "H110M-S2PV DDR3-CF": {
+      "bios": "F5",
+      "date": "2016-03-22",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PV-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PV DDR3"
+    },
+    "H110M-S2PV-CF": {
+      "bios": "F25",
+      "date": "2022-01-10",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2PV-rev-11/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2PV"
+    },
+    "H110M-S2V DDR3-CF": {
+      "bios": "F20",
+      "date": "2017-10-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2V-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2V DDR3"
+    },
+    "H110M-S2V-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-S2V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-S2V"
+    },
+    "H110M-WW-CF": {
+      "bios": "F24",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110M-WW-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110M-WW"
+    },
+    "H110MSTX-HD3-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110MSTX-HD3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110MSTX-HD3"
+    },
+    "H110MSTX-HD3-ZK-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110MSTX-HD3-ZK-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110MSTX-HD3-ZK"
+    },
+    "H110N-CF": {
+      "bios": "F24",
+      "date": "2018-04-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110N"
+    },
     "H110T": {
       "bios": "4212",
       "date": "2019-08-27",
       "url": "https://www.asus.com/supportonly/H110T/helpdesk_bios/",
       "vendor": "asus"
+    },
+    "H110TN-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110TN"
+    },
+    "H110TN-CM-CF": {
+      "bios": "F25",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-CM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110TN-CM"
+    },
+    "H110TN-E-CF": {
+      "bios": "F21",
+      "date": "2017-03-02",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-E-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110TN-E"
+    },
+    "H110TN-M-CF": {
+      "bios": "F22",
+      "date": "2017-03-08",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H110TN-M-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H110TN-M"
     },
     "H310 D3": {
       "bios": "F19",
@@ -5619,6 +6822,35 @@
       "url": "https://www.gigabyte.com/Motherboard/H310-D3-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H310 D3 2.0-CF": {
+      "bios": "F6",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310-D3-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310 D3 2.0"
+    },
+    "H310 D3-CF": {
+      "bios": "F19",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310-D3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310 D3"
+    },
+    "H310-A PRO": {
+      "bios": "7B83v1C",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310-F PRO": {
+      "bios": "7B25v2C",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310I PRO": {
+      "bios": "7B80v1B",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
     "H310M A": {
       "bios": "F16",
       "date": "2024-01-11",
@@ -5630,6 +6862,20 @@
       "date": "2021-11-29",
       "url": "https://www.gigabyte.com/Motherboard/H310M-A-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "H310M A 2.0-CF": {
+      "bios": "F5",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-A-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M A 2.0"
+    },
+    "H310M A-CF": {
+      "bios": "F16",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-A-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M A"
     },
     "H310M D3H": {
       "bios": "F5",
@@ -5643,6 +6889,20 @@
       "url": "https://www.gigabyte.com/Motherboard/H310M-D3H-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H310M D3H 2.0-CF": {
+      "bios": "F4",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-D3H-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M D3H 2.0"
+    },
+    "H310M D3H-CF": {
+      "bios": "F5",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-D3H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M D3H"
+    },
     "H310M DS2": {
       "bios": "F21",
       "date": "2024-01-11",
@@ -5654,6 +6914,20 @@
       "date": "2021-11-29",
       "url": "https://www.gigabyte.com/Motherboard/H310M-DS2-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "H310M DS2 2.0-CF": {
+      "bios": "F14",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-DS2-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M DS2 2.0"
+    },
+    "H310M DS2-CF": {
+      "bios": "F21",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-DS2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M DS2"
     },
     "H310M DS2V": {
       "bios": "F17",
@@ -5667,11 +6941,42 @@
       "url": "https://www.gigabyte.com/Motherboard/H310M-DS2V-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H310M DS2V 2.0-CF": {
+      "bios": "F14",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-DS2V-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M DS2V 2.0"
+    },
     "H310M DS2V DDR3": {
       "bios": "F5",
       "date": "2021-11-29",
       "url": "https://www.gigabyte.com/Motherboard/H310M-DS2V-DDR3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "H310M DS2V DDR3-CF": {
+      "bios": "F5",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-DS2V-DDR3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M DS2V DDR3"
+    },
+    "H310M DS2V-CF": {
+      "bios": "F17",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-DS2V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M DS2V"
+    },
+    "H310M GAMING ARCTIC": {
+      "bios": "7B28vHC",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M GAMING PLUS": {
+      "bios": "7B28v1C",
+      "date": "2024-08-09",
+      "vendor": "msi"
     },
     "H310M H": {
       "bios": "F20",
@@ -5685,6 +6990,20 @@
       "url": "https://www.gigabyte.com/Motherboard/H310M-H-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H310M H 2.0-CF": {
+      "bios": "F12",
+      "date": "2019-08-27",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-H-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M H 2.0"
+    },
+    "H310M H-CF": {
+      "bios": "F20",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-H-rev-10-13/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M H"
+    },
     "H310M HD2": {
       "bios": "F16",
       "date": "2024-01-10",
@@ -5697,11 +7016,32 @@
       "url": "https://www.gigabyte.com/Motherboard/H310M-HD2-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H310M HD2 2.0-CF": {
+      "bios": "F3",
+      "date": "2019-08-27",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-HD2-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M HD2 2.0"
+    },
+    "H310M HD2-CF": {
+      "bios": "F16",
+      "date": "2024-01-10",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-HD2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M HD2"
+    },
     "H310M HD3 2.0": {
       "bios": "F14",
       "date": "2019-08-27",
       "url": "https://www.gigabyte.com/Motherboard/H310M-HD3-20-rev-1x/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "H310M HD3 2.0-CF": {
+      "bios": "F14",
+      "date": "2019-08-27",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-HD3-20-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M HD3 2.0"
     },
     "H310M M.2 2.0": {
       "bios": "F3",
@@ -5710,8 +7050,71 @@
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
     },
+    "H310M M.2 2.0-CF": {
+      "bios": "F3",
+      "date": "2026-07-01",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-M2-20-rev-13/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "H310M M.2 2.0"
+    },
     "H310M PRO-C": {
       "bios": "7D02v13",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-D": {
+      "bios": "7B33v1E",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-M2": {
+      "bios": "7B28vAE",
+      "date": "2024-11-26",
+      "vendor": "msi"
+    },
+    "H310M PRO-M2 PLUS": {
+      "bios": "7C08v17",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-VD": {
+      "bios": "7B33v1E",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-VD PLUS": {
+      "bios": "7C13v18",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-VDH": {
+      "bios": "7B29v1E",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-VDH PLUS": {
+      "bios": "7C09v18",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-VH": {
+      "bios": "7B33v1E",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-VH PLUS": {
+      "bios": "7C13v18",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-VHL": {
+      "bios": "7B27v1D",
+      "date": "2024-08-09",
+      "vendor": "msi"
+    },
+    "H310M PRO-VL": {
+      "bios": "7B75v1C",
       "date": "2024-08-09",
       "vendor": "msi"
     },
@@ -5727,6 +7130,20 @@
       "url": "https://www.gigabyte.com/Motherboard/H310M-S2-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H310M S2 2.0-CF": {
+      "bios": "F12",
+      "date": "2019-08-27",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-S2-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M S2 2.0"
+    },
+    "H310M S2-CF": {
+      "bios": "F18",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-S2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M S2"
+    },
     "H310M S2H": {
       "bios": "F18",
       "date": "2024-01-11",
@@ -5740,6 +7157,21 @@
       "url": "https://www.gigabyte.com/Motherboard/H310M-S2H-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H310M S2H 2.0-CF": {
+      "bios": "F14",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-S2H-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M S2H 2.0"
+    },
+    "H310M S2H-CF": {
+      "bios": "F18",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-S2H-rev-10/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "H310M S2H"
+    },
     "H310M S2P": {
       "bios": "F23",
       "date": "2024-01-11",
@@ -5751,6 +7183,20 @@
       "date": "2021-11-29",
       "url": "https://www.gigabyte.com/Motherboard/H310M-S2P-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "H310M S2P 2.0-CF": {
+      "bios": "F15",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-S2P-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M S2P 2.0"
+    },
+    "H310M S2P-CF": {
+      "bios": "F23",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-S2P-rev-10-13/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M S2P"
     },
     "H310M S2V": {
       "bios": "F16",
@@ -5764,6 +7210,48 @@
       "url": "https://www.gigabyte.com/Motherboard/H310M-S2V-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "H310M S2V 2.0-CF": {
+      "bios": "F14",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-S2V-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M S2V 2.0"
+    },
+    "H310M S2V-CF": {
+      "bios": "F16",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310M-S2V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310M S2V"
+    },
+    "H310MSTX-HD3": {
+      "bios": "F7",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310MSTX-HD3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310MSTX-HD3"
+    },
+    "H310MSTX-HD3-CF": {
+      "bios": "F7",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310MSTX-HD3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310MSTX-HD3"
+    },
+    "H310MSTX-HD3-CM": {
+      "bios": "F7",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310MSTX-HD3-CM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310MSTX-HD3-CM"
+    },
+    "H310MSTX-HD3-CM-CF": {
+      "bios": "F7",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310MSTX-HD3-CM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310MSTX-HD3-CM"
+    },
     "H310N": {
       "bios": "F18",
       "date": "2024-01-11",
@@ -5775,6 +7263,62 @@
       "date": "2021-11-29",
       "url": "https://www.gigabyte.com/Motherboard/H310N-20-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "H310N 2.0-CF": {
+      "bios": "F5",
+      "date": "2021-11-29",
+      "url": "https://www.gigabyte.com/Motherboard/H310N-20-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310N 2.0"
+    },
+    "H310N-CF": {
+      "bios": "F18",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/H310N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "H310N"
+    },
+    "H310TN": {
+      "bios": "F17",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310TN"
+    },
+    "H310TN-CF": {
+      "bios": "F17",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310TN"
+    },
+    "H310TN-CM": {
+      "bios": "F17",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310TN-CM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310TN-CM"
+    },
+    "H310TN-CM-CF": {
+      "bios": "F17",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310TN-CM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310TN-CM"
+    },
+    "H310TN-R2": {
+      "bios": "F4",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310TN-R2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310TN-R2"
+    },
+    "H310TN-R2-CF": {
+      "bios": "F4",
+      "date": "2024-01-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H310TN-R2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H310TN-R2"
     },
     "H410I PRO WIFI": {
       "bios": "7C86v262",
@@ -6514,8 +8058,8 @@
       "vendor": "asrock"
     },
     "H610M-HDV/M.2 R2.0": {
-      "bios": "11.01",
-      "date": "2025-10-07",
+      "bios": "12.01",
+      "date": "2026-12-28",
       "url": "https://www.asrock.com/mb/Intel/H610M-HDVM.2%20R2.0/BIOS.html",
       "vendor": "asrock"
     },
@@ -6550,8 +8094,8 @@
       "vendor": "asrock"
     },
     "H610M-HVS/M.2 R2.0": {
-      "bios": "11.01",
-      "date": "2025-10-07",
+      "bios": "12.01",
+      "date": "2026-12-28",
       "url": "https://www.asrock.com/mb/Intel/H610M-HVSM.2%20R2.0/BIOS.html",
       "vendor": "asrock"
     },
@@ -6602,6 +8146,13 @@
       "url": "https://www.asrock.com/mb/Intel/H610TM-ITX/BIOS.html",
       "vendor": "asrock"
     },
+    "H61M-DS2 R2": {
+      "bios": "F1",
+      "date": "2017-11-08",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H61M-DS2-R2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H61M-DS2 R2"
+    },
     "H670 PG Riptide": {
       "bios": "18.01",
       "date": "2025-10-28",
@@ -6631,6 +8182,28 @@
       "date": "2025-10-30",
       "url": "https://www.asrock.com/mb/Intel/H670M-ITXax%20R2.0/BIOS.html",
       "vendor": "asrock"
+    },
+    "H81-D3": {
+      "bios": "FC",
+      "date": "2015-08-31",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81-D3-rev-21/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81-D3"
+    },
+    "H81-D3P": {
+      "bios": "F5",
+      "date": "2015-08-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81-D3P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81-D3P"
+    },
+    "H81.AMP-UP": {
+      "bios": "F5",
+      "date": "2015-08-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81Amp-UP-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81.AMP-UP"
     },
     "H810M AYW GAMING WIFI": {
       "bios": "3410",
@@ -6759,6 +8332,73 @@
       "url": "https://www.asus.com/supportonly/H81M-CS/helpdesk_bios/",
       "vendor": "asus"
     },
+    "H81M-D2": {
+      "bios": "F2",
+      "date": "2015-08-31",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-D2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-D2"
+    },
+    "H81M-D2V": {
+      "bios": "FC",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-D2V-rev-20/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-D2V"
+    },
+    "H81M-D3H": {
+      "bios": "F7",
+      "date": "2016-11-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-D3H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-D3H"
+    },
+    "H81M-D3V": {
+      "bios": "F5",
+      "date": "2015-08-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-D3V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-D3V"
+    },
+    "H81M-DS2": {
+      "bios": "FA",
+      "date": "2023-01-10",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-DS2-rev-41/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-DS2"
+    },
+    "H81M-DS2 Plus": {
+      "bios": "F2",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-DS2-Plus-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-DS2 Plus"
+    },
+    "H81M-DS2V": {
+      "bios": "FC",
+      "date": "2015-08-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-DS2V-rev-20/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-DS2V"
+    },
+    "H81M-Gaming 3": {
+      "bios": "F2",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-Gaming-3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-Gaming 3"
+    },
+    "H81M-H": {
+      "bios": "FA",
+      "date": "2023-01-30",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-H-rev-22/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-H"
+    },
     "H81M-H M.2": {
       "bios": "F1",
       "date": "2023-07-23",
@@ -6766,11 +8406,192 @@
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
+    "H81M-HD2": {
+      "bios": "F6",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-HD2-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-HD2"
+    },
+    "H81M-HD3": {
+      "bios": "F7",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-HD3-rev-10/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-HD3"
+    },
     "H81M-K": {
       "bios": "3802",
       "date": "2024-01-23",
       "url": "https://www.asus.com/supportonly/H81M-K/helpdesk_bios/",
       "vendor": "asus"
+    },
+    "H81M-S": {
+      "bios": "FA",
+      "date": "2021-04-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-S-rev-2x/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-S"
+    },
+    "H81M-S1": {
+      "bios": "FA",
+      "date": "2021-04-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-S1-rev-3x/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-S1"
+    },
+    "H81M-S2H": {
+      "bios": "F2",
+      "date": "2015-08-19",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-S2H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-S2H"
+    },
+    "H81M-S2PH": {
+      "bios": "FA",
+      "date": "2023-01-10",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-S2PH-rev-23/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-S2PH"
+    },
+    "H81M-S2PT": {
+      "bios": "F5",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-S2PT-rev-11/support#Support-Bios",
+      "revisionsShareBios": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-S2PT"
+    },
+    "H81M-S2PV": {
+      "bios": "F9",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-S2PV-rev-10/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-S2PV"
+    },
+    "H81M-S2V": {
+      "bios": "F3",
+      "date": "2015-08-31",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-S2V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-S2V"
+    },
+    "H81M-S2VP": {
+      "bios": "F7",
+      "date": "2015-08-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-S2VP-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-S2VP"
+    },
+    "H81M-WW": {
+      "bios": "F4",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81M-WW-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81M-WW"
+    },
+    "H81N": {
+      "bios": "F5",
+      "date": "2015-08-13",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81N"
+    },
+    "H81N-D2H": {
+      "bios": "F3",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81N-D2H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81N-D2H"
+    },
+    "H81TN": {
+      "bios": "F7",
+      "date": "2015-12-03",
+      "url": "https://www.gigabyte.com/Motherboard/GA-H81TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-H81TN"
+    },
+    "IMB1900N": {
+      "bios": "F1",
+      "date": "2019-10-21",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB1900N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB1900N"
+    },
+    "IMB1900TN": {
+      "bios": "F1",
+      "date": "2019-10-08",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB1900TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB1900TN"
+    },
+    "IMB310N": {
+      "bios": "F5",
+      "date": "2020-07-07",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB310N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB310N"
+    },
+    "IMB310TN": {
+      "bios": "F13",
+      "date": "2019-06-28",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB310TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB310TN"
+    },
+    "IMB310TN-CM": {
+      "bios": "F13",
+      "date": "2019-06-28",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB310TN-CM-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB310TN-CM"
+    },
+    "IMB4100TN": {
+      "bios": "F1",
+      "date": "2018-09-12",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB4100TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB4100TN"
+    },
+    "IMB410M": {
+      "bios": "F2",
+      "date": "2020-07-08",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB410M-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB410M"
+    },
+    "IMB410N": {
+      "bios": "F1",
+      "date": "2020-05-28",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB410N-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB410N"
+    },
+    "IMB410TN": {
+      "bios": "F1",
+      "date": "2020-07-06",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMB410TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMB410TN"
+    },
+    "IMBLAP3350": {
+      "bios": "FA",
+      "date": "2020-06-02",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMBLAP3350-rev-20/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMBLAP3350"
+    },
+    "IMBLAP3450": {
+      "bios": "F2",
+      "date": "2019-01-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-IMBLAP3450-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-IMBLAP3450"
     },
     "J1800I-C": {
       "bios": "1002",
@@ -6784,11 +8605,95 @@
       "url": "https://www.asus.com/supportonly/J1800I-C%2FCSM/helpdesk_bios/",
       "vendor": "asus"
     },
+    "J1800M-D2P": {
+      "bios": "F3",
+      "date": "2015-05-05",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1800M-D2P-rev-11/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1800M-D2P"
+    },
+    "J1800M-D2P-IN": {
+      "bios": "F1",
+      "date": "2014-09-09",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1800M-D2P-IN-rev-11/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1800M-D2P-IN"
+    },
+    "J1800M-D3P": {
+      "bios": "F3",
+      "date": "2022-03-07",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1800M-D3P-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1800M-D3P"
+    },
+    "J1800N-D2H": {
+      "bios": "F8",
+      "date": "2018-10-09",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1800N-D2H-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1800N-D2H"
+    },
+    "J1800N-D2P": {
+      "bios": "F2",
+      "date": "2014-03-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1800N-D2P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1800N-D2P"
+    },
+    "J1800N-D2PH": {
+      "bios": "F1",
+      "date": "2014-11-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1800N-D2PH-rev-11/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1800N-D2PH"
+    },
+    "J1800N-H": {
+      "bios": "F2",
+      "date": "2014-04-29",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1800N-H-rev-11/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1800N-H"
+    },
     "J1900I-C": {
       "bios": "1002",
       "date": "2019-03-21",
       "url": "https://www.asus.com/supportonly/J1900I-C/helpdesk_bios/",
       "vendor": "asus"
+    },
+    "J1900M-D2P": {
+      "bios": "F3",
+      "date": "2015-05-05",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1900M-D2P-rev-11/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1900M-D2P"
+    },
+    "J1900M-D3P": {
+      "bios": "F3",
+      "date": "2015-05-05",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1900M-D3P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1900M-D3P"
+    },
+    "J1900N-D2H": {
+      "bios": "F5",
+      "date": "2017-05-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1900N-D2H-rev-1x-2x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1900N-D2H"
+    },
+    "J1900N-D3V": {
+      "bios": "F7",
+      "date": "2020-01-30",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J1900N-D3V-rev-1x/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J1900N-D3V"
+    },
+    "J3355N-D2P": {
+      "bios": "F1",
+      "date": "2017-04-12",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J3355N-D2P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J3355N-D2P"
     },
     "J3455M-E": {
       "bios": "0802",
@@ -6796,17 +8701,38 @@
       "url": "https://www.asus.com/supportonly/J3455M-E/helpdesk_bios/",
       "vendor": "asus"
     },
+    "J3455N-D3H": {
+      "bios": "F3",
+      "date": "2018-11-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-J3455N-D3H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-J3455N-D3H"
+    },
     "J4005N D2P": {
       "bios": "F3",
       "date": "2018-02-13",
       "url": "https://www.gigabyte.com/Motherboard/J4005N-D2P-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "J4005N D2P-CF": {
+      "bios": "F3",
+      "date": "2018-02-13",
+      "url": "https://www.gigabyte.com/Motherboard/J4005N-D2P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "J4005N D2P"
+    },
     "J4105N H": {
       "bios": "F3",
       "date": "2019-05-22",
       "url": "https://www.gigabyte.com/Motherboard/J4105N-H-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "J4105N H-CF": {
+      "bios": "F3",
+      "date": "2019-05-22",
+      "url": "https://www.gigabyte.com/Motherboard/J4105N-H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "J4105N H"
     },
     "M5A78L-M LX3 PLUS": {
       "bios": "1201",
@@ -7302,6 +9228,11 @@
       "date": "2026-08-24",
       "vendor": "msi"
     },
+    "MEG X299 CREATION": {
+      "bios": "7C06v18",
+      "date": "2022-09-22",
+      "vendor": "msi"
+    },
     "MEG X570 ACE": {
       "bios": "7C35v1S3",
       "date": "2026-08-21",
@@ -7568,6 +9499,16 @@
       "date": "2026-08-21",
       "vendor": "msi"
     },
+    "MPG X570 GAMING PLUS": {
+      "bios": "7C37vAR4",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "MPG X570 GAMING PRO CARBON WIFI": {
+      "bios": "7B93v1Q2",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "MPG X570S CARBON EK X": {
       "bios": "7D52v1D2",
       "date": "2026-07-22",
@@ -7748,11 +9689,88 @@
       "date": "2026-11-17",
       "vendor": "msi"
     },
+    "N3050M-D3P": {
+      "bios": "F3",
+      "date": "2016-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3050M-D3P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3050M-D3P"
+    },
+    "N3050N-D2P": {
+      "bios": "F4",
+      "date": "2016-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3050N-D2P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3050N-D2P"
+    },
+    "N3050N-D3H": {
+      "bios": "F3",
+      "date": "2016-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3050N-D3H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3050N-D3H"
+    },
+    "N3150M-D3P": {
+      "bios": "F4",
+      "date": "2016-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3150M-D3P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3150M-D3P"
+    },
+    "N3150N-D2H": {
+      "bios": "F4",
+      "date": "2016-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3150N-D2H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3150N-D2H"
+    },
+    "N3150N-D3V": {
+      "bios": "F4",
+      "date": "2016-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3150N-D3V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3150N-D3V"
+    },
+    "N3160M-D3P": {
+      "bios": "F2",
+      "date": "2018-09-03",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3160M-D3P-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3160M-D3P"
+    },
+    "N3160N-D2H": {
+      "bios": "F2",
+      "date": "2019-04-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3160N-D2H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3160N-D2H"
+    },
+    "N3160N-D3V": {
+      "bios": "F1",
+      "date": "2018-02-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3160N-D3V-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3160N-D3V"
+    },
+    "N3160TN": {
+      "bios": "F2",
+      "date": "2016-08-30",
+      "url": "https://www.gigabyte.com/Motherboard/GA-N3160TN-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-N3160TN"
+    },
     "N4120I H": {
       "bios": "F1",
       "date": "2022-08-29",
       "url": "https://www.gigabyte.com/Motherboard/N4120I-H-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "N4120I H-CF": {
+      "bios": "F1",
+      "date": "2022-08-29",
+      "url": "https://www.gigabyte.com/Motherboard/N4120I-H-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "N4120I H"
     },
     "N5105I H": {
       "bios": "F3",
@@ -7778,11 +9796,45 @@
       "url": "https://www.asus.com/supportonly/P10S-M%20WS%2FIPMI-O/helpdesk_bios/",
       "vendor": "asus"
     },
+    "P110-D3": {
+      "bios": "F22",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-P110-D3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-P110-D3"
+    },
+    "P110-D3-CF": {
+      "bios": "F22",
+      "date": "2018-04-18",
+      "url": "https://www.gigabyte.com/Motherboard/GA-P110-D3-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-P110-D3"
+    },
     "P310 D3": {
       "bios": "F4",
       "date": "2020-11-06",
       "url": "https://www.gigabyte.com/Motherboard/P310-D3-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "P81-D3": {
+      "bios": "F3",
+      "date": "2015-08-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-P81-D3-rev-10/support#Support-Bios",
+      "revisionAmbiguous": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-P81-D3"
+    },
+    "PICO3350": {
+      "bios": "F1",
+      "date": "2019-10-01",
+      "url": "https://www.gigabyte.com/Motherboard/GA-PICO3350-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-PICO3350"
+    },
+    "PRESTIGE X570 CREATION": {
+      "bios": "7C36v1R3",
+      "date": "2026-08-21",
+      "vendor": "msi"
     },
     "PRIME A320I-K": {
       "bios": "6265",
@@ -10519,18 +12571,18 @@
       "vendor": "msi"
     },
     "PRO B850M-P": {
-      "bios": "7E71v1A64",
-      "date": "2026-12-14",
+      "bios": "7E71v1A70",
+      "date": "2026-12-28",
       "vendor": "msi"
     },
     "PRO B850M-P WIFI": {
-      "bios": "7E71v1A64",
-      "date": "2026-12-14",
+      "bios": "7E71v1A70",
+      "date": "2026-12-28",
       "vendor": "msi"
     },
     "PRO B850M-VC WIFI6E": {
-      "bios": "7E71v1A64",
-      "date": "2026-12-14",
+      "bios": "7E71v1A70",
+      "date": "2026-12-28",
       "vendor": "msi"
     },
     "PRO B850M-X": {
@@ -12031,14 +14083,14 @@
       "vendor": "asus"
     },
     "ROG STRIX B850-E GAMING WIFI": {
-      "bios": "1805",
-      "date": "2026-10-16",
+      "bios": "1817",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20B850-E%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
     "ROG STRIX B850-F GAMING WIFI": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20B850-F%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12055,8 +14107,8 @@
       "vendor": "asus"
     },
     "ROG STRIX B850-I GAMING WIFI": {
-      "bios": "1805",
-      "date": "2026-10-16",
+      "bios": "1817",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20B850-I%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12223,8 +14275,8 @@
       "vendor": "asus"
     },
     "ROG STRIX X670E-I GAMING WIFI": {
-      "bios": "4005",
-      "date": "2026-10-27",
+      "bios": "4017",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20X670E-I%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12241,8 +14293,8 @@
       "vendor": "asus"
     },
     "ROG STRIX X870-I GAMING WIFI": {
-      "bios": "1805",
-      "date": "2026-09-30",
+      "bios": "1817",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/ROG%20STRIX%20X870-I%20GAMING%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -12611,6 +14663,48 @@
       "date": "2019-06-27",
       "url": "https://www.gigabyte.com/Motherboard/S12-P10R-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
+    },
+    "SBC4100": {
+      "bios": "F1",
+      "date": "2019-03-11",
+      "url": "https://www.gigabyte.com/Motherboard/GA-SBC4100-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-SBC4100"
+    },
+    "SBCAP3350": {
+      "bios": "FA",
+      "date": "2020-06-02",
+      "url": "https://www.gigabyte.com/Motherboard/GA-SBCAP3350-rev-20/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-SBCAP3350"
+    },
+    "SBCAP3450": {
+      "bios": "F2",
+      "date": "2019-01-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-SBCAP3450-rev-11/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-SBCAP3450"
+    },
+    "SBCAP3455": {
+      "bios": "FA",
+      "date": "2020-04-13",
+      "url": "https://www.gigabyte.com/Motherboard/GA-SBCAP3455-rev-20/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-SBCAP3455"
+    },
+    "SBCAP3940": {
+      "bios": "F2",
+      "date": "2019-01-23",
+      "url": "https://www.gigabyte.com/Motherboard/GA-SBCAP3940-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-SBCAP3940"
+    },
+    "SBCAP4200": {
+      "bios": "FA",
+      "date": "2020-06-02",
+      "url": "https://www.gigabyte.com/Motherboard/GA-SBCAP4200-rev-20/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-SBCAP4200"
     },
     "STRIX B250F GAMING": {
       "bios": "1207",
@@ -13149,14 +15243,14 @@
       "vendor": "asus"
     },
     "TUF GAMING B850-BTF WIFI W": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850-BTF%20WIFI%20W/helpdesk_bios/",
       "vendor": "asus"
     },
     "TUF GAMING B850-E WIFI": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850-E%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -13185,8 +15279,8 @@
       "vendor": "asus"
     },
     "TUF GAMING B850M-E WIFI": {
-      "bios": "1804",
-      "date": "2026-09-21",
+      "bios": "1816",
+      "date": "2026-12-10",
       "url": "https://www.asus.com/supportonly/TUF%20GAMING%20B850M-E%20WIFI/helpdesk_bios/",
       "vendor": "asus"
     },
@@ -13610,6 +15704,90 @@
       "url": "https://www.asus.com/supportonly/WS%20Z390%20PRO/helpdesk_bios/",
       "vendor": "asus"
     },
+    "X150-PLUS WS": {
+      "bios": "F22",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X150-PLUS-WS-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X150-PLUS WS"
+    },
+    "X150-PLUS WS-CF": {
+      "bios": "F22",
+      "date": "2018-04-16",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X150-PLUS-WS-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X150-PLUS WS"
+    },
+    "X150-PRO ECC": {
+      "bios": "F20",
+      "date": "2017-03-17",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X150-PRO-ECC-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X150-PRO ECC"
+    },
+    "X150-PRO ECC-CF": {
+      "bios": "F20",
+      "date": "2017-03-17",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X150-PRO-ECC-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X150-PRO ECC"
+    },
+    "X150M-PLUS WS": {
+      "bios": "F21",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X150M-PLUS-WS-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X150M-PLUS WS"
+    },
+    "X150M-PLUS WS-CF": {
+      "bios": "F21",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X150M-PLUS-WS-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X150M-PLUS WS"
+    },
+    "X150M-PRO ECC": {
+      "bios": "F21",
+      "date": "2016-12-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X150M-PRO-ECC-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X150M-PRO ECC"
+    },
+    "X150M-PRO ECC-CF": {
+      "bios": "F21",
+      "date": "2016-12-26",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X150M-PRO-ECC-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X150M-PRO ECC"
+    },
+    "X170-EXTREME ECC": {
+      "bios": "F20",
+      "date": "2017-03-17",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X170-EXTREME-ECC-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X170-EXTREME ECC"
+    },
+    "X170-EXTREME ECC-CF": {
+      "bios": "F20",
+      "date": "2017-03-17",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X170-EXTREME-ECC-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X170-EXTREME ECC"
+    },
+    "X170-WS ECC": {
+      "bios": "F20",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X170-WS-ECC-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X170-WS ECC"
+    },
+    "X170-WS ECC-CF": {
+      "bios": "F20",
+      "date": "2018-04-20",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X170-WS-ECC-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "GA-X170-WS ECC"
+    },
     "X299 Creator": {
       "bios": "1.50",
       "date": "2021-08-05",
@@ -13621,6 +15799,28 @@
       "date": "2021-08-05",
       "url": "https://www.asrock.com/mb/Intel/X299%20Extreme4/BIOS.html",
       "vendor": "asrock"
+    },
+    "X299 Gaming K6": {
+      "bios": "2.00",
+      "date": "2019-11-29",
+      "url": "https://www.asrock.com/mb/Intel/Fatal1ty%20X299%20Gaming%20K6/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X299 Gaming K6"
+    },
+    "X299 GAMING M7 ACK": {
+      "bios": "7A90v1G",
+      "date": "2022-09-20",
+      "vendor": "msi"
+    },
+    "X299 GAMING PRO CARBON": {
+      "bios": "7A95v1H",
+      "date": "2022-09-22",
+      "vendor": "msi"
+    },
+    "X299 GAMING PRO CARBON AC": {
+      "bios": "7A95v1H",
+      "date": "2022-09-22",
+      "vendor": "msi"
     },
     "X299 Killer SLI/ac": {
       "bios": "2.00",
@@ -13641,6 +15841,30 @@
     },
     "X299 PRO 10G": {
       "bios": "7B94v14",
+      "date": "2022-09-22",
+      "vendor": "msi"
+    },
+    "X299 Professional Gaming i9": {
+      "bios": "2.30",
+      "date": "2019-11-29",
+      "url": "https://www.asrock.com/mb/Intel/Fatal1ty%20X299%20Professional%20Gaming%20i9/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X299 Professional Gaming i9"
+    },
+    "X299 Professional Gaming i9 XE": {
+      "bios": "1.90",
+      "date": "2019-11-29",
+      "url": "https://www.asrock.com/mb/Intel/Fatal1ty%20X299%20Professional%20Gaming%20i9%20XE/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X299 Professional Gaming i9 XE"
+    },
+    "X299 RAIDER": {
+      "bios": "7A94v1H",
+      "date": "2022-09-20",
+      "vendor": "msi"
+    },
+    "X299 SLI PLUS": {
+      "bios": "7A93v1I",
       "date": "2022-09-22",
       "vendor": "msi"
     },
@@ -13668,6 +15892,26 @@
       "url": "https://www.asrock.com/mb/Intel/X299%20Taichi%20XE/BIOS.html",
       "vendor": "asrock"
     },
+    "X299 TOMAHAWK": {
+      "bios": "7B05v1G",
+      "date": "2022-09-23",
+      "vendor": "msi"
+    },
+    "X299 TOMAHAWK AC": {
+      "bios": "7B05v1G",
+      "date": "2022-09-23",
+      "vendor": "msi"
+    },
+    "X299 TOMAHAWK ARCTIC": {
+      "bios": "7B05v2G",
+      "date": "2022-09-23",
+      "vendor": "msi"
+    },
+    "X299 XPOWER GAMING AC": {
+      "bios": "7A91v1F",
+      "date": "2022-09-21",
+      "vendor": "msi"
+    },
     "X299-A PRO": {
       "bios": "7A94vA2",
       "date": "2022-09-20",
@@ -13685,6 +15929,16 @@
       "url": "https://www.asrock.com/mb/Intel/X299M%20Extreme4/BIOS.html",
       "vendor": "asrock"
     },
+    "X299M GAMING PRO CARBON AC": {
+      "bios": "7B06v1F",
+      "date": "2022-09-22",
+      "vendor": "msi"
+    },
+    "X299M-A PRO": {
+      "bios": "7B40v1C",
+      "date": "2020-06-03",
+      "vendor": "msi"
+    },
     "X300M-STX": {
       "bios": "2.30",
       "date": "2026-09-15",
@@ -13696,6 +15950,52 @@
       "date": "2026-09-10",
       "url": "https://www.asrock.com/mb/AMD/X300TM-ITX/BIOS.html",
       "vendor": "asrock"
+    },
+    "X370 Gaming K4": {
+      "bios": "10.50",
+      "date": "2026-04-08",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20X370%20Gaming%20K4/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X370 Gaming K4"
+    },
+    "X370 GAMING M7 ACK": {
+      "bios": "7A35v1HB",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X370 GAMING PLUS": {
+      "bios": "7A33v5LC",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X370 GAMING PRO": {
+      "bios": "7A33v4KD",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X370 GAMING PRO CARBON": {
+      "bios": "7A32v1QB",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X370 GAMING PRO CARBON AC": {
+      "bios": "7A32v2L7",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X370 Gaming X": {
+      "bios": "10.50",
+      "date": "2026-04-08",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20X370%20Gaming%20X/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X370 Gaming X"
+    },
+    "X370 Gaming-ITX/ac": {
+      "bios": "10.50",
+      "date": "2026-04-08",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20X370%20Gaming-ITXac/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X370 Gaming-ITX/ac"
     },
     "X370 Killer SLI": {
       "bios": "10.50",
@@ -13709,6 +16009,11 @@
       "url": "https://www.asrock.com/mb/AMD/X370%20Killer%20SLIac/BIOS.html",
       "vendor": "asrock"
     },
+    "X370 KRAIT GAMING": {
+      "bios": "7A33v1LC",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "X370 Pro BTC+": {
       "bios": "2.10",
       "date": "2019-12-10",
@@ -13721,11 +16026,28 @@
       "url": "https://www.asrock.com/mb/AMD/X370%20Pro4/BIOS.html",
       "vendor": "asrock"
     },
+    "X370 Professional Gaming": {
+      "bios": "10.50",
+      "date": "2026-04-08",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20X370%20Professional%20Gaming/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X370 Professional Gaming"
+    },
+    "X370 SLI PLUS": {
+      "bios": "7A33v3LC",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "X370 Taichi": {
       "bios": "10.50",
       "date": "2026-04-08",
       "url": "https://www.asrock.com/mb/AMD/X370%20Taichi/BIOS.html",
       "vendor": "asrock"
+    },
+    "X370 XPOWER GAMING TITANIUM": {
+      "bios": "7A31v1OC",
+      "date": "2026-08-21",
+      "vendor": "msi"
     },
     "X370M": {
       "bios": "10.50",
@@ -13763,11 +16085,23 @@
       "url": "https://www.asrock.com/mb/AMD/X370M-HDV%20R4.0/BIOS.html",
       "vendor": "asrock"
     },
+    "X399 GAMING PRO CARBON AC": {
+      "bios": "7B09v1C",
+      "date": "2018-11-15",
+      "vendor": "msi"
+    },
     "X399 Phantom Gaming 6": {
       "bios": "4.03",
       "date": "2024-01-26",
       "url": "https://pg.asrock.com/mb/AMD/X399%20Phantom%20Gaming%206/BIOS.html",
       "vendor": "asrock"
+    },
+    "X399 Professional Gaming": {
+      "bios": "4.03",
+      "date": "2024-01-26",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20X399%20Professional%20Gaming/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X399 Professional Gaming"
     },
     "X399 Taichi": {
       "bios": "4.03",
@@ -13780,6 +16114,55 @@
       "date": "2024-01-26",
       "url": "https://www.asrock.com/mb/AMD/X399M%20Taichi/BIOS.html",
       "vendor": "asrock"
+    },
+    "X470 Gaming K4": {
+      "bios": "10.60",
+      "date": "2026-05-11",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20X470%20Gaming%20K4/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X470 Gaming K4"
+    },
+    "X470 GAMING M7 AC": {
+      "bios": "7B77v1J8",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X470 GAMING PLUS": {
+      "bios": "7B79vAMA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X470 GAMING PLUS MAX": {
+      "bios": "7B79vHN6",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X470 GAMING PRO": {
+      "bios": "7B79v1LA",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X470 GAMING PRO CARBON": {
+      "bios": "7B78v2J7",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X470 GAMING PRO CARBON AC": {
+      "bios": "7B78v1J7",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X470 GAMING PRO MAX": {
+      "bios": "7B79vML4",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
+    "X470 Gaming-ITX/ac": {
+      "bios": "10.60",
+      "date": "2026-05-11",
+      "url": "https://www.asrock.com/mb/AMD/Fatal1ty%20X470%20Gaming-ITXac/BIOS.html",
+      "vendor": "asrock",
+      "sameAs": "Fatal1ty X470 Gaming-ITX/ac"
     },
     "X470 Master SLI": {
       "bios": "10.60",
@@ -13962,6 +16345,11 @@
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
+    "X570-A PRO": {
+      "bios": "7C37vHR4",
+      "date": "2026-08-21",
+      "vendor": "msi"
+    },
     "X570M Pro4": {
       "bios": "5.80",
       "date": "2026-04-07",
@@ -14107,6 +16495,22 @@
       "date": "2026-12-17",
       "url": "https://www.asrock.com/mb/AMD/X670E%20Taichi%20Carrara/BIOS.html",
       "vendor": "asrock"
+    },
+    "X79S-UP5": {
+      "bios": "F4",
+      "date": "2013-09-27",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X79S-UP5-WIFI-rev-11/support#Support-Bios",
+      "revisionsShareBios": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-X79S-UP5-WIFI"
+    },
+    "X79S-UP5-WIFI": {
+      "bios": "F4",
+      "date": "2013-09-27",
+      "url": "https://www.gigabyte.com/Motherboard/GA-X79S-UP5-WIFI-rev-11/support#Support-Bios",
+      "revisionsShareBios": true,
+      "vendor": "gigabyte",
+      "sameAs": "GA-X79S-UP5-WIFI"
     },
     "X870 AORUS ELITE WIFI7": {
       "bios": "F13",
@@ -15040,6 +17444,20 @@
       "url": "https://www.gigabyte.com/Motherboard/Z690-UD-DDR4-V2-rev-10/support#Support-Bios",
       "vendor": "gigabyte"
     },
+    "Z690I A ULTRA LITE D4": {
+      "bios": "F34",
+      "date": "2026-09-29",
+      "url": "https://www.gigabyte.com/Motherboard/Z690I-AORUS-ULTRA-LITE-DDR4-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "Z690I AORUS ULTRA LITE DDR4"
+    },
+    "Z690I A ULTRA PLUS D4": {
+      "bios": "F34",
+      "date": "2026-09-29",
+      "url": "https://www.gigabyte.com/Motherboard/Z690I-AORUS-ULTRA-PLUS-DDR4-rev-10/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "Z690I AORUS ULTRA PLUS DDR4"
+    },
     "Z690I AORUS ULTRA": {
       "bios": "F34",
       "date": "2026-09-29",
@@ -15111,6 +17529,13 @@
       "date": "2025-10-30",
       "url": "https://www.asrock.com/mb/Intel/Z690M-ITXax/BIOS.html",
       "vendor": "asrock"
+    },
+    "Z790 A PRO X WIFI7": {
+      "bios": "F9",
+      "date": "2026-09-29",
+      "url": "https://www.gigabyte.com/Motherboard/Z790-AORUS-PRO-X-WIFI7/support#Support-Bios",
+      "vendor": "gigabyte",
+      "sameAs": "Z790 AORUS PRO X WIFI7"
     },
     "Z790 AERO G": {
       "bios": "F17",
@@ -16066,7 +18491,7 @@
       "url": "https://downloads.dell.com/FOLDER06279499M/1/1440_A07.EXE"
     },
     "02D8": {
-      "bios": "A03",
+      "bios": "1.3.0",
       "date": "2020-06-12",
       "url": "https://downloads.dell.com/FOLDER06313549M/1/LR_130.EXE"
     },
@@ -16284,16 +18709,6 @@
       "bios": "A24",
       "date": "2020-08-05",
       "url": "https://downloads.dell.com/FOLDER04334751M/1/Latitude_E6420XFR_A24.exe"
-    },
-    "04ED": {
-      "bios": "MS",
-      "date": "2020-06-23",
-      "url": "https://downloads.dell.com/FOLDER06330947M/1/MS-A08.exe"
-    },
-    "04EE": {
-      "bios": "MS",
-      "date": "2020-06-23",
-      "url": "https://downloads.dell.com/FOLDER06330947M/1/MS-A08.exe"
     },
     "04F5": {
       "bios": "A14",
@@ -16870,21 +19285,6 @@
       "date": "2020-02-26",
       "url": "https://downloads.dell.com/FOLDER04847726M/1/3147A12.exe"
     },
-    "0654": {
-      "bios": "X35",
-      "date": "2021-07-20",
-      "url": "https://downloads.dell.com/FOLDER02629127M/1/3443A00.EXE"
-    },
-    "0655": {
-      "bios": "X35",
-      "date": "2021-07-20",
-      "url": "https://downloads.dell.com/FOLDER02629127M/1/3443A00.EXE"
-    },
-    "0656": {
-      "bios": "X35",
-      "date": "2021-07-20",
-      "url": "https://downloads.dell.com/FOLDER02629127M/1/3443A00.EXE"
-    },
     "0657": {
       "bios": "A07",
       "date": "2016-09-19",
@@ -16896,9 +19296,9 @@
       "url": "https://downloads.dell.com/FOLDER03910731M/1/3441A07.EXE"
     },
     "065E": {
-      "bios": "X35",
-      "date": "2021-07-27",
-      "url": "https://downloads.dell.com/FOLDER02629150M/1/3449A00.EXE"
+      "bios": "A14",
+      "date": "2020-09-22",
+      "url": "https://downloads.dell.com/FOLDER06558676M/1/3449A14.EXE"
     },
     "0665": {
       "bios": "A15",
@@ -17281,12 +19681,12 @@
       "url": "https://downloads.dell.com/FOLDER08625184M/1/Latitude_5175_Latitude_5179_1.15.0.exe"
     },
     "06E7": {
-      "bios": "A13",
+      "bios": "1.12.0",
       "date": "2020-01-03",
       "url": "https://downloads.dell.com/FOLDER05972501M/1/Venue_5855_5056_1.12.0.exe"
     },
     "06EA": {
-      "bios": "A13",
+      "bios": "1.12.0",
       "date": "2020-01-03",
       "url": "https://downloads.dell.com/FOLDER05972501M/1/Venue_5855_5056_1.12.0.exe"
     },
@@ -17496,9 +19896,9 @@
       "url": "https://downloads.dell.com/FOLDER04398923M/1/Inspiron_3555_1.0.9.EXE"
     },
     "0732": {
-      "bios": "A00",
-      "date": "2021-02-04",
-      "url": "https://downloads.dell.com/FOLDER03601865M/1/Vostro_3565_1.0.0.EXE"
+      "bios": "1.0.8",
+      "date": "2020-07-22",
+      "url": "https://downloads.dell.com/FOLDER04399004M/1/Vostro_3565_1.0.8.EXE"
     },
     "0738": {
       "bios": "2.53.0",
@@ -17581,9 +19981,9 @@
       "url": "https://downloads.dell.com/FOLDER06941374M/1/Inspiron_3064_3464_3264_AIO_2.10.1.exe"
     },
     "074D": {
-      "bios": "A05",
-      "date": "2020-08-25",
-      "url": "https://downloads.dell.com/FOLDER03881667M/1/Inspiron_3168_3167_1.0.7.EXE"
+      "bios": "2.3.0",
+      "date": "2019-12-22",
+      "url": "https://downloads.dell.com/FOLDER04799021M/1/Inspiron_3168_3167_2.3.0.EXE"
     },
     "074E": {
       "bios": "1.12.0",
@@ -23616,12 +26016,12 @@
       "url": "https://downloads.dell.com/FOLDER15090195M/1/Dell_Pro_PV15260_1.6.0_64.exe"
     },
     "0E53": {
-      "bios": "A06",
+      "bios": "1.6.0",
       "date": "2026-07-28",
       "url": "https://downloads.dell.com/FOLDER14788257M/1/Dell_XPS_13_DX13260_1.6.0.exe"
     },
     "0E54": {
-      "bios": "A06",
+      "bios": "1.6.0",
       "date": "2026-07-28",
       "url": "https://downloads.dell.com/FOLDER14788257M/1/Dell_XPS_13_DX13260_1.6.0.exe"
     },
@@ -23936,7 +26336,7 @@
       "url": "https://downloads.dell.com/FOLDER15293648M/1/Alienware_15_DA15260_1.6.0.exe"
     },
     "0EC9": {
-      "bios": "A03",
+      "bios": "1.3.0",
       "date": "2026-12-04",
       "url": "https://downloads.dell.com/FOLDER15237725M/1/Dell_14S_DS14270_1.3.0.exe"
     },
