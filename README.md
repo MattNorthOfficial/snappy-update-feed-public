@@ -184,19 +184,32 @@ fetched key alone can never move a machine's trust root.
   LTSC 2021 (build 19044) has no entry. It is not the retired `windows10`
   section, which stays gone.
 - `motherboards` is keyed by the clean marketing name, without the
-  "(MS-7E51)"-style suffix WMI appends, and holds the latest non-beta BIOS.
-  ASUS, Gigabyte and ASRock entries carry a `url` to the board's page on the
-  vendor's own site; MSI entries carry none. Where several board revisions
+  "(MS-7E51)"-style suffix WMI appends. `bios` is the newest release, or the
+  newest beta where the vendor lists nothing else. Where a beta of a later day
+  is out, `newestBios` and `newestDate` name it, so a consumer that wants the
+  newest BIOS of any kind reads `newestBios` first and `bios` where there is
+  none. ASUS, Gigabyte and ASRock entries carry a `url` to the board's page on
+  the vendor's own site; MSI entries carry none. Where several board revisions
   share one marketing name and their BIOS files differ, the entry is marked
-  `revisionAmbiguous`; consumers should withhold a verdict rather than send
-  every revision to one file. Where every revision page links the same BIOS
-  file, the entry is not ambiguous - its verdict and link apply to every
+  `revisionAmbiguous`; consumers should not send every revision to its file.
+  A flagged entry names no `newestBios`; a Gigabyte one can carry `revisions`
+  instead, one line for each file that is a revision's newest, a beta or not:
+  its version, date and page, then every version listed there as
+  `version=date`, newest first. Lines can share versions. The version a board
+  runs and the date of its BIOS mostly fit one line, whose first version is
+  then the board's newest; where they fit none, or several that give different
+  answers, consumers should withhold a verdict. Gigabyte takes versions off
+  these pages, so beside a line that fits, one that lacks the installed
+  version but has a gap for it, by the versions and dates on either side, or
+  that starts above it within a year of the build, has to give the same answer
+  too. A gap alone is no fit. Where every revision page has the same newest
+  BIOS file, the entry is not ambiguous - its verdict and link apply to every
   revision - and carries `revisionsShareBios: true`, the builder's record of
   that proof; consumers can ignore it. Some boards tell Windows another name
   than their page's (Gigabyte's GA-H110M-S2 is "H110M-S2-CF"), and such a
-  board is listed a second time under that name. The copy carries `sameAs`,
-  the name of the board it repeats, so a consumer that counts or lists boards
-  can leave it out.
+  board is listed a second time under that name.
+  The copy carries `sameAs`, the name of the board it repeats, so a consumer
+  that counts or lists boards can leave it out.
 - `motherboardConflicts` records models whose name is claimed by more than
   one vendor, with each vendor's answer kept separate.
 - `dell` is keyed by the 4-hex system id every Dell and Alienware reports as
@@ -284,9 +297,11 @@ releases are rare enough that this costs nothing in practice.
 Vendor sources swept on a schedule: AMD's and NVIDIA's driver releases, Intel
 driver branches, Microsoft's Windows release information, Dell's catalog
 index and per-model catalogs, and the BIOS listings of the four desktop board vendors. Values are
-taken from each vendor's own published pages or catalogs, with one exception:
+taken from each vendor's own published pages or catalogs, with two exceptions:
 `intel.chipsetInf` republishes a community-maintained table of Intel chipset
-INF versions, pinned to the commit `communitySources` names. Nothing else is
+INF versions, pinned to the commit `communitySources` names, and a BIOS date
+that Gigabyte's page has a year too early, by the number of the security hole
+its own note says the build closes, is put right. Nothing else is
 community-submitted, and nothing is inferred where a vendor is ambiguous.
 
 The scrapers that produce this data, and the signing key, live elsewhere. Only
