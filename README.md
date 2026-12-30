@@ -125,7 +125,7 @@ fetched key alone can never move a machine's trust root.
   "amd":           { "windows": { "current": {...}, "rdna1-2": {...}, "polaris-vega": {...} },
                      "chipset": { "revision": "...", "date": "...", "components": {...} } },
   "nvidia":        { "gameReady": "610.88", "url": "...", "download": "..." },
-  "intel":         { "chipset": {...}, "arc": {...}, "xe": {...},
+  "intel":         { "chipset": {...}, "arc": {...}, "xe": {...}, "gen7to10": {...},
                      "rst20": {...}, "rst21": {...}, "chipsetInf": {...} },
   "windowsBuilds": { "25H2": { "build": "...", "date": "...", "kb": "...",
                                "eosHome": "...", "eosEnterprise": "..." } },
@@ -154,9 +154,11 @@ fetched key alone can never move a machine's trust root.
   link. Where present it is `https://drivers.amd.com/drivers/` and AMD's
   name for the package, which names the branch's own `adrenalin` and ends in
   `.exe`, all in lower case.
-- `intel` holds the chipset INF utility and the two graphics-driver branches
-  Intel has maintained since its 2025 split: `arc` (Arc cards and Core Ultra
-  iGPUs) and `xe` (the legacy package for 11th-14th gen Iris Xe / UHD). Beside
+- `intel` holds the chipset INF utility and the three graphics-driver branches
+  Intel maintains: `arc` (Arc cards and Core Ultra iGPUs), `xe` (the legacy
+  package for 11th-14th gen Iris Xe / UHD) and `gen7to10` (7th-10th gen's own
+  package). `gen7to10` joined on 2026-12-30, so an older copy of the feed may
+  not have it: a consumer should take its absence as nothing known. Beside
   them are the two Rapid Storage branches, `rst20` (12th-15th gen) and `rst21`
   (Core Ultra Series 3), and `chipsetInf`, the per-device INF versions.
 - `windowsBuilds` maps each Windows 11 version to its latest *required*
@@ -218,9 +220,9 @@ fetched key alone can never move a machine's trust root.
   keeps its entry when no catalog lists it any more, unless the version in it
   is not one a Dell reports.
 - `url` and `download` are not the same kind of link in every section. On
-  `nvidia`, the five `intel` branches (`chipset`, `arc`, `xe`, `rst20`,
-  `rst21`) and every board entry that has one, `url` is the vendor's page.
-  `download`, found on `nvidia`, those five `intel` entries and, where AMD's
+  `nvidia`, the six `intel` branches (`chipset`, `arc`, `xe`, `gen7to10`,
+  `rst20`, `rst21`) and every board entry that has one, `url` is the vendor's page.
+  `download`, found on `nvidia`, those six `intel` entries and, where AMD's
   page gave one, the three `amd.windows` branches, is the installer file
   itself, so a client can offer it straight from the vendor's CDN. AMD's is
   the exception to that last part: its CDN serves a package only to a
