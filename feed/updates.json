@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-29T22:29:29Z",
+  "updated": "2026-12-30T01:42:51Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,21 +9,22 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-29T22:29:33Z",
-    "amd.chipset": "2026-12-29T22:29:34Z",
-    "windowsBuilds": "2026-12-29T22:29:37Z",
+    "amd.windows": "2026-12-30T01:42:53Z",
+    "amd.chipset": "2026-12-30T01:42:53Z",
+    "windowsBuilds": "2026-12-30T01:42:55Z",
     "motherboards.msi": "2026-12-29T20:40:57Z",
     "motherboards.gigabyte": "2026-12-29T20:40:57Z",
     "motherboards.asrock": "2026-12-29T20:40:57Z",
     "motherboards.asus": "2026-12-29T20:40:57Z",
     "dell": "2026-12-29T20:41:03Z",
-    "intel.chipset": "2026-12-29T22:29:51Z",
-    "intel.arc": "2026-12-29T22:29:51Z",
-    "intel.xe": "2026-12-29T22:29:51Z",
-    "intel.rst20": "2026-12-29T22:29:51Z",
-    "intel.rst21": "2026-12-29T22:29:51Z",
-    "intel.chipsetInf": "2026-12-29T22:29:51Z",
-    "nvidia": "2026-12-29T22:29:52Z"
+    "intel.chipset": "2026-12-30T01:43:18Z",
+    "intel.arc": "2026-12-30T01:43:18Z",
+    "intel.xe": "2026-12-30T01:43:18Z",
+    "intel.rst20": "2026-12-30T01:43:18Z",
+    "intel.rst21": "2026-12-30T01:43:18Z",
+    "intel.chipsetInf": "2026-12-30T01:43:18Z",
+    "nvidia": "2026-12-30T01:43:18Z",
+    "intel.gen7to10": "2026-12-30T01:43:18Z"
   },
   "amd": {
     "windows": {
@@ -32378,6 +32379,11 @@
       "version": "32.0.101.7095",
       "url": "https://www.intel.com/content/www/us/en/download/864990/intel-11th-14th-gen-processor-graphics-windows.html",
       "download": "https://downloadmirror.intel.com/934571/gfx_win_101.7095.exe"
+    },
+    "gen7to10": {
+      "version": "31.0.101.2146",
+      "url": "https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html",
+      "download": "https://downloadmirror.intel.com/935876/gfx_win_101.2146.exe"
     },
     "rst20": {
       "version": "20.2.6.1025.3",
