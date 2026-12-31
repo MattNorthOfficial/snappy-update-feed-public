@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "Compilation (c) 2026 Matt North. Facts belong to their vendors and are not claimed; the compilation is licensed. Reuse or redistribution needs permission: https://github.com/MattNorthOfficial/snappy-update-feed-public/blob/main/LICENSE.md",
-  "updated": "2026-12-30T17:56:33Z",
+  "updated": "2026-12-31T18:03:57Z",
   "communitySources": {
     "intelChipsetInf": {
       "repository": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -9,22 +9,22 @@
     }
   },
   "freshness": {
-    "amd.windows": "2026-12-30T17:56:34Z",
-    "amd.chipset": "2026-12-30T17:56:35Z",
-    "windowsBuilds": "2026-12-30T17:56:37Z",
-    "motherboards.msi": "2026-12-30T18:13:08Z",
-    "motherboards.gigabyte": "2026-12-30T18:13:08Z",
-    "motherboards.asrock": "2026-12-30T18:13:08Z",
-    "motherboards.asus": "2026-12-30T18:13:08Z",
-    "dell": "2026-12-30T18:13:16Z",
-    "intel.chipset": "2026-12-30T18:13:29Z",
-    "intel.arc": "2026-12-30T18:13:29Z",
-    "intel.xe": "2026-12-30T18:13:29Z",
-    "intel.rst20": "2026-12-30T18:13:29Z",
-    "intel.rst21": "2026-12-30T18:13:29Z",
-    "intel.chipsetInf": "2026-12-30T18:13:29Z",
-    "nvidia": "2026-12-30T18:13:30Z",
-    "intel.gen7to10": "2026-12-30T18:13:29Z"
+    "amd.windows": "2026-12-31T18:03:59Z",
+    "amd.chipset": "2026-12-31T18:03:59Z",
+    "windowsBuilds": "2026-12-31T18:04:02Z",
+    "motherboards.msi": "2026-12-31T18:20:27Z",
+    "motherboards.gigabyte": "2026-12-31T18:20:27Z",
+    "motherboards.asrock": "2026-12-31T18:20:27Z",
+    "motherboards.asus": "2026-12-31T18:20:27Z",
+    "dell": "2026-12-31T18:23:00Z",
+    "intel.chipset": "2026-12-31T18:23:13Z",
+    "intel.arc": "2026-12-31T18:23:13Z",
+    "intel.xe": "2026-12-31T18:23:13Z",
+    "intel.rst20": "2026-12-31T18:23:13Z",
+    "intel.rst21": "2026-12-31T18:23:13Z",
+    "intel.chipsetInf": "2026-12-31T18:23:13Z",
+    "nvidia": "2026-12-31T18:23:13Z",
+    "intel.gen7to10": "2026-12-31T18:23:13Z"
   },
   "amd": {
     "windows": {
@@ -127,8 +127,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320-DS3-rev-1x/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320-DS3"
     },
@@ -136,8 +136,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320-DS3-rev-1x/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320-DS3"
     },
@@ -166,16 +166,16 @@
       "bios": "F5",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A320M-HD3-rev-10/support#Support-Bios",
-      "newestBios": "F6a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F6f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "A320M HD3-CF": {
       "bios": "F5",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A320M-HD3-rev-10/support#Support-Bios",
-      "newestBios": "F6a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F6f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "A320M HD3"
     },
@@ -268,8 +268,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-D2P-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320M-D2P"
     },
@@ -277,8 +277,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-D2P-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320M-D2P"
     },
@@ -292,8 +292,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-DS2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320M-DS2"
     },
@@ -301,8 +301,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-DS2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320M-DS2"
     },
@@ -325,9 +325,9 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-1x/support#Support-Bios",
       "revisions": [
-        "F59a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-1x/support#Support-Bios F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43c=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F2=2018-12-26 F1=2018-09-05",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-20/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
-        "F8a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-3x/support#Support-Bios F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
+        "F59f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-1x/support#Support-Bios F59f=2026-12-23 F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43c=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F2=2018-12-26 F1=2018-09-05",
+        "FGf 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-20/support#Support-Bios FGf=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
+        "F8f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-3x/support#Support-Bios F8f=2026-12-23 F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte",
@@ -337,8 +337,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-HD2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320M-HD2"
     },
@@ -346,8 +346,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-HD2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320M-HD2"
     },
@@ -384,9 +384,9 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios",
       "revisions": [
-        "F59a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43d=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F24=2018-12-26 F23=2018-08-08 F22=2018-03-16 F21=2018-02-12 F20=2018-02-08 F10=2017-12-05 F1=2017-11-08",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-20/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
-        "F8a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-3x/support#Support-Bios F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
+        "F59f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios F59f=2026-12-23 F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43d=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F24=2018-12-26 F23=2018-08-08 F22=2018-03-16 F21=2018-02-12 F20=2018-02-08 F10=2017-12-05 F1=2017-11-08",
+        "FGf 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-20/support#Support-Bios FGf=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
+        "F8f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-3x/support#Support-Bios F8f=2026-12-23 F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte",
@@ -396,8 +396,8 @@
       "bios": "F57",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-S2H-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F58a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F58f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320M-S2H V2"
     },
@@ -405,8 +405,8 @@
       "bios": "F57",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-S2H-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F58a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F58f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320M-S2H V2"
     },
@@ -415,9 +415,9 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios",
       "revisions": [
-        "F59a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43d=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F24=2018-12-26 F23=2018-08-08 F22=2018-03-16 F21=2018-02-12 F20=2018-02-08 F10=2017-12-05 F1=2017-11-08",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-20/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
-        "F8a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-3x/support#Support-Bios F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
+        "F59f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios F59f=2026-12-23 F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43d=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F24=2018-12-26 F23=2018-08-08 F22=2018-03-16 F21=2018-02-12 F20=2018-02-08 F10=2017-12-05 F1=2017-11-08",
+        "FGf 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-20/support#Support-Bios FGf=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
+        "F8f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-3x/support#Support-Bios F8f=2026-12-23 F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte",
@@ -427,8 +427,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320MA-M2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320MA-M.2"
     },
@@ -436,8 +436,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320MA-M2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "GA-A320MA-M.2"
     },
@@ -445,8 +445,8 @@
       "bios": "F21",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A520-AORUS-ELITE-rev-12/support#Support-Bios",
-      "newestBios": "F22a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F22e",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -454,8 +454,8 @@
       "bios": "F22",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A520I-AC-rev-1x/support#Support-Bios",
-      "newestBios": "F23a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F23e",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -472,24 +472,24 @@
       "bios": "F17",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A520M-AORUS-ELITE-rev-1x/support#Support-Bios",
-      "newestBios": "F18a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F18e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "A520M DS3H": {
       "bios": "F20",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A520M-DS3H-rev-1x/support#Support-Bios",
-      "newestBios": "F21a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F21e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "A520M DS3H AC": {
       "bios": "F22",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A520M-DS3H-AC-rev-1x/support#Support-Bios",
-      "newestBios": "F23a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F23e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "A520M DS3H V2": {
@@ -497,9 +497,9 @@
       "date": "2026-04-22",
       "url": "https://www.gigabyte.com/Motherboard/A520M-DS3H-V2-rev-12/support#Support-Bios",
       "revisions": [
-        "F2 2026-04-22 https://www.gigabyte.com/Motherboard/A520M-DS3H-V2-rev-12/support#Support-Bios F2=2026-04-22",
-        "F7a 2026-04-14 https://www.gigabyte.com/Motherboard/A520M-DS3H-V2-rev-10/support#Support-Bios F7a=2026-04-14 F6=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-25 F2=2023-06-12 F1=2023-03-01",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/A520M-DS3H-V2-rev-11/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-25 FB=2023-06-09 FA=2023-04-19"
+        "F7f 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-DS3H-V2-rev-10/support#Support-Bios F7f=2026-12-23 F7a=2026-04-14 F6=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-25 F2=2023-06-12 F1=2023-03-01",
+        "FGe 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-DS3H-V2-rev-11/support#Support-Bios FGe=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-25 FB=2023-06-09 FA=2023-04-19",
+        "F3d 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-DS3H-V2-rev-12/support#Support-Bios F3d=2026-12-23 F2=2026-04-22"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -509,9 +509,9 @@
       "date": "2026-11-05",
       "url": "https://www.gigabyte.com/Motherboard/A520M-DS3H-WIFI6E-rev-13/support#Support-Bios",
       "revisions": [
-        "F1 2026-11-05 https://www.gigabyte.com/Motherboard/A520M-DS3H-WIFI6E-rev-13/support#Support-Bios F1=2026-11-05",
-        "FA2 2026-04-22 https://www.gigabyte.com/Motherboard/A520M-DS3H-WIFI6E-rev-12/support#Support-Bios FA2=2026-04-22",
-        "F2a 2026-04-14 https://www.gigabyte.com/Motherboard/A520M-DS3H-WIFI6E-rev-10/support#Support-Bios F2a=2026-04-14 F1=2026-02-13"
+        "F2e 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-DS3H-WIFI6E-rev-10/support#Support-Bios F2e=2026-12-23 F2a=2026-04-14 F1=2026-02-13",
+        "FA3d 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-DS3H-WIFI6E-rev-12/support#Support-Bios FA3d=2026-12-23 FA2=2026-04-22",
+        "F2b 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-DS3H-WIFI6E-rev-13/support#Support-Bios F2b=2026-12-23 F1=2026-11-05"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -520,8 +520,8 @@
       "bios": "F19",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A520M-H-rev-1x/support#Support-Bios",
-      "newestBios": "F20a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F20e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "A520M H ARGB": {
@@ -529,8 +529,8 @@
       "date": "2026-04-21",
       "url": "https://www.gigabyte.com/Motherboard/A520M-H-ARGB-rev-11/support#Support-Bios",
       "revisions": [
-        "FA1 2026-04-21 https://www.gigabyte.com/Motherboard/A520M-H-ARGB-rev-11/support#Support-Bios FA1=2026-04-21",
-        "F2a 2026-04-14 https://www.gigabyte.com/Motherboard/A520M-H-ARGB-rev-10/support#Support-Bios F2a=2026-04-14 F1=2025-12-05"
+        "F2e 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-H-ARGB-rev-10/support#Support-Bios F2e=2026-12-23 F2a=2026-04-14 F1=2025-12-05",
+        "FA2d 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-H-ARGB-rev-11/support#Support-Bios FA2d=2026-12-23 FA1=2026-04-21"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -539,8 +539,8 @@
       "bios": "F6",
       "date": "2025-10-28",
       "url": "https://www.gigabyte.com/Motherboard/A520M-K-rev-10/support#Support-Bios",
-      "newestBios": "F7a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F7e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "A520M K V2": {
@@ -548,9 +548,9 @@
       "date": "2026-03-04",
       "url": "https://www.gigabyte.com/Motherboard/A520M-K-V2-rev-12/support#Support-Bios",
       "revisions": [
-        "F7a 2026-04-14 https://www.gigabyte.com/Motherboard/A520M-K-V2-rev-10/support#Support-Bios F7a=2026-04-14 F6=2025-10-29 F5h=2025-03-11 F5e=2024-09-02 F5c=2024-07-11 F4=2024-03-25 F2=2023-06-12 F1=2022-12-29",
-        "FFa 2026-04-14 https://www.gigabyte.com/Motherboard/A520M-K-V2-rev-11/support#Support-Bios FFa=2026-04-14 FE=2025-10-29 FDg=2025-03-11 FDd=2024-09-02 FDb=2024-07-11 FC=2024-03-25 FA=2023-08-17",
-        "F1 2026-03-05 https://www.gigabyte.com/Motherboard/A520M-K-V2-rev-12/support#Support-Bios F1=2026-03-05"
+        "F7e 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-K-V2-rev-10/support#Support-Bios F7e=2026-12-23 F7a=2026-04-14 F6=2025-10-29 F5h=2025-03-11 F5e=2024-09-02 F5c=2024-07-11 F4=2024-03-25 F2=2023-06-12 F1=2022-12-29",
+        "FFf 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-K-V2-rev-11/support#Support-Bios FFf=2026-12-23 FFa=2026-04-14 FE=2025-10-29 FDg=2025-03-11 FDd=2024-09-02 FDb=2024-07-11 FC=2024-03-25 FA=2023-08-17",
+        "F2f 2026-12-23 https://www.gigabyte.com/Motherboard/A520M-K-V2-rev-12/support#Support-Bios F2f=2026-12-23 F1=2026-03-05"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -597,14 +597,16 @@
       "bios": "F20",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/A520M-S2H-rev-1x/support#Support-Bios",
-      "newestBios": "F21b",
-      "newestDate": "2026-04-14",
+      "newestBios": "F21f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "A520M S2HP": {
       "bios": "F2",
       "date": "2026-05-25",
       "url": "https://www.gigabyte.com/Motherboard/A520M-S2HP/support#Support-Bios",
+      "newestBios": "F3d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "A520M-A PRO": {
@@ -1988,24 +1990,24 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-ELITE-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450 AORUS Elite V2": {
       "bios": "F68",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-Elite-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F69a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F69e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450 AORUS Elite V2-CF": {
       "bios": "F68",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-Elite-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F69a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F69e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450 AORUS Elite V2"
     },
@@ -2013,8 +2015,8 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-ELITE-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450 AORUS ELITE"
     },
@@ -2022,16 +2024,16 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-M-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450 AORUS M-CF": {
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-M-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450 AORUS M"
     },
@@ -2039,24 +2041,24 @@
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-PRO-rev-10/support#Support-Bios",
-      "newestBios": "F67a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F67e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450 AORUS PRO WIFI": {
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-PRO-WIFI-rev-1x/support#Support-Bios",
-      "newestBios": "F67a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F67e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450 AORUS PRO WIFI-CF": {
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-PRO-WIFI-rev-1x/support#Support-Bios",
-      "newestBios": "F67a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F67e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450 AORUS PRO WIFI"
     },
@@ -2064,8 +2066,8 @@
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-AORUS-PRO-rev-10/support#Support-Bios",
-      "newestBios": "F67a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F67e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450 AORUS PRO"
     },
@@ -2100,16 +2102,16 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-Gaming-X-rev-1x/support#Support-Bios",
-      "newestBios": "F68c",
-      "newestDate": "2026-08-18",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450 Gaming X-CF": {
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-Gaming-X-rev-1x/support#Support-Bios",
-      "newestBios": "F68c",
-      "newestDate": "2026-08-18",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450 Gaming X"
     },
@@ -2126,16 +2128,16 @@
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-I-AORUS-PRO-WIFI-rev-10/support#Support-Bios",
-      "newestBios": "F67a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F67e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450 I AORUS PRO WIFI-CF": {
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450-I-AORUS-PRO-WIFI-rev-10/support#Support-Bios",
-      "newestBios": "F67a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F67e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450 I AORUS PRO WIFI"
     },
@@ -2198,16 +2200,16 @@
       "bios": "F68",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-AORUS-ELITE-rev-1x/support#Support-Bios",
-      "newestBios": "F69a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F69e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M AORUS ELITE-CF": {
       "bios": "F68",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-AORUS-ELITE-rev-1x/support#Support-Bios",
-      "newestBios": "F69a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F69e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M AORUS ELITE"
     },
@@ -2235,18 +2237,24 @@
       "bios": "F1",
       "date": "2026-07-28",
       "url": "https://www.gigabyte.com/Motherboard/B450M-D3HP/support#Support-Bios",
+      "newestBios": "F2c",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M D3HP WIFI6E": {
       "bios": "F1",
       "date": "2026-07-31",
       "url": "https://www.gigabyte.com/Motherboard/B450M-D3HP-WIFI6E/support#Support-Bios",
+      "newestBios": "F2c",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M D3HP WIFI6E-CF": {
       "bios": "F1",
       "date": "2026-07-31",
       "url": "https://www.gigabyte.com/Motherboard/B450M-D3HP-WIFI6E/support#Support-Bios",
+      "newestBios": "F2c",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M D3HP WIFI6E"
     },
@@ -2254,6 +2262,8 @@
       "bios": "F1",
       "date": "2026-07-28",
       "url": "https://www.gigabyte.com/Motherboard/B450M-D3HP/support#Support-Bios",
+      "newestBios": "F2c",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M D3HP"
     },
@@ -2261,24 +2271,24 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M DS3H V2": {
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M DS3H V2-CF": {
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M DS3H V2"
     },
@@ -2286,16 +2296,16 @@
       "bios": "F3",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-V3-rev-15/support#Support-Bios",
-      "newestBios": "F4a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F4e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M DS3H V3-CF": {
       "bios": "F3",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-V3-rev-15/support#Support-Bios",
-      "newestBios": "F4a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F4e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M DS3H V3"
     },
@@ -2304,9 +2314,9 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-10-11-12-13/support#Support-Bios",
       "revisions": [
-        "F70a 2026-04-14 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-10-11-12-13/support#Support-Bios F70a=2026-04-14 F69=2025-10-29 F68g=2025-03-11 F68d=2024-09-02 F68b=2024-07-11 F67=2024-03-22 F65=2023-06-12 F64=2022-11-07 F64a=2022-02-17 F63=2022-02-09 F62=2021-07-22 F61=2021-03-12 F51=2020-08-03 F50=2019-11-27 F41=2019-07-22 F40=2019-05-16 F32=2019-05-06 F31=2019-04-15 F30=2019-03-29 F1=2019-03-11",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-14/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-22 FB=2023-06-12 FA=2023-04-14",
-        "F6a 2026-04-14 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-15/support#Support-Bios F6a=2026-04-14 F5=2025-10-29 F4g=2025-03-11 F4d=2024-09-02 F4b=2024-07-11 F3=2024-03-22 F1=2023-08-18"
+        "F70e 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-10-11-12-13/support#Support-Bios F70e=2026-12-23 F70a=2026-04-14 F69=2025-10-29 F68g=2025-03-11 F68d=2024-09-02 F68b=2024-07-11 F67=2024-03-22 F65=2023-06-12 F64=2022-11-07 F64a=2022-02-17 F63=2022-02-09 F62=2021-07-22 F61=2021-03-12 F51=2020-08-03 F50=2019-11-27 F41=2019-07-22 F40=2019-05-16 F32=2019-05-06 F31=2019-04-15 F30=2019-03-29 F1=2019-03-11",
+        "FGe 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-14/support#Support-Bios FGe=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-22 FB=2023-06-12 FA=2023-04-14",
+        "F6e 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-15/support#Support-Bios F6e=2026-12-23 F6a=2026-04-14 F5=2025-10-29 F4g=2025-03-11 F4d=2024-09-02 F4b=2024-07-11 F3=2024-03-22 F1=2023-08-18"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -2316,9 +2326,9 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-10-11-12-13/support#Support-Bios",
       "revisions": [
-        "F70a 2026-04-14 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-10-11-12-13/support#Support-Bios F70a=2026-04-14 F69=2025-10-29 F68g=2025-03-11 F68d=2024-09-02 F68b=2024-07-11 F67=2024-03-22 F65=2023-06-12 F64=2022-11-07 F64a=2022-02-17 F63=2022-02-09 F62=2021-07-22 F61=2021-03-12 F51=2020-08-03 F50=2019-11-27 F41=2019-07-22 F40=2019-05-16 F32=2019-05-06 F31=2019-04-15 F30=2019-03-29 F1=2019-03-11",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-14/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-22 FB=2023-06-12 FA=2023-04-14",
-        "F6a 2026-04-14 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-15/support#Support-Bios F6a=2026-04-14 F5=2025-10-29 F4g=2025-03-11 F4d=2024-09-02 F4b=2024-07-11 F3=2024-03-22 F1=2023-08-18"
+        "F70e 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-10-11-12-13/support#Support-Bios F70e=2026-12-23 F70a=2026-04-14 F69=2025-10-29 F68g=2025-03-11 F68d=2024-09-02 F68b=2024-07-11 F67=2024-03-22 F65=2023-06-12 F64=2022-11-07 F64a=2022-02-17 F63=2022-02-09 F62=2021-07-22 F61=2021-03-12 F51=2020-08-03 F50=2019-11-27 F41=2019-07-22 F40=2019-05-16 F32=2019-05-06 F31=2019-04-15 F30=2019-03-29 F1=2019-03-11",
+        "FGe 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-14/support#Support-Bios FGe=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-22 FB=2023-06-12 FA=2023-04-14",
+        "F6e 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-DS3H-WIFI-rev-15/support#Support-Bios F6e=2026-12-23 F6a=2026-04-14 F5=2025-10-29 F4g=2025-03-11 F4d=2024-09-02 F4b=2024-07-11 F3=2024-03-22 F1=2023-08-18"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte",
@@ -2328,8 +2338,8 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-DS3H-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M DS3H"
     },
@@ -2337,8 +2347,8 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-GAMING-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M GAMING PLUS": {
@@ -2350,8 +2360,8 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-GAMING-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M GAMING"
     },
@@ -2359,20 +2369,24 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-H-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M H ARGB": {
       "bios": "F2",
       "date": "2026-07-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-H-ARGB/support#Support-Bios",
+      "newestBios": "F3c",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M H ARGB-CF": {
       "bios": "F2",
       "date": "2026-07-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-H-ARGB/support#Support-Bios",
+      "newestBios": "F3c",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M H ARGB"
     },
@@ -2380,8 +2394,8 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-H-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M H"
     },
@@ -2390,8 +2404,8 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-K-rev-10/support#Support-Bios",
       "revisions": [
-        "F7c 2026-08-18 https://www.gigabyte.com/Motherboard/B450M-K-rev-10/support#Support-Bios F7c=2026-08-18 F7a=2026-04-14 F6=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-22 F2=2023-06-12 F1=2022-09-06",
-        "FFc 2026-08-18 https://www.gigabyte.com/Motherboard/B450M-K-rev-20/support#Support-Bios FFc=2026-08-18 FFa=2026-04-14 FE=2025-10-29 FDg=2025-03-11 FDd=2024-09-02 FDb=2024-07-11 FC=2024-03-22 FA=2023-09-22"
+        "F7e 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-K-rev-10/support#Support-Bios F7e=2026-12-23 F7c=2026-08-18 F7a=2026-04-14 F6=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-22 F2=2023-06-12 F1=2022-09-06",
+        "FFe 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-K-rev-20/support#Support-Bios FFe=2026-12-23 FFc=2026-08-18 FFa=2026-04-14 FE=2025-10-29 FDg=2025-03-11 FDd=2024-09-02 FDb=2024-07-11 FC=2024-03-22 FA=2023-09-22"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -2401,8 +2415,8 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-K-rev-10/support#Support-Bios",
       "revisions": [
-        "F7c 2026-08-18 https://www.gigabyte.com/Motherboard/B450M-K-rev-10/support#Support-Bios F7c=2026-08-18 F7a=2026-04-14 F6=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-22 F2=2023-06-12 F1=2022-09-06",
-        "FFc 2026-08-18 https://www.gigabyte.com/Motherboard/B450M-K-rev-20/support#Support-Bios FFc=2026-08-18 FFa=2026-04-14 FE=2025-10-29 FDg=2025-03-11 FDd=2024-09-02 FDb=2024-07-11 FC=2024-03-22 FA=2023-09-22"
+        "F7e 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-K-rev-10/support#Support-Bios F7e=2026-12-23 F7c=2026-08-18 F7a=2026-04-14 F6=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-22 F2=2023-06-12 F1=2022-09-06",
+        "FFe 2026-12-23 https://www.gigabyte.com/Motherboard/B450M-K-rev-20/support#Support-Bios FFe=2026-12-23 FFc=2026-08-18 FFa=2026-04-14 FE=2025-10-29 FDg=2025-03-11 FDd=2024-09-02 FDb=2024-07-11 FC=2024-03-22 FA=2023-09-22"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte",
@@ -2494,24 +2508,24 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-S2H-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M S2H V2": {
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-S2H-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F67a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F67e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B450M S2H V2-CF": {
       "bios": "F66",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-S2H-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F67a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F67e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M S2H V2"
     },
@@ -2519,8 +2533,8 @@
       "bios": "F67",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B450M-S2H-rev-1x/support#Support-Bios",
-      "newestBios": "F68a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F68e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "B450M S2H"
     },
@@ -2760,16 +2774,16 @@
       "bios": "F19",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-rev-10/support#Support-Bios",
-      "newestBios": "F20a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F20e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 AORUS ELITE AX": {
       "bios": "F20",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-rev-10/support#Support-Bios",
-      "newestBios": "F21a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F21e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 AORUS ELITE AX V2": {
@@ -2777,9 +2791,9 @@
       "date": "2026-06-23",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-V2-rev-17/support#Support-Bios",
       "revisions": [
-        "F1 2026-06-23 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-V2-rev-17/support#Support-Bios F1=2026-06-23",
-        "F21a 2026-04-14 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-V2-rev-10/support#Support-Bios F21a=2026-04-14 F20=2025-10-29 F19g=2025-03-11 F19d=2024-09-02 F19b=2024-07-11 F18=2024-03-27 F17c=2023-03-23 F16=2023-01-13 F16a=2022-02-16 F15=2022-01-13 F14=2021-11-01 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F3=2020-08-20 F2=2020-08-07",
-        "FIb 2026-04-14 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-V2-rev-12-13/support#Support-Bios FIb=2026-04-14 FH=2025-10-29 FGg=2025-03-11 FGd=2024-09-02 FGb=2024-07-11 FF=2024-03-27 FD=2023-06-12 FC=2023-03-27 FB=2022-11-15"
+        "F21e 2026-12-23 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-V2-rev-10/support#Support-Bios F21e=2026-12-23 F21a=2026-04-14 F20=2025-10-29 F19g=2025-03-11 F19d=2024-09-02 F19b=2024-07-11 F18=2024-03-27 F17c=2023-03-23 F16=2023-01-13 F16a=2022-02-16 F15=2022-01-13 F14=2021-11-01 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F3=2020-08-20 F2=2020-08-07",
+        "FIf 2026-12-23 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-V2-rev-12-13/support#Support-Bios FIf=2026-12-23 FIb=2026-04-14 FH=2025-10-29 FGg=2025-03-11 FGd=2024-09-02 FGb=2024-07-11 FF=2024-03-27 FD=2023-06-12 FC=2023-03-27 FB=2022-11-15",
+        "F2d 2026-12-23 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-V2-rev-17/support#Support-Bios F2d=2026-12-23 F1=2026-06-23"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -2788,8 +2802,8 @@
       "bios": "F2",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-AX-V3-rev-15/support#Support-Bios",
-      "newestBios": "F3a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F3e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 AORUS ELITE V2": {
@@ -2797,8 +2811,8 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-V2-rev-10-11/support#Support-Bios",
       "revisions": [
-        "F20a 2026-04-14 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-V2-rev-10-11/support#Support-Bios F20a=2026-04-14 F19=2025-10-29 F18g=2025-03-11 F18d=2024-09-02 F18b=2024-07-11 F17=2024-03-27 F16c=2023-03-23 F15=2023-01-13 F15d=2022-07-20 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F2=2020-08-20 F1=2020-08-07",
-        "FIb 2026-04-14 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-V2-rev-12/support#Support-Bios FIb=2026-04-14 FH=2025-10-29 FGg=2025-03-11 FGd=2024-09-02 FGb=2024-07-11 FF=2024-03-27 FD=2023-06-12 FC=2023-03-27 FB=2022-11-15"
+        "F20e 2026-12-23 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-V2-rev-10-11/support#Support-Bios F20e=2026-12-23 F20a=2026-04-14 F19=2025-10-29 F18g=2025-03-11 F18d=2024-09-02 F18b=2024-07-11 F17=2024-03-27 F16c=2023-03-23 F15=2023-01-13 F15d=2022-07-20 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F2=2020-08-20 F1=2020-08-07",
+        "FIf 2026-12-23 https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-V2-rev-12/support#Support-Bios FIf=2026-12-23 FIb=2026-04-14 FH=2025-10-29 FGg=2025-03-11 FGd=2024-09-02 FGb=2024-07-11 FF=2024-03-27 FD=2023-06-12 FC=2023-03-27 FB=2022-11-15"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -2807,38 +2821,40 @@
       "bios": "F1",
       "date": "2026-06-24",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-ELITE-WIFI7/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 AORUS MASTER": {
       "bios": "F18",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-MASTER-rev-10/support#Support-Bios",
-      "newestBios": "F19a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F19e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 AORUS PRO": {
       "bios": "F18",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-PRO-rev-10/support#Support-Bios",
-      "newestBios": "F19a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F19e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 AORUS PRO AC": {
       "bios": "F18",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-PRO-AC-rev-1x/support#Support-Bios",
-      "newestBios": "F19a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F19e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 AORUS PRO AX": {
       "bios": "F19",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-PRO-AX-rev-11/support#Support-Bios",
-      "newestBios": "F20a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F20e",
+      "newestDate": "2026-12-30",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -2846,24 +2862,24 @@
       "bios": "F18",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-AORUS-PRO-V2-rev-10/support#Support-Bios",
-      "newestBios": "F19a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F19e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 EAGLE": {
       "bios": "F3",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-EAGLE/support#Support-Bios",
-      "newestBios": "F4a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F4e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 EAGLE WIFI6": {
       "bios": "F3",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-EAGLE-WIFI6/support#Support-Bios",
-      "newestBios": "F4a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F4e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 Extreme4": {
@@ -2896,8 +2912,8 @@
       "bios": "F18",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-GAMING-X-rev-10/support#Support-Bios",
-      "newestBios": "F19a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F19e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 GAMING X V2": {
@@ -2905,8 +2921,8 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-GAMING-X-V2-rev-10-11-12/support#Support-Bios",
       "revisions": [
-        "F21a 2026-04-14 https://www.gigabyte.com/Motherboard/B550-GAMING-X-V2-rev-10-11-12/support#Support-Bios F21a=2026-04-14 F20=2025-10-29 F19=2025-10-01 F19g=2025-03-11 F19d=2024-09-02 F19b=2024-07-11 F18=2024-03-27 F16=2023-06-12 F15=2022-09-23 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F2=2020-08-20 F1=2020-08-11",
-        "FHa 2026-04-14 https://www.gigabyte.com/Motherboard/B550-GAMING-X-V2-rev-13/support#Support-Bios FHa=2026-04-14 FG=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2022-11-14"
+        "F21e 2026-12-23 https://www.gigabyte.com/Motherboard/B550-GAMING-X-V2-rev-10-11-12/support#Support-Bios F21e=2026-12-23 F21a=2026-04-14 F20=2025-10-29 F19=2025-10-01 F19g=2025-03-11 F19d=2024-09-02 F19b=2024-07-11 F18=2024-03-27 F16=2023-06-12 F15=2022-09-23 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F2=2020-08-20 F1=2020-08-11",
+        "FHe 2026-12-23 https://www.gigabyte.com/Motherboard/B550-GAMING-X-V2-rev-13/support#Support-Bios FHe=2026-12-23 FHa=2026-04-14 FG=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2022-11-14"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -2976,7 +2992,7 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-UD-AC-rev-12/support#Support-Bios",
       "revisions": [
-        "FHa 2026-04-14 https://www.gigabyte.com/Motherboard/B550-UD-AC-rev-12/support#Support-Bios FHa=2026-04-14 FG=2025-10-29 FGg=2025-03-11 FGd=2024-09-05 FGb=2024-07-11 FF=2024-03-27 FD=2023-06-12 FC=2023-03-24 FB=2022-12-15",
+        "FHe 2026-12-23 https://www.gigabyte.com/Motherboard/B550-UD-AC-rev-12/support#Support-Bios FHe=2026-12-23 FHa=2026-04-14 FG=2025-10-29 FGg=2025-03-11 FGd=2024-09-05 FGb=2024-07-11 FF=2024-03-27 FD=2023-06-12 FC=2023-03-24 FB=2022-12-15",
         "F5h 2025-09-04 https://www.gigabyte.com/Motherboard/B550-UD-AC-rev-10-11/support#Support-Bios F5h=2025-09-04 F5f=2025-06-24 F5c=2023-02-21 F4=2022-09-23 F3=2022-01-26 F2=2021-07-15 F1=2021-05-14"
       ],
       "revisionAmbiguous": true,
@@ -2986,46 +3002,56 @@
       "bios": "F1",
       "date": "2026-04-17",
       "url": "https://www.gigabyte.com/Motherboard/B550-UD-WIFI6E-rev-12/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 VISION D": {
       "bios": "F18",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-VISION-D-rev-10/support#Support-Bios",
-      "newestBios": "F19b",
-      "newestDate": "2026-07-01",
+      "newestBios": "F19f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 VISION D-P": {
       "bios": "F18",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550-VISION-D-P-rev-1x/support#Support-Bios",
-      "newestBios": "F19b",
-      "newestDate": "2026-07-01",
+      "newestBios": "F19f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 X EAGLE": {
       "bios": "F1",
       "date": "2026-07-06",
       "url": "https://www.gigabyte.com/Motherboard/B550-X-EAGLE/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 X EAGLE WIFI6E": {
       "bios": "F1",
       "date": "2026-07-06",
       "url": "https://www.gigabyte.com/Motherboard/B550-X-EAGLE-WIFI6E/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 X GAMING": {
       "bios": "F1",
       "date": "2026-07-03",
       "url": "https://www.gigabyte.com/Motherboard/B550-X-GAMING-rev-1x/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550 X GAMING WIFI7": {
       "bios": "F1",
       "date": "2026-07-03",
       "url": "https://www.gigabyte.com/Motherboard/B550-X-GAMING-WIFI7-rev-1x/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550-A PRO": {
@@ -3043,8 +3069,8 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-10/support#Support-Bios",
       "revisions": [
-        "F22a 2026-04-14 https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-10/support#Support-Bios F22a=2026-04-14 F21=2025-10-29 F20g=2025-03-11 F20d=2024-09-02 F20b=2024-07-11 F19=2024-03-27 F17=2023-06-12 F16e=2022-07-20 F16b=2022-02-16 F15=2022-01-13 F14=2021-10-29 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F3=2020-08-20 F2=2020-07-10 F1=2020-05-20",
-        "FHa 2026-04-14 https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-12/support#Support-Bios FHa=2026-04-14 FG=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FB=2023-06-12 FA=2022-12-06"
+        "F22e 2026-12-23 https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-10/support#Support-Bios F22e=2026-12-23 F22a=2026-04-14 F21=2025-10-29 F20g=2025-03-11 F20d=2024-09-02 F20b=2024-07-11 F19=2024-03-27 F17=2023-06-12 F16e=2022-07-20 F16b=2022-02-16 F15=2022-01-13 F14=2021-10-29 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F3=2020-08-20 F2=2020-07-10 F1=2020-05-20",
+        "FHe 2026-12-23 https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-12/support#Support-Bios FHe=2026-12-23 FHa=2026-04-14 FG=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FB=2023-06-12 FA=2022-12-06"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3054,9 +3080,9 @@
       "date": "2026-09-11",
       "url": "https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-rev-15/support#Support-Bios",
       "revisions": [
-        "FA1 2026-09-11 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-rev-15/support#Support-Bios FA1=2026-09-11",
-        "F22b 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-rev-10-11-12/support#Support-Bios F22b=2026-04-14 F21=2025-10-29 F20g=2025-03-11 F20d=2024-09-02 F20b=2024-07-11 F19=2024-03-27 F17=2023-06-12 F16a=2022-11-03 F15=2022-08-16 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F3=2020-08-20 F2=2020-07-10 F1=2020-05-25",
-        "FHb 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-rev-13/support#Support-Bios FHb=2026-04-14 FG=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2022-11-18"
+        "F22f 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-rev-10-11-12/support#Support-Bios F22f=2026-12-23 F22b=2026-04-14 F21=2025-10-29 F20g=2025-03-11 F20d=2024-09-02 F20b=2024-07-11 F19=2024-03-27 F17=2023-06-12 F16a=2022-11-03 F15=2022-08-16 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F3=2020-08-20 F2=2020-07-10 F1=2020-05-25",
+        "FHf 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-rev-13/support#Support-Bios FHf=2026-12-23 FHb=2026-04-14 FG=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2022-11-18",
+        "FA2b 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-rev-15/support#Support-Bios FA2b=2026-12-23 FA1=2026-09-11"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3066,8 +3092,8 @@
       "date": "2026-09-11",
       "url": "https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-AX-rev-15/support#Support-Bios",
       "revisions": [
-        "FA1 2026-09-11 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-AX-rev-15/support#Support-Bios FA1=2026-09-11",
-        "F8b 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-AX-rev-13/support#Support-Bios F8b=2026-04-14 F7=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-27 F2=2023-06-12 F1=2023-03-08"
+        "F8f 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-AX-rev-13/support#Support-Bios F8f=2026-12-23 F8b=2026-04-14 F7=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-27 F2=2023-06-12 F1=2023-03-08",
+        "FA2b 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-AORUS-ELITE-AX-rev-15/support#Support-Bios FA2b=2026-12-23 FA1=2026-09-11"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3076,16 +3102,16 @@
       "bios": "F19",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550M-AORUS-PRO-rev-10/support#Support-Bios",
-      "newestBios": "F20a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F20e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550M AORUS PRO AX": {
       "bios": "F9",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550M-AORUS-PRO-AX-rev-11/support#Support-Bios",
-      "newestBios": "F10a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F10e",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -3094,8 +3120,8 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550M-AORUS-PRO-P-rev-10/support#Support-Bios",
       "revisions": [
-        "F20a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-AORUS-PRO-P-rev-10/support#Support-Bios F20a=2026-04-14 F19=2025-10-29 F19g=2025-03-11 F19d=2024-09-02 F19b=2024-07-11 F18=2024-03-27 F16=2023-06-12 F15d=2022-07-20 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F2=2020-08-20 F1=2020-08-05",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-AORUS-PRO-P-rev-11/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2023-04-06 FA=2022-11-29"
+        "F20e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-AORUS-PRO-P-rev-10/support#Support-Bios F20e=2026-12-23 F20a=2026-04-14 F19=2025-10-29 F19g=2025-03-11 F19d=2024-09-02 F19b=2024-07-11 F18=2024-03-27 F16=2023-06-12 F15d=2022-07-20 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F2=2020-08-20 F1=2020-08-05",
+        "FGe 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-AORUS-PRO-P-rev-11/support#Support-Bios FGe=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2023-04-06 FA=2022-11-29"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3105,8 +3131,8 @@
       "date": "2026-12-01",
       "url": "https://www.gigabyte.com/Motherboard/B550M-C-rev-11/support#Support-Bios",
       "revisions": [
-        "FA1 2026-12-01 https://www.gigabyte.com/Motherboard/B550M-C-rev-11/support#Support-Bios FA1=2026-12-01",
-        "F2 2026-08-27 https://www.gigabyte.com/Motherboard/B550M-C-rev-10/support#Support-Bios F2=2026-08-27"
+        "F3b 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-C-rev-10/support#Support-Bios F3b=2026-12-23 F2=2026-08-27",
+        "FA2a 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-C-rev-11/support#Support-Bios FA2a=2026-12-23 FA1=2026-12-01"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3116,10 +3142,10 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-17/support#Support-Bios",
       "revisions": [
-        "F21a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-10-11-12-13/support#Support-Bios F21a=2026-04-14 F20=2025-10-29 F20g=2025-03-11 F20d=2024-09-02 F20b=2024-07-11 F19=2024-03-27 F17=2023-06-12 F16a=2022-11-03 F15=2022-08-02 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F3=2020-08-20 F2=2020-07-10 F1=2020-05-14",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-14/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FFF=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2022-11-15",
-        "F6a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-15/support#Support-Bios F6a=2026-04-14 F5=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-27 F2=2023-06-12 F1=2022-12-22",
-        "FFa 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-17/support#Support-Bios FFa=2026-04-14 FE=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-27 FA=2023-04-26"
+        "F21e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-10-11-12-13/support#Support-Bios F21e=2026-12-23 F21a=2026-04-14 F20=2025-10-29 F20g=2025-03-11 F20d=2024-09-02 F20b=2024-07-11 F19=2024-03-27 F17=2023-06-12 F16a=2022-11-03 F15=2022-08-02 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F3=2020-08-20 F2=2020-07-10 F1=2020-05-14",
+        "FGe 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-14/support#Support-Bios FGe=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FFF=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2022-11-15",
+        "F6e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-15/support#Support-Bios F6e=2026-12-23 F6a=2026-04-14 F5=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-27 F2=2023-06-12 F1=2022-12-22",
+        "FFe 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-17/support#Support-Bios FFe=2026-12-23 FFa=2026-04-14 FE=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-27 FA=2023-04-26"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3129,10 +3155,10 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-10-11-12-13/support#Support-Bios",
       "revisions": [
-        "F21a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-10-11-12-13/support#Support-Bios F21a=2026-04-14 F20=2025-10-29 F20g=2025-03-11 F20d=2024-09-02 F20b=2024-07-11 F19=2024-03-27 F17=2023-06-12 F16a=2022-11-03 F15=2022-08-02 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F2=2020-08-20 F1=2020-08-18",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-14/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2022-11-15",
-        "F6a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-15-16/support#Support-Bios F6a=2026-04-14 F5=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-27 F2=2023-06-12 F1=2022-12-22",
-        "FFa 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-17/support#Support-Bios FFa=2026-04-14 FE=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-27 FB=2023-06-09 FA=2023-04-26"
+        "F21e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-10-11-12-13/support#Support-Bios F21e=2026-12-23 F21a=2026-04-14 F20=2025-10-29 F20g=2025-03-11 F20d=2024-09-02 F20b=2024-07-11 F19=2024-03-27 F17=2023-06-12 F16a=2022-11-03 F15=2022-08-02 F15a=2022-02-16 F14=2022-01-13 F13=2021-07-13 F12=2021-01-18 F10=2020-09-18 F2=2020-08-20 F1=2020-08-18",
+        "FGe 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-14/support#Support-Bios FGe=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-27 FC=2023-06-12 FB=2022-11-15",
+        "F6e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-15-16/support#Support-Bios F6e=2026-12-23 F6a=2026-04-14 F5=2025-10-29 F5g=2025-03-11 F5d=2024-09-02 F5b=2024-07-11 F4=2024-03-27 F2=2023-06-12 F1=2022-12-22",
+        "FFe 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-rev-17/support#Support-Bios FFe=2026-12-23 FFa=2026-04-14 FE=2025-10-29 FEg=2025-03-11 FEd=2024-09-02 FEb=2024-07-11 FD=2024-03-27 FB=2023-06-09 FA=2023-04-26"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3142,8 +3168,8 @@
       "date": "2026-07-01",
       "url": "https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-R2-rev-12/support#Support-Bios",
       "revisions": [
-        "FA1 2026-07-01 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-R2-rev-12/support#Support-Bios FA1=2026-07-01",
-        "F4a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-R2-rev-10/support#Support-Bios F4a=2026-04-14 F3=2025-10-29 F2b=2025-03-11 F1=2025-01-10"
+        "F4e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-R2-rev-10/support#Support-Bios F4e=2026-12-23 F4a=2026-04-14 F3=2025-10-29 F2b=2025-03-11 F1=2025-01-10",
+        "FA2d 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-AC-R2-rev-12/support#Support-Bios FA2d=2026-12-23 FA1=2026-07-01"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3153,8 +3179,8 @@
       "date": "2026-07-17",
       "url": "https://www.gigabyte.com/Motherboard/B550M-DS3H-R2-rev-12/support#Support-Bios",
       "revisions": [
-        "FA2a 2026-08-18 https://www.gigabyte.com/Motherboard/B550M-DS3H-R2-rev-12/support#Support-Bios FA2a=2026-08-18 FA1=2026-07-17",
-        "F4a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-DS3H-R2-rev-10/support#Support-Bios F4a=2026-04-14 F3=2025-10-29 F2b=2025-03-11 F1=2025-01-10"
+        "F4e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-R2-rev-10/support#Support-Bios F4e=2026-12-23 F4a=2026-04-14 F3=2025-10-29 F2b=2025-03-11 F1=2025-01-10",
+        "FA2c 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-DS3H-R2-rev-12/support#Support-Bios FA2c=2026-12-23 FA2a=2026-08-18 FA1=2026-07-17"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3163,8 +3189,8 @@
       "bios": "F19",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550M-GAMING-rev-1x/support#Support-Bios",
-      "newestBios": "F20a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F20e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550M GAMING PLUS WIFI6E": {
@@ -3181,6 +3207,8 @@
       "bios": "F1",
       "date": "2026-07-02",
       "url": "https://www.gigabyte.com/Motherboard/B550M-GAMING-X-rev-12/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550M GAMING X WIFI6": {
@@ -3188,8 +3216,8 @@
       "date": "2026-06-25",
       "url": "https://www.gigabyte.com/Motherboard/B550M-GAMING-X-WIFI6-rev-12/support#Support-Bios",
       "revisions": [
-        "FA1 2026-06-25 https://www.gigabyte.com/Motherboard/B550M-GAMING-X-WIFI6-rev-12/support#Support-Bios FA1=2026-06-25",
-        "F5a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-GAMING-X-WIFI6-rev-10-11/support#Support-Bios F5a=2026-04-14 F4=2025-10-29 F2b=2025-03-11 F1=2025-01-20"
+        "F5e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-GAMING-X-WIFI6-rev-10-11/support#Support-Bios F5e=2026-12-23 F5a=2026-04-14 F4=2025-10-29 F2b=2025-03-11 F1=2025-01-20",
+        "FA2d 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-GAMING-X-WIFI6-rev-12/support#Support-Bios FA2d=2026-12-23 FA1=2026-06-25"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3198,14 +3226,16 @@
       "bios": "F1",
       "date": "2026-09-14",
       "url": "https://www.gigabyte.com/Motherboard/B550M-GAMING-X-WIFI6E/support#Support-Bios",
+      "newestBios": "F2b",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550M H": {
       "bios": "F18",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550M-H-rev-10/support#Support-Bios",
-      "newestBios": "F19a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F19e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550M H ARGB": {
@@ -3213,8 +3243,8 @@
       "date": "2026-04-15",
       "url": "https://www.gigabyte.com/Motherboard/B550M-H-ARGB-rev-11/support#Support-Bios",
       "revisions": [
-        "FA1 2026-04-15 https://www.gigabyte.com/Motherboard/B550M-H-ARGB-rev-11/support#Support-Bios FA1=2026-04-15",
-        "F2a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-H-ARGB-rev-10/support#Support-Bios F2a=2026-04-14 F1=2025-12-05"
+        "F2e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-H-ARGB-rev-10/support#Support-Bios F2e=2026-12-23 F2a=2026-04-14 F1=2025-12-05",
+        "FA2d 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-H-ARGB-rev-11/support#Support-Bios FA2d=2026-12-23 FA1=2026-04-15"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3224,9 +3254,9 @@
       "date": "2026-04-15",
       "url": "https://www.gigabyte.com/Motherboard/B550M-K-rev-12/support#Support-Bios",
       "revisions": [
-        "F1 2026-04-15 https://www.gigabyte.com/Motherboard/B550M-K-rev-12/support#Support-Bios F1=2026-04-15",
-        "F8a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-K-rev-10/support#Support-Bios F8a=2026-04-14 F7=2025-10-29 F6h=2025-03-11 F6e=2024-10-16 F6b=2024-07-11 F5=2024-03-27 F3=2023-06-12 F3a=2023-03-23 F1=2023-01-04",
-        "FGb 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-K-rev-11/support#Support-Bios FGb=2026-04-14 FF=2025-10-29 FEh=2025-03-11 FEe=2024-10-16 FEb=2024-07-11 FD=2024-03-27 FB=2023-06-12 FA=2023-04-20"
+        "F8e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-K-rev-10/support#Support-Bios F8e=2026-12-23 F8a=2026-04-14 F7=2025-10-29 F6h=2025-03-11 F6e=2024-10-16 F6b=2024-07-11 F5=2024-03-27 F3=2023-06-12 F3a=2023-03-23 F1=2023-01-04",
+        "FGf 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-K-rev-11/support#Support-Bios FGf=2026-12-23 FGb=2026-04-14 FF=2025-10-29 FEh=2025-03-11 FEe=2024-10-16 FEb=2024-07-11 FD=2024-03-27 FB=2023-06-12 FA=2023-04-20",
+        "F2d 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-K-rev-12/support#Support-Bios F2d=2026-12-23 F1=2026-04-15"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3236,8 +3266,8 @@
       "date": "2026-04-22",
       "url": "https://www.gigabyte.com/Motherboard/B550M-K-WIFI6E-rev-12/support#Support-Bios",
       "revisions": [
-        "FA2 2026-04-22 https://www.gigabyte.com/Motherboard/B550M-K-WIFI6E-rev-12/support#Support-Bios FA2=2026-04-22",
-        "F2a 2026-04-14 https://www.gigabyte.com/Motherboard/B550M-K-WIFI6E-rev-10/support#Support-Bios F2a=2026-04-14 F1=2026-02-13"
+        "F2e 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-K-WIFI6E-rev-10/support#Support-Bios F2e=2026-12-23 F2a=2026-04-14 F1=2026-02-13",
+        "FA3d 2026-12-23 https://www.gigabyte.com/Motherboard/B550M-K-WIFI6E-rev-12/support#Support-Bios FA3d=2026-12-23 FA2=2026-04-22"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -3321,8 +3351,8 @@
       "bios": "F19",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/B550M-S2H-rev-1x/support#Support-Bios",
-      "newestBios": "F20a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F20e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550M Steel Legend": {
@@ -3347,12 +3377,16 @@
       "bios": "F1",
       "date": "2026-07-09",
       "url": "https://www.gigabyte.com/Motherboard/B550M-X-AORUS-ELITE/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550M X AORUS ELITE WIFI7": {
       "bios": "F1",
       "date": "2026-07-09",
       "url": "https://www.gigabyte.com/Motherboard/B550M-X-AORUS-ELITE-WIFI7/support#Support-Bios",
+      "newestBios": "F2d",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "B550M-A PRO": {
@@ -5664,8 +5698,8 @@
       "vendor": "gigabyte"
     },
     "B840 GAMING PLUS WIFI": {
-      "bios": "7E57v2A74",
-      "date": "2026-11-23",
+      "bios": "7E57v2A80",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "B840 GAMING X WIFI6E": {
@@ -5869,8 +5903,8 @@
       "vendor": "gigabyte"
     },
     "B850 GAMING PLUS WIFI": {
-      "bios": "7E56v1AA4",
-      "date": "2026-11-26",
+      "bios": "7E56v1AB0",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "B850 GAMING PLUS WIFI PZ": {
@@ -5937,8 +5971,8 @@
       "vendor": "asus"
     },
     "B850 MLG EDITION": {
-      "bios": "7E62v3A36",
-      "date": "2026-11-20",
+      "bios": "7E62v3A40",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "B850 Pro RS": {
@@ -6161,8 +6195,8 @@
       "vendor": "msi"
     },
     "B850M GAMING PLUS WIFI6E": {
-      "bios": "7E81v1A44",
-      "date": "2026-11-20",
+      "bios": "7E81v1A50",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "B850M GAMING PRO WIFI6E": {
@@ -7510,24 +7544,24 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320-DS3-rev-1x/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "GA-A320M-D2P": {
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-D2P-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "GA-A320M-DS2": {
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-DS2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "GA-A320M-H": {
@@ -7535,9 +7569,9 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-1x/support#Support-Bios",
       "revisions": [
-        "F59a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-1x/support#Support-Bios F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43c=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F2=2018-12-26 F1=2018-09-05",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-20/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
-        "F8a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-3x/support#Support-Bios F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
+        "F59f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-1x/support#Support-Bios F59f=2026-12-23 F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43c=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F2=2018-12-26 F1=2018-09-05",
+        "FGf 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-20/support#Support-Bios FGf=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
+        "F8f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-H-rev-3x/support#Support-Bios F8f=2026-12-23 F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -7546,8 +7580,8 @@
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-HD2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "GA-A320M-S2H": {
@@ -7555,9 +7589,9 @@
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios",
       "revisions": [
-        "F59a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43d=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F24=2018-12-26 F23=2018-08-08 F22=2018-03-16 F21=2018-02-12 F20=2018-02-08 F10=2017-12-05 F1=2017-11-08",
-        "FGa 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-20/support#Support-Bios FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
-        "F8a 2026-04-14 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-3x/support#Support-Bios F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
+        "F59f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-1x/support#Support-Bios F59f=2026-12-23 F59a=2026-04-14 F58=2025-10-29 F58g=2025-03-11 F58d=2024-09-02 F58b=2024-07-11 F57=2024-03-22 F56b=2023-02-09 F56a=2022-07-27 F55=2022-06-24 F54=2022-01-03 F53=2021-01-05 F52=2020-08-20 F50=2019-11-28 F43d=2019-10-18 F42=2019-08-28 F41=2019-07-30 F40=2019-06-28 F32=2019-05-06 F31=2019-04-15 F30=2019-03-20 F24=2018-12-26 F23=2018-08-08 F22=2018-03-16 F21=2018-02-12 F20=2018-02-08 F10=2017-12-05 F1=2017-11-08",
+        "FGf 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-20/support#Support-Bios FGf=2026-12-23 FGa=2026-04-14 FF=2025-10-29 FFf=2025-03-11 FFc=2024-09-02 FFa=2024-07-11 FE=2024-03-22 FDb=2023-02-09 FDa=2022-07-27 FC=2022-06-24 FB=2022-01-03 FA=2020-08-28",
+        "F8f 2026-12-23 https://www.gigabyte.com/Motherboard/GA-A320M-S2H-rev-3x/support#Support-Bios F8f=2026-12-23 F8a=2026-04-14 F7=2025-10-29 F7g=2025-03-11 F7d=2024-09-02 F7b=2024-07-11 F6=2024-03-22 F5c=2023-02-09 F5a=2022-07-27 F4=2022-06-24 F3=2022-01-03 F2=2020-11-04"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -7566,16 +7600,16 @@
       "bios": "F57",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320M-S2H-V2-rev-1x/support#Support-Bios",
-      "newestBios": "F58a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F58f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "GA-A320MA-M.2": {
       "bios": "F53",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/GA-A320MA-M2-rev-10/support#Support-Bios",
-      "newestBios": "F54a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F54f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "GA-A520I-DASH": {
@@ -12636,13 +12670,13 @@
       "vendor": "msi"
     },
     "MAG B850 GAMING PLUS MAX WIFI": {
-      "bios": "7E56v3A44",
-      "date": "2026-11-17",
+      "bios": "7E56v3A50",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "MAG B850 GAMING PLUS MAX WIFI S": {
-      "bios": "7E56v6A14",
-      "date": "2026-11-26",
+      "bios": "7E56v6A20",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "MAG B850 TOMAHAWK MAX WIFI": {
@@ -12671,24 +12705,24 @@
       "vendor": "msi"
     },
     "MAG B850M MORTAR": {
-      "bios": "7E61v1A6A",
-      "date": "2026-11-23",
+      "bios": "7E61v1A70",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "MAG B850M MORTAR MAX": {
-      "bios": "7E92v4A23",
-      "date": "2026-11-18",
+      "bios": "7E92v4A30",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "MAG B850M MORTAR MAX WIFI": {
-      "bios": "7E92v2A35",
-      "date": "2026-11-18",
+      "bios": "7E92v2A40",
+      "date": "2026-12-31",
       "revisionAmbiguous": true,
       "vendor": "msi"
     },
     "MAG B850M MORTAR WIFI": {
-      "bios": "7E61v1A6A",
-      "date": "2026-11-23",
+      "bios": "7E61v1A70",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "MAG B860 TOMAHAWK WIFI": {
@@ -12944,13 +12978,13 @@
       "vendor": "msi"
     },
     "MEG X870E ACE MAX": {
-      "bios": "7E85v1A53",
-      "date": "2026-11-23",
+      "bios": "7E85v1A60",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "MEG X870E ACE MAX DRACO EPIC EDITION": {
-      "bios": "7E85v1A53",
-      "date": "2026-11-23",
+      "bios": "7E85v1A60",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "MEG X870E GODLIKE": {
@@ -13169,8 +13203,8 @@
       "vendor": "msi"
     },
     "MPG B850M EDGE TI MAX WIFI": {
-      "bios": "7E92v1A34",
-      "date": "2026-11-18",
+      "bios": "7E92v1A40",
+      "date": "2026-12-31",
       "revisionAmbiguous": true,
       "vendor": "msi"
     },
@@ -13220,8 +13254,8 @@
       "vendor": "msi"
     },
     "MPG X870E CARBON WIFI": {
-      "bios": "7E49v1AAA",
-      "date": "2026-11-17",
+      "bios": "7E49v1AB0",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "MPG X870E EDGE TI WIFI": {
@@ -16276,8 +16310,8 @@
       "vendor": "msi"
     },
     "PRO B840-P WIFI": {
-      "bios": "7E57v1A84",
-      "date": "2026-11-23",
+      "bios": "7E57v1A90",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B840-S EVO WIFI6E": {
@@ -16286,8 +16320,8 @@
       "vendor": "msi"
     },
     "PRO B840-VC WIFI": {
-      "bios": "7E57v1A84",
-      "date": "2026-11-23",
+      "bios": "7E57v1A90",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B840M-B": {
@@ -16306,13 +16340,13 @@
       "vendor": "msi"
     },
     "PRO B850-P WIFI": {
-      "bios": "7E56v2A94",
-      "date": "2026-11-26",
+      "bios": "7E56v2AA0",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B850-S EVO WIFI": {
-      "bios": "7E97v1A35",
-      "date": "2026-11-26",
+      "bios": "7E97v1A40",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B850-S WIFI6E": {
@@ -16321,23 +16355,23 @@
       "vendor": "msi"
     },
     "PRO B850-V EVO WIFI": {
-      "bios": "7E56v4A44",
-      "date": "2026-11-26",
+      "bios": "7E56v4A50",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B850-VC EVO WIFI6E": {
-      "bios": "7E56v5A24",
-      "date": "2026-11-26",
+      "bios": "7E56v5A30",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B850-VC WIFI": {
-      "bios": "7E56v2A94",
-      "date": "2026-11-26",
+      "bios": "7E56v2AA0",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B850-VC WIFI6E": {
-      "bios": "7E56v2A94",
-      "date": "2026-11-26",
+      "bios": "7E56v2AA0",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B850M-A": {
@@ -16351,8 +16385,8 @@
       "vendor": "msi"
     },
     "PRO B850M-A WIFI PZ": {
-      "bios": "7E78v1A41",
-      "date": "2026-11-27",
+      "bios": "7E78v1A50",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B850M-B GEN4": {
@@ -16361,8 +16395,8 @@
       "vendor": "msi"
     },
     "PRO B850M-E EVO": {
-      "bios": "7F02v1A36",
-      "date": "2026-11-23",
+      "bios": "7F02v1A40",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO B850M-G": {
@@ -16887,8 +16921,8 @@
       "vendor": "msi"
     },
     "PRO X870-P WIFI": {
-      "bios": "7E47v1A95",
-      "date": "2026-11-23",
+      "bios": "7E47v1AA0",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "PRO X870E-P WIFI": {
@@ -20504,16 +20538,16 @@
       "bios": "F65",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X470-AORUS-GAMING-5-WIFI-rev-10/support#Support-Bios",
-      "newestBios": "F66a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F66e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X470 AORUS GAMING 5 WIFI-CF": {
       "bios": "F65",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X470-AORUS-GAMING-5-WIFI-rev-10/support#Support-Bios",
-      "newestBios": "F66a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F66e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "X470 AORUS GAMING 5 WIFI"
     },
@@ -20521,8 +20555,8 @@
       "bios": "F65",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X470-AORUS-GAMING-7-WIFI-rev-11/support#Support-Bios",
-      "newestBios": "F66a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F66f",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -20530,16 +20564,16 @@
       "bios": "F65",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X470-AORUS-GAMING-7-WIFI-50-rev-11/support#Support-Bios",
-      "newestBios": "F66a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F66f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X470 AORUS GAMING 7 WIFI-50-CF": {
       "bios": "F65",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X470-AORUS-GAMING-7-WIFI-50-rev-11/support#Support-Bios",
-      "newestBios": "F66a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F66f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "X470 AORUS GAMING 7 WIFI-50"
     },
@@ -20547,8 +20581,8 @@
       "bios": "F65",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X470-AORUS-GAMING-7-WIFI-rev-11/support#Support-Bios",
-      "newestBios": "F66a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F66f",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte",
       "sameAs": "X470 AORUS GAMING 7 WIFI"
@@ -20557,16 +20591,16 @@
       "bios": "F65",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X470-AORUS-ULTRA-GAMING-rev-10/support#Support-Bios",
-      "newestBios": "F66a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F66e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X470 AORUS ULTRA GAMING-CF": {
       "bios": "F65",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X470-AORUS-ULTRA-GAMING-rev-10/support#Support-Bios",
-      "newestBios": "F66a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F66e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte",
       "sameAs": "X470 AORUS ULTRA GAMING"
     },
@@ -20651,24 +20685,24 @@
       "bios": "F40",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-AORUS-ELITE-rev-10/support#Support-Bios",
-      "newestBios": "F41a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F41e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X570 AORUS ELITE WIFI": {
       "bios": "F40",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-AORUS-ELITE-WIFI-rev-1x/support#Support-Bios",
-      "newestBios": "F41a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F41e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X570 AORUS MASTER": {
       "bios": "F39",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-AORUS-MASTER-rev-11-12/support#Support-Bios",
-      "newestBios": "F40a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F40f",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -20676,8 +20710,8 @@
       "bios": "F39",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-AORUS-PRO-rev-11-12/support#Support-Bios",
-      "newestBios": "F40a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F40e",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -20685,22 +20719,18 @@
       "bios": "F39",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-AORUS-PRO-WIFI-rev-11-12/support#Support-Bios",
-      "revisions": [
-        "F40e 2026-12-23 https://www.gigabyte.com/Motherboard/X570-AORUS-PRO-WIFI-rev-11-12/support#Support-Bios F40e=2026-12-23 F40a=2026-04-14 F39=2025-10-29 F39g=2025-03-11 F39d=2024-09-02 F39b=2024-07-11 F38=2024-03-26 F36=2022-12-26 F36a=2022-02-16 F35=2022-01-28 F34=2021-07-13 F33=2021-06-01 F33h=2021-03-25 F32=2021-01-18 F30=2020-09-15 F22=2020-08-20 F21=2020-07-31 F20=2020-07-10 F12=2020-06-29 F11=2019-12-09 F10=2019-11-21 F5=2019-09-04 F4=2019-08-29 F4f=2019-07-12 F3=2019-06-13",
-        "F40a 2026-04-14 https://www.gigabyte.com/Motherboard/X570-AORUS-PRO-WIFI-rev-10/support#Support-Bios F40a=2026-04-14 F39=2025-10-29 F39g=2025-03-11 F39d=2024-09-02 F39b=2024-07-11 F38=2024-03-26 F36=2022-12-26 F36a=2022-02-16 F35=2022-01-28 F34=2021-07-13 F33=2021-06-01 F33h=2021-03-25 F32=2021-01-18 F30=2020-09-15 F22=2020-08-20 F21=2020-07-31 F20=2020-07-10 F12=2020-06-29 F11=2019-12-09 F10=2019-11-21 F5=2019-09-04 F4=2019-08-29 F4f=2019-07-12 F3=2019-06-13"
-      ],
-      "revisionAmbiguous": true,
+      "newestBios": "F40e",
+      "newestDate": "2026-12-23",
+      "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "X570 AORUS ULTRA": {
       "bios": "F39",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-AORUS-ULTRA-rev-11-12/support#Support-Bios",
-      "revisions": [
-        "F40f 2026-12-23 https://www.gigabyte.com/Motherboard/X570-AORUS-ULTRA-rev-11-12/support#Support-Bios F40f=2026-12-23 F40b=2026-07-01 F40a=2026-04-14 F39=2025-10-29 F39g=2025-03-11 F39d=2024-09-02 F39b=2024-07-11 F38=2024-03-26 F36=2022-12-28 F35=2022-01-28 F34=2021-07-13 F33=2021-06-01 F33h=2021-03-25 F32=2021-01-18 F30=2020-09-15 F22=2020-08-20 F21=2020-07-31 F20=2020-07-10 F12=2020-06-29 F11=2019-12-09 F10=2019-11-21 F5=2019-09-04 F4=2019-08-29 F3=2019-06-13",
-        "F40b 2026-07-01 https://www.gigabyte.com/Motherboard/X570-AORUS-ULTRA-rev-10/support#Support-Bios F40b=2026-07-01 F40a=2026-04-14 F39=2025-10-29 F39g=2025-03-11 F39d=2024-09-02 F39b=2024-07-11 F38=2024-03-26 F36=2022-12-28 F35=2022-01-28 F34=2021-07-13 F33=2021-06-01 F33h=2021-03-25 F32=2021-01-18 F30=2020-09-15 F22=2020-08-20 F21=2020-07-31 F20=2020-07-10 F12=2020-06-29 F11=2019-12-09 F10=2019-11-21 F5=2019-09-04 F4=2019-08-29 F3=2019-06-13"
-      ],
-      "revisionAmbiguous": true,
+      "newestBios": "F40f",
+      "newestDate": "2026-12-23",
+      "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
     "X570 AORUS XTREME": {
@@ -20709,8 +20739,7 @@
       "url": "https://www.gigabyte.com/Motherboard/X570-AORUS-XTREME-rev-10/support#Support-Bios",
       "revisions": [
         "F40f 2026-12-23 https://www.gigabyte.com/Motherboard/X570-AORUS-XTREME-rev-10/support#Support-Bios F40f=2026-12-23 F40a=2026-04-14 F39=2025-10-29 F39g=2025-03-11 F39d=2024-09-02 F39b=2024-07-11 F38=2024-03-26 F36=2022-12-28 F36a=2022-02-16 F35=2022-01-28 F34=2021-07-13 F33=2021-06-01 F33h=2021-03-25 F32=2021-01-18 F30=2020-09-15 F22=2020-08-20 F21=2020-07-31 F20=2020-07-10 F11=2019-12-09 F10=2019-11-21 F4=2019-09-04 F3=2019-08-26 F2=2019-06-26 F1=2019-06-14",
-        "FHf 2026-12-23 https://www.gigabyte.com/Motherboard/X570-AORUS-XTREME-rev-20/support#Support-Bios FHf=2026-12-23 FHa=2026-04-14 FG=2025-10-29 FGg=2025-03-11 FGd=2024-09-02 FGb=2024-07-11 FF=2024-03-26 FD=2022-12-28 FDa=2022-02-16 FC=2022-01-28 FB=2021-07-13 FA=2021-05-06",
-        "F40a 2026-04-14 https://www.gigabyte.com/Motherboard/X570-AORUS-XTREME-rev-12/support#Support-Bios F40a=2026-04-14 F39=2025-10-29 F39g=2025-03-11 F39d=2024-09-02 F39b=2024-07-11 F38=2024-03-26 F36=2022-12-28 F36a=2022-02-16 F35=2022-01-28 F34=2021-07-13 F33=2021-06-01 F33h=2021-03-25 F32=2021-01-18 F30=2020-09-15 F22=2020-08-20 F21=2020-07-31 F20=2020-07-10 F11=2019-12-09 F10=2019-11-21 F4=2019-09-04 F3=2019-08-26 F2=2019-06-26 F1=2019-06-14"
+        "FHf 2026-12-23 https://www.gigabyte.com/Motherboard/X570-AORUS-XTREME-rev-20/support#Support-Bios FHf=2026-12-23 FHa=2026-04-14 FG=2025-10-29 FGg=2025-03-11 FGd=2024-09-02 FGb=2024-07-11 FF=2024-03-26 FD=2022-12-28 FDa=2022-02-16 FC=2022-01-28 FB=2021-07-13 FA=2021-05-06"
       ],
       "revisionAmbiguous": true,
       "vendor": "gigabyte"
@@ -20747,8 +20776,8 @@
       "bios": "F40",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-GAMING-X-rev-11/support#Support-Bios",
-      "newestBios": "F41a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F41e",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -20756,8 +20785,8 @@
       "bios": "F39",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-I-AORUS-PRO-WIFI-rev-10/support#Support-Bios",
-      "newestBios": "F40a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F40e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X570 PG Velocita": {
@@ -20844,8 +20873,8 @@
       "bios": "F40",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570-UD-rev-11/support#Support-Bios",
-      "newestBios": "F41b",
-      "newestDate": "2026-04-14",
+      "newestBios": "F41f",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -20882,24 +20911,24 @@
       "bios": "F9",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570S-AORUS-ELITE-AX-rev-1x/support#Support-Bios",
-      "newestBios": "F10a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F10e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X570S AORUS MASTER": {
       "bios": "F8",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570S-AORUS-MASTER-rev-10/support#Support-Bios",
-      "newestBios": "F9a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F9f",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X570S AORUS PRO AX": {
       "bios": "F8",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570S-AORUS-PRO-AX-rev-11/support#Support-Bios",
-      "newestBios": "F9a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F9e",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -20907,8 +20936,8 @@
       "bios": "F8",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570S-GAMING-X-rev-10/support#Support-Bios",
-      "newestBios": "F9a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F9e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X570S PG Riptide": {
@@ -20923,16 +20952,16 @@
       "bios": "F8",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570S-UD-rev-10/support#Support-Bios",
-      "newestBios": "F9a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F9e",
+      "newestDate": "2026-12-23",
       "vendor": "gigabyte"
     },
     "X570SI AORUS PRO AX": {
       "bios": "F7",
       "date": "2025-10-29",
       "url": "https://www.gigabyte.com/Motherboard/X570SI-AORUS-PRO-AX-rev-11/support#Support-Bios",
-      "newestBios": "F8a",
-      "newestDate": "2026-04-14",
+      "newestBios": "F8e",
+      "newestDate": "2026-12-23",
       "revisionsShareBios": true,
       "vendor": "gigabyte"
     },
@@ -20943,8 +20972,8 @@
       "vendor": "asrock"
     },
     "X600TM-ITX": {
-      "bios": "4.02",
-      "date": "2025-11-06",
+      "bios": "5.08",
+      "date": "2026-12-31",
       "url": "https://www.asrock.com/mb/AMD/X600TM-ITX/BIOS.html",
       "vendor": "asrock"
     },
@@ -21140,8 +21169,8 @@
       "vendor": "gigabyte"
     },
     "X870 GAMING PLUS WIFI": {
-      "bios": "7E47v2A74",
-      "date": "2026-11-23",
+      "bios": "7E47v2A80",
+      "date": "2026-12-31",
       "vendor": "msi"
     },
     "X870 GAMING WIFI6": {
@@ -23611,7 +23640,7 @@
     "Z790 PG Lightning": {
       "bios": "20.01",
       "date": "2026-12-17",
-      "url": "https://www.asrock.com/support/index.asp?cat=BIOS",
+      "url": "https://pg.asrock.com/mb/Intel/Z790%20PG%20Lightning/BIOS.html",
       "vendor": "asrock"
     },
     "Z790 PG Lightning/D4": {
@@ -23621,14 +23650,14 @@
       "vendor": "asrock"
     },
     "Z790 PG Riptide": {
-      "bios": "21.01",
-      "date": "2026-06-24",
+      "bios": "22.03",
+      "date": "2026-12-31",
       "url": "https://pg.asrock.com/mb/Intel/Z790%20PG%20Riptide/BIOS.html",
       "vendor": "asrock"
     },
     "Z790 PG SONIC": {
-      "bios": "20.01",
-      "date": "2026-06-24",
+      "bios": "21.03",
+      "date": "2026-12-31",
       "url": "https://pg.asrock.com/mb/Intel/Z790%20PG%20SONIC/BIOS.html",
       "vendor": "asrock"
     },
@@ -23662,8 +23691,8 @@
       "vendor": "msi"
     },
     "Z790 Riptide WiFi": {
-      "bios": "15.02",
-      "date": "2026-06-24",
+      "bios": "16.03",
+      "date": "2026-12-31",
       "url": "https://pg.asrock.com/mb/Intel/Z790%20Riptide%20WiFi/BIOS.html",
       "vendor": "asrock"
     },
@@ -31243,34 +31272,34 @@
       "url": "https://downloads.dell.com/FOLDER14831795M/1/Dell_Pro_Plus_PB13255_PB14255_PB16255_1.18.0.exe"
     },
     "0D50": {
-      "bios": "1.18.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
+      "bios": "1.17.1",
+      "date": "2026-09-02",
+      "url": "https://downloads.dell.com/FOLDER14866021M/1/Dell_Pro_PC14255_PC16255_1.17.1.exe"
     },
     "0D51": {
-      "bios": "1.18.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
+      "bios": "1.17.1",
+      "date": "2026-09-02",
+      "url": "https://downloads.dell.com/FOLDER14866021M/1/Dell_Pro_PC14255_PC16255_1.17.1.exe"
     },
     "0D52": {
-      "bios": "1.18.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
+      "bios": "1.17.1",
+      "date": "2026-09-02",
+      "url": "https://downloads.dell.com/FOLDER14866021M/1/Dell_Pro_PC14255_PC16255_1.17.1.exe"
     },
     "0D53": {
-      "bios": "1.18.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
+      "bios": "1.17.1",
+      "date": "2026-09-02",
+      "url": "https://downloads.dell.com/FOLDER14866021M/1/Dell_Pro_PC14255_PC16255_1.17.1.exe"
     },
     "0D54": {
-      "bios": "1.18.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
+      "bios": "1.17.1",
+      "date": "2026-09-02",
+      "url": "https://downloads.dell.com/FOLDER14866021M/1/Dell_Pro_PC14255_PC16255_1.17.1.exe"
     },
     "0D55": {
-      "bios": "1.18.1",
-      "date": "2026-10-19",
-      "url": "https://downloads.dell.com/FOLDER14980199M/1/Dell_Pro_PC14255_PC16255_1.18.1.exe"
+      "bios": "1.17.1",
+      "date": "2026-09-02",
+      "url": "https://downloads.dell.com/FOLDER14866021M/1/Dell_Pro_PC14255_PC16255_1.17.1.exe"
     },
     "0D56": {
       "bios": "2.5.1",
